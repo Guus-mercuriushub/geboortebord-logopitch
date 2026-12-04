@@ -6,26 +6,31 @@
 <title>Logopitch Geboortebord Nijmegen</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Mansalva&family=Playpen+Sans:wght@500;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/hero.webp" imagesrcset="assets/hero-sm.webp 1000w, assets/hero.webp 2000w" imagesizes="(max-width: 1300px) 100vw, 1240px">
 <style>
-/* VOICE: warm, trots, helder: een felicitatie die ook een besluitstuk is.
-   IDEA: de pagina is een wandeling door de straat; elke richting is een nieuw bord in de tuin.
-   PICTURE: getekende scènes (straks foto's) waarop het logo verschijnt terwijl je scrolt.
-   COLOUR+TYPE: room als grond, inkt als tekst, framboos en delfsblauw altijd samen, poedertinten als banden; DM Sans 400/500.
+/* VOICE: een felicitatie die ook een besluitstuk is: warm, trots, helder.
+   IDEA: de pagina loopt door de straat; elk logo is een nieuw bord in de tuin.
+   PICTURE: getekende straat en scènes waarop het logo verschijnt, logo's die zichzelf opbouwen.
+   COLOUR+TYPE: de wereld van het nieuwe logo: zand, walnoot, terracotta, oker; Caveat Brush, Mansalva, Playpen Sans en DM Sans uit de logo's.
    LAYOUT: volle banden, inhoud tot 1240px, kleverige beelden naast de tekst, alles stapelt onder 900px. */
 @property --p{syntax:'<number>';inherits:true;initial-value:0}
-:root{color-scheme:light;--room:#FBF6F0;--wit:#FFFDF9;--inkt:#1F3050;--inkt2:#667288;--fram:#C9587D;--fram-d:#B0466B;--delft:#3D6FA8;--abri:#F2A65A;--proze:#F7DDE3;--pblauw:#DDE9F3;--lijn:rgba(31,48,80,.12);--r:20px;--s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;--s7:96px}
+:root{color-scheme:light;--zand:#F5EDE0;--papier:#FBF7F0;--wal:#3A2A23;--wal2:#5E5047;--kor:#E1623F;--kort:#A8432A;--oker:#E9A93A;--salie:#8FA57E;--blad:#56784F;--waal:#3D6B79;--lijn:rgba(58,42,35,.14);--r:20px;--s1:8px;--s2:16px;--s3:24px;--s4:32px;--s5:48px;--s6:64px;
+--bl:#3A2A23;--bv:#F5EDE0;--b1:#E1623F;--b2:#E9A93A;--vl:#3A2A23;--f1:#EF7D2D;--f2:#2E8550;--f3:#EF7D2D;--f4:#2E8550;--f5:#EF7D2D;--f6:#2E8550;--va:#EF7D2D}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:76px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--room);color:var(--inkt);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-weight:500;line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.015em}
+body{margin:0;background:var(--zand);color:var(--wal);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:"Caveat Brush","Comic Sans MS",cursive;font-weight:400;line-height:1;margin:0;text-wrap:balance}
+h3{font-family:"Playpen Sans",system-ui,sans-serif;font-weight:500;line-height:1.2;margin:0}
 p{margin:0}img{display:block;max-width:100%}a{color:inherit}
 .wrap{max-width:1240px;margin-inline:auto;padding-inline:max(5vw,20px)}
 .band{padding-block:clamp(64px,9vw,128px)}
-.muted{color:var(--inkt2)}
-.pair{display:inline-flex;vertical-align:middle}.pair::before,.pair::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--fram)}.pair::after{background:var(--delft);margin-left:-4px;mix-blend-mode:multiply}
-:focus-visible{outline:3px solid var(--delft);outline-offset:3px;border-radius:6px}
+.muted{color:var(--wal2)}
+.scr{font-family:Mansalva,cursive;color:var(--kort);font-size:20px;line-height:1.2}
+.lab{font-family:"Playpen Sans",system-ui,sans-serif;font-size:15px;font-weight:500}
+.sec-h{font-size:clamp(44px,6vw,80px)}
+.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.55;max-width:36em}
+:focus-visible{outline:3px solid var(--waal);outline-offset:3px;border-radius:6px}
 button{font:inherit;color:inherit;cursor:pointer}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -34,125 +39,166 @@ button{font:inherit;color:inherit;cursor:pointer}
 <body>
 
 <style>
-.top{position:sticky;top:0;z-index:20;background:var(--room);border-bottom:1px solid var(--lijn)}
+.top{position:sticky;top:0;z-index:30;background:var(--zand);border-bottom:1px solid var(--lijn)}
 .top .wrap{display:flex;align-items:center;gap:var(--s3);height:64px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:500;text-decoration:none;white-space:nowrap}
-.brand small{font-weight:400;color:var(--inkt2);font-size:15px}
-.top nav{margin-left:auto;display:flex;gap:4px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap;font-family:"Caveat Brush",cursive;font-size:26px;line-height:1}
+.brand small{font-family:"DM Sans",sans-serif;font-size:15px;color:var(--wal2)}
+.brand i{width:26px;height:12px;background:var(--kor);border-radius:3px 8px 4px 10px;transform:rotate(-6deg)}
+.top nav{margin-left:auto;display:flex;gap:2px}
 .top nav a{text-decoration:none;font-size:15px;padding:10px 12px;border-radius:999px}
-.top nav a:hover{background:var(--pblauw)}
-.top nav a.cta{background:var(--inkt);color:var(--room)}
-.prog{position:absolute;left:0;right:0;bottom:-1px;height:3px;overflow:hidden}
-.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--fram),var(--delft));transform-origin:0 50%;transform:scaleX(0)}
-@media (max-width:899px){.top nav a:not(.cta){display:none}.brand small{display:none}}
+.top nav a:hover{background:rgba(233,169,58,.25)}
+.top nav a.cta{background:var(--wal);color:var(--zand);font-family:"Playpen Sans",sans-serif;font-weight:500}
+.prog{position:absolute;left:0;right:0;bottom:-6px;width:100%;height:10px;clip-path:inset(0 calc(100% - var(--sp,0) * 100%) 0 0)}
+@media (max-width:999px){.top nav a:not(.cta){display:none}.brand small{display:none}}
 </style>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#start"><span class="pair" aria-hidden="true"></span>Geboortebord Nijmegen <small>logokeuze</small></a>
+    <a class="brand" href="#start"><i aria-hidden="true"></i>Geboortebord Nijmegen <small>logokeuze</small></a>
     <nav aria-label="Hoofdstukken">
+      <a href="#verhaal">Het verhaal</a>
       <a href="#nu">Het huidige logo</a>
-      <a href="#richtingen">Vijf richtingen</a>
+      <a href="#richtingen">Vier richtingen</a>
       <a href="#vergelijk">Oud naast nieuw</a>
-      <a href="#klein">Klein formaat</a>
       <a class="cta" href="#kiezen">Kiezen</a>
     </nav>
   </div>
-  <div class="prog" aria-hidden="true"><i></i></div>
+  <svg class="prog" viewBox="0 0 1000 10" preserveAspectRatio="none" aria-hidden="true"><path d="M2 5C160 2 300 8 480 5S820 3 998 6" stroke="#E1623F" stroke-width="7" stroke-linecap="round" fill="none"/></svg>
 </header>
 
 <main id="start">
 
 <style>
-.hero{padding-top:clamp(40px,6vw,88px)}
-.hero-top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:var(--s5);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
-.hero h1{font-size:clamp(38px,5.6vw,64px);line-height:1.02}
-.lead{font-size:clamp(18px,1.6vw,21px);line-height:1.55;max-width:34em}
+.hero{position:relative;padding-top:clamp(64px,9vw,120px);overflow:hidden}
+.garland{position:absolute;left:0;top:0;width:100%;height:clamp(70px,9vw,130px)}
+.garland .fl{animation:drop 1s cubic-bezier(.3,1.5,.5,1) both;animation-delay:calc(.15s + var(--i) * 55ms)}
+.garland .fl polygon{transform-box:fill-box;transform-origin:50% 0;animation:sway 4.5s ease-in-out infinite alternate;animation-delay:calc(var(--i) * -.37s)}
+@keyframes drop{from{transform:translateY(-80px) rotate(30deg);opacity:0}}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.garland .fl{transform-box:fill-box;transform-origin:50% 0}
+.hero-top{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:var(--s5);align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.hero h1{font-size:clamp(54px,8.4vw,112px);letter-spacing:-.01em}
+.hero h1 .w{display:inline-block;animation:rise .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(.35s + var(--i) * 70ms)}
+@keyframes rise{from{transform:translateY(.5em) rotate(4deg);opacity:0}}
+.uline{position:relative;display:inline-block;white-space:nowrap}
+.uline svg{position:absolute;left:-2%;right:-2%;bottom:-.12em;width:104%;height:.3em;overflow:visible}
+.uline path{stroke:var(--kor);stroke-width:9;stroke-linecap:round;fill:none;stroke-dasharray:1100;stroke-dashoffset:1100;animation:draw 1.1s 1.2s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
 .hero .lead{margin-top:var(--s3)}
-.picks p{font-size:15px;margin-bottom:var(--s2)}
-.picks ul{list-style:none;margin:0;padding:0 0 4px;display:flex;gap:var(--s1);overflow-x:auto;scroll-snap-type:x mandatory}
-.picks li{flex:1 0 76px;scroll-snap-align:start}
-.picks a{display:grid;justify-items:center;gap:8px;text-decoration:none;font-size:13px;line-height:1.3;text-align:center;padding:12px 4px;border-radius:16px;background:var(--wit);border:1px solid var(--lijn);transition:transform .25s cubic-bezier(.2,.8,.2,1),border-color .25s}
-.picks a:hover{transform:translateY(-3px);border-color:var(--delft)}
-.picks img{width:52px;height:52px;object-fit:contain}
+.picks .scr{margin-bottom:var(--s1)}
+.picks ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s1)}
+.picks a{display:grid;justify-items:center;gap:8px;text-decoration:none;font-size:14px;line-height:1.25;text-align:center;padding:14px 4px;border-radius:16px;background:var(--papier);border:1px solid var(--lijn);transition:transform .3s cubic-bezier(.3,1.5,.5,1),border-color .25s;animation:rise .8s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(1s + var(--i) * 90ms)}
+.picks a:hover{transform:translateY(-4px) rotate(-2deg);border-color:var(--kor)}
+.picks img{width:56px;height:56px;object-fit:contain}
 .hero-fig{margin:0 auto;max-width:1240px;padding-inline:max(5vw,20px)}
 .hero-fig .img{border-radius:var(--r);overflow:hidden;aspect-ratio:3/2;background:#c9b8a6}
 .hero-fig img{width:100%;height:100%;object-fit:cover;object-position:50% 45%}
-figcaption{font-size:14px;color:var(--inkt2);margin-top:10px}
+figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 @supports (animation-timeline:view()){
   .hero-fig img{animation:zoom linear both;animation-timeline:view();animation-range:exit 0% exit 100%}
-  @keyframes zoom{to{transform:scale(1.14) translateY(5%)}}
+  @keyframes zoom{to{transform:scale(1.15) translateY(5%)}}
 }
 @media (max-width:899px){.hero-top{grid-template-columns:minmax(0,1fr);gap:var(--s4)}}
-@media (max-width:600px){.hero-fig{padding-inline:0}.hero-fig .img{border-radius:0;aspect-ratio:4/3}.hero-fig figcaption{padding-inline:20px}}
+@media (max-width:600px){.hero-fig{padding-inline:0}.hero-fig .img{border-radius:0;aspect-ratio:4/3}.hero-fig figcaption{padding-inline:20px}.picks a{font-size:13px}.picks img{width:44px;height:44px}}
 </style>
 <section class="hero" aria-labelledby="t-hero">
+  <svg class="garland" viewBox="0 0 1200 150" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M-10 8 Q600 96 1210 8" fill="none" stroke="#3A2A23" stroke-width="3"/><g transform="translate(25.9 13.0)"><g class="fl" style="--i:0"><polygon points="-26,0 26,0 0,52" style="fill:var(--f1)"/></g></g><g transform="translate(97.6 22.2)"><g class="fl" style="--i:1"><polygon points="-26,0 26,0 0,52" style="fill:var(--f2)"/></g></g><g transform="translate(169.4 30.1)"><g class="fl" style="--i:2"><polygon points="-26,0 26,0 0,52" style="fill:var(--f3)"/></g></g><g transform="translate(241.2 36.8)"><g class="fl" style="--i:3"><polygon points="-26,0 26,0 0,52" style="fill:var(--f4)"/></g></g><g transform="translate(312.9 42.3)"><g class="fl" style="--i:4"><polygon points="-26,0 26,0 0,52" style="fill:var(--f5)"/></g></g><g transform="translate(384.7 46.5)"><g class="fl" style="--i:5"><polygon points="-26,0 26,0 0,52" style="fill:var(--f6)"/></g></g><g transform="translate(456.5 49.6)"><g class="fl" style="--i:6"><polygon points="-26,0 26,0 0,52" style="fill:var(--f1)"/></g></g><g transform="translate(528.2 51.4)"><g class="fl" style="--i:7"><polygon points="-26,0 26,0 0,52" style="fill:var(--f2)"/></g></g><g transform="translate(600.0 52.0)"><g class="fl" style="--i:8"><polygon points="-26,0 26,0 0,52" style="fill:var(--f3)"/></g></g><g transform="translate(671.8 51.4)"><g class="fl" style="--i:9"><polygon points="-26,0 26,0 0,52" style="fill:var(--f4)"/></g></g><g transform="translate(743.5 49.6)"><g class="fl" style="--i:10"><polygon points="-26,0 26,0 0,52" style="fill:var(--f5)"/></g></g><g transform="translate(815.3 46.5)"><g class="fl" style="--i:11"><polygon points="-26,0 26,0 0,52" style="fill:var(--f6)"/></g></g><g transform="translate(887.1 42.3)"><g class="fl" style="--i:12"><polygon points="-26,0 26,0 0,52" style="fill:var(--f1)"/></g></g><g transform="translate(958.8 36.8)"><g class="fl" style="--i:13"><polygon points="-26,0 26,0 0,52" style="fill:var(--f2)"/></g></g><g transform="translate(1030.6 30.1)"><g class="fl" style="--i:14"><polygon points="-26,0 26,0 0,52" style="fill:var(--f3)"/></g></g><g transform="translate(1102.4 22.2)"><g class="fl" style="--i:15"><polygon points="-26,0 26,0 0,52" style="fill:var(--f4)"/></g></g><g transform="translate(1174.1 13.0)"><g class="fl" style="--i:16"><polygon points="-26,0 26,0 0,52" style="fill:var(--f5)"/></g></g></svg>
   <div class="wrap hero-top">
     <div>
-      <h1 id="t-hero">Een logo dat voelt als het bord in de tuin</h1>
-      <p class="lead">Vijf richtingen voor het nieuwe logo van Geboortebord Nijmegen, naast het huidige gezet. Scroll erdoorheen, zie ze op kaartjes, tassen en borden, vergelijk ze waar klanten het logo echt zien, en kies er één om af te maken.</p>
+      <h1 id="t-hero"><span class="w" style="--i:0">Een</span> <span class="w" style="--i:1">logo</span> <span class="w" style="--i:2">dat</span> <span class="w" style="--i:3">voelt</span> <span class="w" style="--i:4">als</span> <span class="uline"><span class="w" style="--i:5">het</span> <span class="w" style="--i:6">bord</span> <span class="w" style="--i:7">in</span> <span class="w" style="--i:8">de</span> <span class="w" style="--i:9">tuin</span><svg viewBox="0 0 1000 30" preserveAspectRatio="none" aria-hidden="true"><path d="M8 18C180 6 380 26 560 14S860 8 992 16"/></svg></span></h1>
+      <p class="lead">Geboortebord Nijmegen krijgt een nieuw logo. Hier zijn de vier finalisten, naast het huidige logo gezet. Scroll door het verhaal, maak twee ervan in je eigen kleuren en kies jullie favoriet.</p>
     </div>
     <div class="picks">
-      <p class="muted">De vijf finalisten</p>
+      <p class="scr">de vier finalisten</p>
       <ul>
-        <li><a href="#penseel"><img src="assets/logos/penseel-icoon.svg" alt="">Penseel&shy;streek</a></li>
-        <li><a href="#bord"><img src="assets/logos/bord-icoon.svg" alt="">Geschilderd bord</a></li>
-        <li><a href="#vlag"><img src="assets/logos/vlag-icoon.svg" alt="">Vlag uit</a></li>
-        <li><a href="#gladiool"><img src="assets/logos/gladiool-icoon.svg" alt="">Gladiool</a></li>
-        <li><a href="#postzegel"><img src="assets/logos/postzegel-icoon.svg" alt="">Postzegel</a></li>
+        <li><a href="#penseel" style="--i:0"><img data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg" alt="">Penseel&shy;streek</a></li>
+        <li><a href="#bord" style="--i:1"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg" alt="">Geschilderd bord</a></li>
+        <li><a href="#vlag" style="--i:2"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg" alt="">Vlag uit</a></li>
+        <li><a href="#gladiool" style="--i:3"><img data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg" alt="">Gladiool</a></li>
       </ul>
     </div>
   </div>
   <figure class="hero-fig">
-    <div class="img"><img src="assets/hero.webp" srcset="assets/hero-sm.webp 1000w, assets/hero.webp 2000w" sizes="(max-width: 1300px) 100vw, 1240px" width="2000" height="1200" alt="Een geboortebord in een voortuin voor een bakstenen huis, met de tekst: Welkom nieuw logo, en de vijf nieuwe beeldmerken eronder." fetchpriority="high"></div>
-    <figcaption>Getekende scène als voorproefje. Hier komt een foto.</figcaption>
+    <div class="img"><img src="assets/hero.webp" srcset="assets/hero-sm.webp 1000w, assets/hero.webp 2000w" sizes="(max-width: 1300px) 100vw, 1240px" width="2000" height="1200" alt="Een geboortebord in een voortuin voor een bakstenen huis, met de tekst Welkom nieuw logo en de vier nieuwe beeldmerken eronder." fetchpriority="high"></div>
+    <figcaption>Getekende scène</figcaption>
   </figure>
 </section>
 
 <style>
-.nu-head{max-width:820px;margin-bottom:clamp(32px,5vw,64px)}
-.nu-head h2,.sec-h{font-size:clamp(32px,4.2vw,48px)}
+.street{position:relative;height:460vh;background:linear-gradient(#F5EDE0,#F1E4CF)}
+.pin{position:sticky;top:64px;height:calc(100vh - 64px);display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}
+.beats{position:relative;display:grid;align-items:center}
+.beat{grid-area:1/1;max-width:1240px;width:100%;margin-inline:auto;padding-inline:max(5vw,20px);opacity:0;transform:translateY(24px);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.beat.on{opacity:1;transform:none}
+.beat .lab{color:var(--kort);margin-bottom:var(--s1)}
+.beat h2{font-size:clamp(40px,5.4vw,76px);max-width:16em}
+.beat p{margin-top:var(--s2);font-size:clamp(17px,1.5vw,20px);max-width:34em}
+.track{will-change:transform}
+.streetsvg{display:block;height:min(58vh,560px);width:auto;aspect-ratio:4/1}
+.sg{transform:translateY(300px);transition:transform 1s cubic-bezier(.34,1.56,.64,1)}
+.sg.up{transform:none}
+.sv-w{font-family:"Caveat Brush",cursive;font-size:52px;fill:#E1623F}
+.sv-n{font-family:"Caveat Brush",cursive;font-size:104px;fill:#3A2A23}
+.sv-n2{font-size:76px}
+.sv-d{font-family:"DM Sans",sans-serif;font-size:24px;fill:#5E5047}
+.street.rm{height:auto}.street.rm .pin{position:static;height:auto}.street.rm .beat{opacity:1;transform:none;grid-area:auto;padding-block:12px}.street.rm .beats{display:block;padding-block:48px}.street.rm .track{overflow-x:auto}.street.rm .sg{transform:none}
+@media (max-width:600px){.streetsvg{height:46vh}}
+</style>
+<section id="verhaal" class="street" aria-label="Het verhaal">
+  <div class="pin">
+    <div class="beats">
+      <div class="beat on" data-b="0"><p class="lab">Het verhaal</p><h2>Er is een kind geboren.</h2><p>En nog voor de eerste kraamvisite weet de hele straat het.</p></div>
+      <div class="beat" data-b="1"><p class="lab">Het verhaal</p><h2>De volgende ochtend staat er een bord in de tuin.</h2><p>Met de hand gemaakt, met de naam en de geboortedatum erop. Binnen twee dagen bij je in de tuin.</p></div>
+      <div class="beat" data-b="2"><p class="lab">Het verhaal</p><h2>Iedereen die langsloopt, viert een beetje mee.</h2><p>De buren, de postbode, de kinderen op weg naar school.</p></div>
+      <div class="beat" data-b="3"><p class="lab">Het verhaal</p><h2>Dat maakt Geboortebord Nijmegen: een feest dat je vanaf de stoep ziet.</h2></div>
+      <div class="beat" data-b="4"><p class="lab">En nu</p><h2>Dat moment verdient een logo dat er net zo uitziet.</h2><p>Warm, met de hand gemaakt en van hier. Het huidige logo vertelt dat verhaal nog niet.</p></div>
+    </div>
+    <div class="track"><svg class="streetsvg" viewBox="0 0 3600 900" role="img" aria-label="Een straat met vier huizen; in elke voortuin verschijnt een geboortebord."><defs><pattern id="steen" width="60" height="28" patternUnits="userSpaceOnUse"><path d="M0 27.5H60M30 0V14M0 14H60M0 14V28M60 14V28" stroke="#000" stroke-opacity=".12" stroke-width="2" fill="none"/></pattern></defs><g class="huis"><rect x="260" y="170" width="680" height="600" fill="#B5654A"/><rect x="260" y="170" width="680" height="600" fill="url(#steen)"/><polygon points="236,184 600,36 964,184" fill="#4A3329"/><rect x="240" y="176" width="720" height="14" fill="#FBF7F0"/><rect x="330" y="222" width="180" height="120" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="12"/><line x1="420" y1="222" x2="420" y2="342" stroke="#FBF7F0" stroke-width="8"/><rect x="690" y="222" width="180" height="120" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="12"/><line x1="780" y1="222" x2="780" y2="342" stroke="#FBF7F0" stroke-width="8"/><rect x="320" y="390" width="250" height="220" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="14"/><line x1="445" y1="390" x2="445" y2="610" stroke="#FBF7F0" stroke-width="9"/><line x1="320" y1="470" x2="570" y2="470" stroke="#FBF7F0" stroke-width="9"/><polygon points="350,400 400,400 340,600 325,600" fill="#fff" opacity=".25"/><rect x="680" y="420" width="160" height="350" fill="#2E5E4E"/><rect x="700" y="440" width="120" height="120" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="6"/><rect x="700" y="590" width="120" height="150" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="6"/><circle cx="815" cy="600" r="8" fill="#E9A93A"/><rect x="720" y="568" width="80" height="10" fill="#E9A93A"/></g><g class="sg" data-i="0"><rect x="500" y="600" width="18" height="260" fill="#3A2A23"/><rect x="682" y="600" width="18" height="260" fill="#3A2A23"/><rect x="390" y="440" width="420" height="250" rx="14" fill="#FBF7F0" stroke="#3A2A23" stroke-width="9"/><text x="600" y="505" text-anchor="middle" class="sv-w">Welkom</text><text x="600" y="612" text-anchor="middle" class="sv-n">Sem</text><text x="600" y="660" text-anchor="middle" class="sv-d">12 november 2026</text></g><rect x="200" y="730" width="800" height="70" fill="#56784F"/><circle cx="200" cy="732" r="40" fill="#56784F"/><circle cx="256" cy="737" r="46" fill="#56784F"/><circle cx="312" cy="733" r="43" fill="#56784F"/><circle cx="368" cy="738" r="40" fill="#56784F"/><circle cx="424" cy="734" r="46" fill="#56784F"/><circle cx="480" cy="739" r="43" fill="#56784F"/><circle cx="536" cy="735" r="40" fill="#56784F"/><circle cx="592" cy="740" r="46" fill="#56784F"/><circle cx="648" cy="736" r="43" fill="#56784F"/><circle cx="704" cy="732" r="40" fill="#56784F"/><circle cx="760" cy="737" r="46" fill="#56784F"/><circle cx="816" cy="733" r="43" fill="#56784F"/><circle cx="872" cy="738" r="40" fill="#56784F"/><circle cx="928" cy="734" r="46" fill="#56784F"/><circle cx="984" cy="739" r="43" fill="#56784F"/><circle cx="228" cy="756" r="18" fill="#6B8F5E"/><circle cx="298" cy="754" r="18" fill="#6B8F5E"/><circle cx="368" cy="752" r="18" fill="#6B8F5E"/><circle cx="438" cy="750" r="18" fill="#6B8F5E"/><circle cx="508" cy="748" r="18" fill="#6B8F5E"/><circle cx="578" cy="757" r="18" fill="#6B8F5E"/><circle cx="648" cy="755" r="18" fill="#6B8F5E"/><circle cx="718" cy="753" r="18" fill="#6B8F5E"/><circle cx="788" cy="751" r="18" fill="#6B8F5E"/><circle cx="858" cy="749" r="18" fill="#6B8F5E"/><circle cx="928" cy="758" r="18" fill="#6B8F5E"/><circle cx="998" cy="756" r="18" fill="#6B8F5E"/><rect x="992" y="300" width="16" height="500" fill="#3A2A23"/><path d="M970 300h60l-12-46h-36z" fill="#3A2A23"/><circle cx="1000" cy="312" r="10" fill="#E9A93A"/><g class="huis"><rect x="1060" y="170" width="680" height="600" fill="#A65A43"/><rect x="1060" y="170" width="680" height="600" fill="url(#steen)"/><polygon points="1036,184 1400,36 1764,184" fill="#4A3329"/><rect x="1040" y="176" width="720" height="14" fill="#FBF7F0"/><rect x="1130" y="222" width="180" height="120" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="12"/><line x1="1220" y1="222" x2="1220" y2="342" stroke="#FBF7F0" stroke-width="8"/><rect x="1490" y="222" width="180" height="120" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="12"/><line x1="1580" y1="222" x2="1580" y2="342" stroke="#FBF7F0" stroke-width="8"/><rect x="1120" y="390" width="250" height="220" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="14"/><line x1="1245" y1="390" x2="1245" y2="610" stroke="#FBF7F0" stroke-width="9"/><line x1="1120" y1="470" x2="1370" y2="470" stroke="#FBF7F0" stroke-width="9"/><polygon points="1150,400 1200,400 1140,600 1125,600" fill="#fff" opacity=".25"/><rect x="1480" y="420" width="160" height="350" fill="#3D6B79"/><rect x="1500" y="440" width="120" height="120" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="6"/><rect x="1500" y="590" width="120" height="150" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="6"/><circle cx="1615" cy="600" r="8" fill="#E9A93A"/><rect x="1520" y="568" width="80" height="10" fill="#E9A93A"/></g><g class="sg" data-i="1"><rect x="1300" y="600" width="18" height="260" fill="#3A2A23"/><rect x="1482" y="600" width="18" height="260" fill="#3A2A23"/><rect x="1190" y="440" width="420" height="250" rx="14" fill="#FBF7F0" stroke="#3A2A23" stroke-width="9"/><text x="1400" y="505" text-anchor="middle" class="sv-w">Welkom</text><text x="1400" y="612" text-anchor="middle" class="sv-n">Noor</text><text x="1400" y="660" text-anchor="middle" class="sv-d">19 november 2026</text></g><rect x="1000" y="730" width="800" height="70" fill="#56784F"/><circle cx="1000" cy="732" r="40" fill="#56784F"/><circle cx="1056" cy="737" r="46" fill="#56784F"/><circle cx="1112" cy="733" r="43" fill="#56784F"/><circle cx="1168" cy="738" r="40" fill="#56784F"/><circle cx="1224" cy="734" r="46" fill="#56784F"/><circle cx="1280" cy="739" r="43" fill="#56784F"/><circle cx="1336" cy="735" r="40" fill="#56784F"/><circle cx="1392" cy="740" r="46" fill="#56784F"/><circle cx="1448" cy="736" r="43" fill="#56784F"/><circle cx="1504" cy="732" r="40" fill="#56784F"/><circle cx="1560" cy="737" r="46" fill="#56784F"/><circle cx="1616" cy="733" r="43" fill="#56784F"/><circle cx="1672" cy="738" r="40" fill="#56784F"/><circle cx="1728" cy="734" r="46" fill="#56784F"/><circle cx="1784" cy="739" r="43" fill="#56784F"/><circle cx="1028" cy="756" r="18" fill="#6B8F5E"/><circle cx="1098" cy="754" r="18" fill="#6B8F5E"/><circle cx="1168" cy="752" r="18" fill="#6B8F5E"/><circle cx="1238" cy="750" r="18" fill="#6B8F5E"/><circle cx="1308" cy="748" r="18" fill="#6B8F5E"/><circle cx="1378" cy="757" r="18" fill="#6B8F5E"/><circle cx="1448" cy="755" r="18" fill="#6B8F5E"/><circle cx="1518" cy="753" r="18" fill="#6B8F5E"/><circle cx="1588" cy="751" r="18" fill="#6B8F5E"/><circle cx="1658" cy="749" r="18" fill="#6B8F5E"/><circle cx="1728" cy="758" r="18" fill="#6B8F5E"/><circle cx="1798" cy="756" r="18" fill="#6B8F5E"/><rect x="1792" y="300" width="16" height="500" fill="#3A2A23"/><path d="M1770 300h60l-12-46h-36z" fill="#3A2A23"/><circle cx="1800" cy="312" r="10" fill="#E9A93A"/><g class="huis"><rect x="1860" y="170" width="680" height="600" fill="#BF7458"/><rect x="1860" y="170" width="680" height="600" fill="url(#steen)"/><polygon points="1836,184 2200,36 2564,184" fill="#4A3329"/><rect x="1840" y="176" width="720" height="14" fill="#FBF7F0"/><rect x="1930" y="222" width="180" height="120" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="12"/><line x1="2020" y1="222" x2="2020" y2="342" stroke="#FBF7F0" stroke-width="8"/><rect x="2290" y="222" width="180" height="120" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="12"/><line x1="2380" y1="222" x2="2380" y2="342" stroke="#FBF7F0" stroke-width="8"/><rect x="1920" y="390" width="250" height="220" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="14"/><line x1="2045" y1="390" x2="2045" y2="610" stroke="#FBF7F0" stroke-width="9"/><line x1="1920" y1="470" x2="2170" y2="470" stroke="#FBF7F0" stroke-width="9"/><polygon points="1950,400 2000,400 1940,600 1925,600" fill="#fff" opacity=".25"/><rect x="2280" y="420" width="160" height="350" fill="#7A3B2E"/><rect x="2300" y="440" width="120" height="120" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="6"/><rect x="2300" y="590" width="120" height="150" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="6"/><circle cx="2415" cy="600" r="8" fill="#E9A93A"/><rect x="2320" y="568" width="80" height="10" fill="#E9A93A"/></g><g class="sg" data-i="2"><rect x="2100" y="600" width="18" height="260" fill="#3A2A23"/><rect x="2282" y="600" width="18" height="260" fill="#3A2A23"/><rect x="1990" y="440" width="420" height="250" rx="14" fill="#FBF7F0" stroke="#3A2A23" stroke-width="9"/><text x="2200" y="505" text-anchor="middle" class="sv-w">Welkom</text><text x="2200" y="612" text-anchor="middle" class="sv-n">Daan</text><text x="2200" y="660" text-anchor="middle" class="sv-d">27 november 2026</text></g><rect x="1800" y="730" width="800" height="70" fill="#56784F"/><circle cx="1800" cy="732" r="40" fill="#56784F"/><circle cx="1856" cy="737" r="46" fill="#56784F"/><circle cx="1912" cy="733" r="43" fill="#56784F"/><circle cx="1968" cy="738" r="40" fill="#56784F"/><circle cx="2024" cy="734" r="46" fill="#56784F"/><circle cx="2080" cy="739" r="43" fill="#56784F"/><circle cx="2136" cy="735" r="40" fill="#56784F"/><circle cx="2192" cy="740" r="46" fill="#56784F"/><circle cx="2248" cy="736" r="43" fill="#56784F"/><circle cx="2304" cy="732" r="40" fill="#56784F"/><circle cx="2360" cy="737" r="46" fill="#56784F"/><circle cx="2416" cy="733" r="43" fill="#56784F"/><circle cx="2472" cy="738" r="40" fill="#56784F"/><circle cx="2528" cy="734" r="46" fill="#56784F"/><circle cx="2584" cy="739" r="43" fill="#56784F"/><circle cx="1828" cy="756" r="18" fill="#6B8F5E"/><circle cx="1898" cy="754" r="18" fill="#6B8F5E"/><circle cx="1968" cy="752" r="18" fill="#6B8F5E"/><circle cx="2038" cy="750" r="18" fill="#6B8F5E"/><circle cx="2108" cy="748" r="18" fill="#6B8F5E"/><circle cx="2178" cy="757" r="18" fill="#6B8F5E"/><circle cx="2248" cy="755" r="18" fill="#6B8F5E"/><circle cx="2318" cy="753" r="18" fill="#6B8F5E"/><circle cx="2388" cy="751" r="18" fill="#6B8F5E"/><circle cx="2458" cy="749" r="18" fill="#6B8F5E"/><circle cx="2528" cy="758" r="18" fill="#6B8F5E"/><circle cx="2598" cy="756" r="18" fill="#6B8F5E"/><rect x="2592" y="300" width="16" height="500" fill="#3A2A23"/><path d="M2570 300h60l-12-46h-36z" fill="#3A2A23"/><circle cx="2600" cy="312" r="10" fill="#E9A93A"/><g class="huis"><rect x="2660" y="170" width="680" height="600" fill="#9E5642"/><rect x="2660" y="170" width="680" height="600" fill="url(#steen)"/><polygon points="2636,184 3000,36 3364,184" fill="#4A3329"/><rect x="2640" y="176" width="720" height="14" fill="#FBF7F0"/><rect x="2730" y="222" width="180" height="120" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="12"/><line x1="2820" y1="222" x2="2820" y2="342" stroke="#FBF7F0" stroke-width="8"/><rect x="3090" y="222" width="180" height="120" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="12"/><line x1="3180" y1="222" x2="3180" y2="342" stroke="#FBF7F0" stroke-width="8"/><rect x="2720" y="390" width="250" height="220" fill="#BFD3D9" stroke="#FBF7F0" stroke-width="14"/><line x1="2845" y1="390" x2="2845" y2="610" stroke="#FBF7F0" stroke-width="9"/><line x1="2720" y1="470" x2="2970" y2="470" stroke="#FBF7F0" stroke-width="9"/><polygon points="2750,400 2800,400 2740,600 2725,600" fill="#fff" opacity=".25"/><rect x="3080" y="420" width="160" height="350" fill="#2E8550"/><rect x="3100" y="440" width="120" height="120" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="6"/><rect x="3100" y="590" width="120" height="150" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="6"/><circle cx="3215" cy="600" r="8" fill="#E9A93A"/><rect x="3120" y="568" width="80" height="10" fill="#E9A93A"/></g><g class="sg" data-i="3"><rect x="2900" y="600" width="18" height="260" fill="#3A2A23"/><rect x="3082" y="600" width="18" height="260" fill="#3A2A23"/><rect x="2790" y="440" width="420" height="250" rx="14" fill="#FBF7F0" stroke="#3A2A23" stroke-width="9"/><text x="3000" y="500" text-anchor="middle" class="sv-w">Welkom</text><text x="3000" y="580" text-anchor="middle" class="sv-n sv-n2">nieuw logo</text><image data-logo="penseel-icoon" href="assets/logos/penseel-icoon.svg" x="2838" y="602" width="66" height="66"/><image data-logo="bord-icoon" href="assets/logos/bord-icoon.svg" x="2924" y="602" width="66" height="66"/><image data-logo="vlag-icoon" href="assets/logos/vlag-icoon.svg" x="3010" y="602" width="66" height="66"/><image data-logo="gladiool-icoon" href="assets/logos/gladiool-icoon.svg" x="3096" y="602" width="66" height="66"/></g><rect x="2600" y="730" width="800" height="70" fill="#56784F"/><circle cx="2600" cy="732" r="40" fill="#56784F"/><circle cx="2656" cy="737" r="46" fill="#56784F"/><circle cx="2712" cy="733" r="43" fill="#56784F"/><circle cx="2768" cy="738" r="40" fill="#56784F"/><circle cx="2824" cy="734" r="46" fill="#56784F"/><circle cx="2880" cy="739" r="43" fill="#56784F"/><circle cx="2936" cy="735" r="40" fill="#56784F"/><circle cx="2992" cy="740" r="46" fill="#56784F"/><circle cx="3048" cy="736" r="43" fill="#56784F"/><circle cx="3104" cy="732" r="40" fill="#56784F"/><circle cx="3160" cy="737" r="46" fill="#56784F"/><circle cx="3216" cy="733" r="43" fill="#56784F"/><circle cx="3272" cy="738" r="40" fill="#56784F"/><circle cx="3328" cy="734" r="46" fill="#56784F"/><circle cx="3384" cy="739" r="43" fill="#56784F"/><circle cx="2628" cy="756" r="18" fill="#6B8F5E"/><circle cx="2698" cy="754" r="18" fill="#6B8F5E"/><circle cx="2768" cy="752" r="18" fill="#6B8F5E"/><circle cx="2838" cy="750" r="18" fill="#6B8F5E"/><circle cx="2908" cy="748" r="18" fill="#6B8F5E"/><circle cx="2978" cy="757" r="18" fill="#6B8F5E"/><circle cx="3048" cy="755" r="18" fill="#6B8F5E"/><circle cx="3118" cy="753" r="18" fill="#6B8F5E"/><circle cx="3188" cy="751" r="18" fill="#6B8F5E"/><circle cx="3258" cy="749" r="18" fill="#6B8F5E"/><circle cx="3328" cy="758" r="18" fill="#6B8F5E"/><circle cx="3398" cy="756" r="18" fill="#6B8F5E"/><rect x="0" y="790" width="3600" height="60" fill="#8FA57E"/><rect x="0" y="850" width="3600" height="50" fill="#D9CCB9"/><line x1="0" y1="850" x2="0" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="90" y1="850" x2="90" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="180" y1="850" x2="180" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="270" y1="850" x2="270" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="360" y1="850" x2="360" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="450" y1="850" x2="450" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="540" y1="850" x2="540" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="630" y1="850" x2="630" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="720" y1="850" x2="720" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="810" y1="850" x2="810" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="900" y1="850" x2="900" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="990" y1="850" x2="990" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="1080" y1="850" x2="1080" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="1170" y1="850" x2="1170" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="1260" y1="850" x2="1260" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="1350" y1="850" x2="1350" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="1440" y1="850" x2="1440" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="1530" y1="850" x2="1530" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="1620" y1="850" x2="1620" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="1710" y1="850" x2="1710" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="1800" y1="850" x2="1800" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="1890" y1="850" x2="1890" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="1980" y1="850" x2="1980" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="2070" y1="850" x2="2070" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="2160" y1="850" x2="2160" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="2250" y1="850" x2="2250" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="2340" y1="850" x2="2340" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="2430" y1="850" x2="2430" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="2520" y1="850" x2="2520" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="2610" y1="850" x2="2610" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="2700" y1="850" x2="2700" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="2790" y1="850" x2="2790" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="2880" y1="850" x2="2880" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="2970" y1="850" x2="2970" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="3060" y1="850" x2="3060" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="3150" y1="850" x2="3150" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="3240" y1="850" x2="3240" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="3330" y1="850" x2="3330" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="3420" y1="850" x2="3420" y2="900" stroke="#B8A894" stroke-width="3"/><line x1="3510" y1="850" x2="3510" y2="900" stroke="#B8A894" stroke-width="3"/></svg></div>
+  </div>
+</section>
+
+<style>
+.nu-head{max-width:860px;margin-bottom:clamp(32px,5vw,64px)}
 .nu-head p{margin-top:var(--s3)}
 .nu-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
 .nu-stage{position:sticky;top:96px;align-self:start}
-.nu-card{position:relative;background:var(--wit);border:1px solid var(--lijn);border-radius:var(--r);aspect-ratio:1/1;overflow:hidden}
+.nu-card{position:relative;background:var(--papier);border:1px solid var(--lijn);border-radius:var(--r);aspect-ratio:1/1;overflow:hidden}
 .st{position:absolute;inset:0;display:grid;place-items:center;padding:12%;opacity:0;transform:scale(.97);transition:opacity .5s,transform .6s cubic-bezier(.2,.8,.2,1)}
 .nu-stage[data-step="1"] .st1,.nu-stage[data-step="2"] .st2,.nu-stage[data-step="3"] .st3,.nu-stage[data-step="4"] .st4{opacity:1;transform:none}
-.st2 svg{width:100%;height:100%}
 .st1 img{position:absolute;inset:14%;width:72%;height:72%;object-fit:contain}
-.st4 .half:first-child img{position:absolute;inset:18% 12%;width:76%;height:64%;object-fit:contain}
-.hook{fill:none;stroke:var(--fram);stroke-width:46;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 1s .2s cubic-bezier(.4,0,.2,1)}
+.st2 svg{width:100%;height:100%}
+.st2 .scr{position:absolute;right:8%;bottom:9%;transform:rotate(-4deg)}
+.hook{fill:none;stroke:var(--kor);stroke-width:46;stroke-linecap:round;stroke-dasharray:900;stroke-dashoffset:900;transition:stroke-dashoffset 1s .2s cubic-bezier(.4,0,.2,1)}
 .nu-stage[data-step="2"] .hook{stroke-dashoffset:0}
 .st3{padding:10%;align-content:center;gap:var(--s4)}
 .sizes{display:flex;align-items:flex-end;justify-content:center;gap:clamp(16px,3vw,32px)}
-.sizes figure{margin:0;white-space:nowrap;display:grid;justify-items:center;gap:8px;font-size:13px;color:var(--inkt2)}
+.sizes figure{margin:0;white-space:nowrap;display:grid;justify-items:center;gap:8px;font-size:13px;color:var(--wal2)}
 .sizes img{object-fit:contain}
-.zoom16{display:grid;justify-items:center;gap:8px;font-size:14px;color:var(--inkt2)}
+.zoom16{display:grid;justify-items:center;gap:8px;font-size:14px;color:var(--wal2)}
 .zoom16 canvas{width:128px;height:128px;image-rendering:pixelated;border-radius:8px;outline:1px solid var(--lijn)}
 .st4{padding:0;grid-template-rows:1fr 1fr}
-.st4 .half{width:100%;height:100%;display:grid;place-items:center;position:relative}
+.st4 .half{width:100%;height:100%;position:relative}
+.st4 .half:first-child img{position:absolute;inset:18% 12%;width:76%;height:64%;object-fit:contain}
 .st4 .half img.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
-.st4 .half span{position:absolute;left:12px;bottom:12px;background:var(--wit);font-size:13px;padding:4px 10px;border-radius:999px}
+.st4 .half span{position:absolute;left:12px;bottom:12px;background:var(--papier);font-size:13px;padding:4px 10px;border-radius:999px}
 .steps{list-style:none;margin:0;padding:0}
-.steps li{min-height:72vh;display:flex;flex-direction:column;justify-content:center;opacity:.38;transition:opacity .4s}
+.steps li{min-height:72vh;display:flex;flex-direction:column;justify-content:center;opacity:.35;transition:opacity .4s}
 .steps li.on{opacity:1}
-.steps h3{font-size:clamp(24px,2.6vw,32px);margin-bottom:var(--s2)}
+.steps h3{font-family:"Caveat Brush",cursive;font-weight:400;font-size:clamp(34px,3.6vw,48px);line-height:1.05;margin-bottom:var(--s2)}
 .steps p{max-width:30em}
 .steps li:first-child{min-height:56vh;justify-content:flex-start}
 @media (max-width:899px){
   .nu-grid{grid-template-columns:minmax(0,1fr);gap:0}
-  .nu-stage{top:64px;z-index:2;padding:var(--s1) 0 var(--s2);background:var(--room)}
+  .nu-stage{top:64px;z-index:2;padding:var(--s1) 0 var(--s2);background:var(--zand)}
   .nu-card{aspect-ratio:auto;height:34vh;width:100%}
   .steps li,.steps li:first-child{min-height:68vh;display:block;padding-top:var(--s3)}
   .steps li>div{position:sticky;top:calc(64px + 34vh + 40px)}
-  .st{padding:6% 10%}
-  .st3{grid-template-columns:auto auto;gap:var(--s4)}
-  .zoom16 canvas{width:96px;height:96px}
+  .st{padding:6% 10%}.st3{grid-template-columns:auto auto;gap:var(--s4)}.zoom16 canvas{width:96px;height:96px}
 }
 </style>
 <section id="nu" class="band" aria-labelledby="t-nu">
   <div class="wrap nu-head">
-    <h2 id="t-nu">Het huidige logo vertelt het goede verhaal, in de verkeerde vorm</h2>
-    <p class="lead">Het concept is sterk, daar blijven we bij. Wat schuurt, zit in hoe het getekend is.</p>
+    <h2 id="t-nu" class="sec-h">Het huidige logo vertelt het goede verhaal, in de verkeerde vorm</h2>
+    <p class="lead">Het idee klopt: een bord, een brug, roze en blauw samen. Wat schuurt, zit in hoe het getekend is.</p>
   </div>
   <div class="wrap nu-grid">
     <div class="nu-stage" data-step="1">
@@ -166,6 +212,7 @@ figcaption{font-size:14px;color:var(--inkt2);margin-top:10px}
             <path fill="#1F3050" d="M408 1069L1522 1069A49 49 0 0 0 1522 971L408 971A49 49 0 0 0 408 1069Z"/>
             <path class="hook" d="M965 1600L965 1690A120 120 0 0 1 725 1690"/>
           </svg>
+          <span class="scr">zo lees je het: een paraplu</span>
         </div>
         <div class="st st3">
           <div class="sizes">
@@ -185,33 +232,33 @@ figcaption{font-size:14px;color:var(--inkt2);margin-top:10px}
       <li data-s="1" class="on"><div><h3>Het verhaal klopt</h3><p>Een bord op een paal, bogen als een brug erboven, roze en blauw altijd samen. Alles wat Geboortebord Nijmegen wil zeggen, zit erin.</p></div></li>
       <li data-s="2"><div><h3>Maar je ziet eerst een paraplu</h3><p>Twee bogen boven een T lezen in één oogopslag als een parasol. Het bord en de brug moet je erbij uitleggen, en een logo krijgt die uitleg nooit.</p></div></li>
       <li data-s="3"><div><h3>Klein lopen de bogen in elkaar</h3><p>In een browsertab of als ronde Instagram-avatar zakken de dunne lijnen weg. Op 16 pixels blijft een grijzige paraplu over, en het roze en blauw vloeien samen.</p></div></li>
-      <li data-s="4"><div><h3>Strak, waar het merk warm is</h3><p>Gelijke lijndiktes en perfecte cirkels, terwijl elk bord met de hand wordt gemaakt, met de naam en geboortedatum erop. Het logo voelt digitaal, het product voelt gemaakt.</p></div></li>
+      <li data-s="4"><div><h3>Strak, waar het merk warm is</h3><p>Gelijke lijndiktes en perfecte cirkels, terwijl elk bord met de hand wordt gemaakt. Het logo voelt digitaal, het product voelt gemaakt.</p></div></li>
     </ol>
   </div>
 </section>
 
 <style>
-.doel{background:var(--pblauw)}
+.doel{background:var(--wal);color:var(--zand)}
 .doel-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(32px,5vw,80px);align-items:start}
 .doel-grid>div:first-child{position:sticky;top:110px}
-.doel h2{font-size:clamp(32px,4.2vw,48px)}
-.doel-grid>div:first-child p{margin-top:var(--s3)}
+.doel-grid>div:first-child p{margin-top:var(--s3);color:#D9CBB8}
 .goals{list-style:none;margin:0;padding:0;display:grid;gap:clamp(24px,4vh,48px)}
-.goals li{display:grid;gap:6px;padding-bottom:clamp(24px,4vh,48px);border-bottom:1px solid var(--lijn)}
+.goals li{display:grid;gap:6px;padding-bottom:clamp(24px,4vh,48px);border-bottom:1px solid rgba(245,237,224,.18)}
 .goals li:last-child{border:0}
-.goals b{font-weight:500;font-size:clamp(34px,5vw,60px);line-height:1.02;letter-spacing:-.02em}
-.goals span{font-size:18px}
+.goals b{font-family:"Caveat Brush",cursive;font-weight:400;font-size:clamp(48px,7vw,92px);line-height:.95;color:var(--oker)}
+.goals li:nth-child(2n) b{color:#F08A63}
+.goals span{font-size:18px;color:#D9CBB8}
 @supports (animation-timeline:view()){
   .goals li{animation:lit linear both;animation-timeline:view();animation-range:entry 10% cover 42%}
-  @keyframes lit{from{opacity:.3;transform:translateX(-12px)}}
+  @keyframes lit{from{opacity:.25;transform:translateX(-24px) rotate(-1deg)}}
 }
 @media (max-width:899px){.doel-grid{grid-template-columns:minmax(0,1fr)}.doel-grid>div:first-child{position:static}}
 </style>
 <section class="band doel" aria-labelledby="t-doel">
   <div class="wrap doel-grid">
     <div>
-      <h2 id="t-doel">Wat het nieuwe logo moet doen</h2>
-      <p>Vijf eisen, dezelfde voor elke richting. Hierop hebben we de finalisten gekozen, en hierop kun je ze naast elkaar leggen.</p>
+      <h2 id="t-doel" class="sec-h">Wat het nieuwe logo moet doen</h2>
+      <p>Vijf eisen, dezelfde voor elke richting. Hierop zijn de finalisten gekozen, en hierop kun je ze naast elkaar leggen.</p>
     </div>
     <ul class="goals">
       <li><b>Warm</b><span>Het voelt als een felicitatie, niet als een bedrijf.</span></li>
@@ -225,40 +272,82 @@ figcaption{font-size:14px;color:var(--inkt2);margin-top:10px}
 
 <style>
 .ri-intro{padding-bottom:0}
-.ri-intro p{margin-top:var(--s3);max-width:40em}
-.ch{background:var(--band,var(--room));padding-block:clamp(56px,8vw,112px)}
+.ri-intro .lead{margin-top:var(--s3)}
+.ch{background:var(--band,var(--zand));padding-block:clamp(56px,8vw,112px)}
 .ch-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,80px);min-height:135vh}
 .ch.flip .ch-text{order:2}
-.ch-text{padding-block:4vh 16vh}
-.ch-num{font-size:15px;color:var(--inkt2);margin-bottom:var(--s2)}
-.ch h2{font-size:clamp(40px,5vw,60px)}
-.idea{font-size:clamp(21px,2vw,26px);line-height:1.35;margin-top:var(--s2);font-weight:500;color:var(--delft)}
+.ch-text{padding-block:4vh 12vh}
+.ch-num{color:var(--kort);margin-bottom:var(--s1)}
+.ch .nm{font-size:clamp(52px,6.4vw,84px);line-height:1}
+.nm-dm{font-family:"DM Sans",sans-serif!important;font-weight:500!important;letter-spacing:-.03em;font-size:clamp(44px,5.4vw,72px)!important}
+.nm-mans{font-family:Mansalva,cursive!important}
+.nm-play{font-family:"Playpen Sans",sans-serif!important;font-weight:700!important;font-size:clamp(44px,5.4vw,72px)!important;letter-spacing:-.02em}
+.idea{font-family:"Playpen Sans",sans-serif;font-size:clamp(20px,1.9vw,24px);line-height:1.35;margin-top:var(--s2);font-weight:500;color:var(--kort)}
 .ch-text>p.story{margin-top:var(--s3);max-width:32em}
-.spec{margin-top:var(--s4);background:var(--wit);border:1px solid var(--lijn);border-radius:var(--r);padding:var(--s3);display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--s3);align-items:center}
-.spec .ic{width:96px;height:96px;object-fit:contain}
-.spec .lg{width:100%;max-width:280px;height:auto}
-.sw{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;margin:0;padding:var(--s2) 0 0;border-top:1px solid var(--lijn);font-size:14px;color:var(--inkt2)}
+.spec{margin-top:var(--s4);background:var(--papier);border:1px solid var(--lijn);border-radius:var(--r);padding:var(--s3);display:grid;grid-template-columns:132px minmax(0,1fr);gap:var(--s3);align-items:center}
+.anim{width:132px;height:132px;cursor:pointer;border-radius:16px}
+.anim svg,.anim img{width:100%;height:100%;object-fit:contain;display:block;overflow:visible}
+.anim path{transition:fill .6s ease}
+.spec .lg{width:100%;max-width:300px;height:auto}
+.sw{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;margin:0;padding:var(--s2) 0 0;border-top:1px solid var(--lijn);font-size:14px;color:var(--wal2)}
 .sw li{display:flex;align-items:center;gap:8px}
-.sw i{width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(31,48,80,.18)}
-.ch h3{font-size:19px;margin-top:var(--s4);margin-bottom:var(--s1)}
+.sw i,.pal i{width:16px;height:16px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(58,42,35,.2)}
+.pal{grid-column:1/-1;border:0;border-top:1px solid var(--lijn);margin:0;padding:var(--s2) 0 0;min-width:0}
+.pal legend{padding:0;margin-bottom:10px;float:left;width:100%;display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.pal legend .scr{font-size:18px}
+.pal .opts{clear:both;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pal button{display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 12px;border-radius:14px;border:1.5px solid var(--lijn);background:transparent;text-align:left;font-size:15px;transition:border-color .2s,background .2s,transform .3s cubic-bezier(.3,1.5,.5,1)}
+.pal button:hover{border-color:var(--wal2)}
+.pal button[aria-checked=true]{border-color:var(--wal);background:#fff;transform:scale(1.02)}
+.pal .dots{display:flex}.pal .dots i{margin-left:-5px}.pal .dots i:first-child{margin-left:0}
+.ch h3{font-size:18px;margin-top:var(--s4);margin-bottom:var(--s1)}
 .pro{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .pro li{position:relative;padding-left:30px}
-.pro li::before{content:"";position:absolute;left:0;top:.5em;width:10px;height:10px;border-radius:50%;background:var(--fram);box-shadow:6px 0 0 var(--delft)}
-.risk{margin-top:var(--s3);padding:var(--s2) var(--s3);border-radius:14px;background:rgba(242,166,90,.18);font-size:16px}
+.pro li::before{content:"";position:absolute;left:0;top:.45em;width:18px;height:9px;border-radius:2px 6px 3px 8px;background:var(--kor);transform:rotate(-8deg)}
+.risk{margin-top:var(--s3);padding:var(--s2) var(--s3);border-radius:14px;background:rgba(233,169,58,.22);font-size:16px}
 .risk b{font-weight:500}
 .stage{position:sticky;top:96px;align-self:start;margin:0}
-.frame{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/2;background:#d8c9b8;box-shadow:0 1px 0 var(--lijn),0 24px 48px -28px rgba(31,48,80,.45)}
+.frame{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/2;background:#d8c9b8;box-shadow:0 1px 0 var(--lijn),0 28px 50px -30px rgba(58,42,35,.55);transform:rotate(var(--tilt,-.6deg))}
 .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .frame .met{clip-path:inset(0 calc(100% - var(--p) * 100%) 0 0)}
-.seam{position:absolute;top:0;bottom:0;left:calc(var(--p) * 100%);width:3px;margin-left:-1.5px;background:var(--wit);box-shadow:0 0 12px rgba(31,48,80,.35);opacity:calc(min(var(--p),1 - var(--p)) * 12)}
+.seam{position:absolute;top:0;bottom:0;left:calc(var(--p) * 100%);width:4px;margin-left:-2px;background:var(--papier);box-shadow:0 0 14px rgba(58,42,35,.4);opacity:calc(min(var(--p),1 - var(--p)) * 12)}
 .stage[data-man] .frame{transition:--p .8s cubic-bezier(.3,.7,.2,1)}
-.stage figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:12px}
-.state{font-weight:500;color:var(--inkt)}
-.tg{border:1px solid var(--lijn);background:var(--wit);border-radius:999px;padding:10px 16px;min-height:44px;font-size:15px}
-.tg:hover{border-color:var(--delft)}
+.stage figcaption{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:14px}
+.state{font-family:"Playpen Sans",sans-serif;font-weight:500;color:var(--wal)}
+.tg{border:1px solid var(--lijn);background:var(--papier);border-radius:999px;padding:10px 16px;min-height:44px;font-size:15px}
+.tg:hover{border-color:var(--wal2)}
+/* opbouw-animaties per logo */
+.anim.pre path{opacity:0}
+.anim.play path{transform-box:fill-box;animation:fadein .5s both}
+@keyframes fadein{from{opacity:0}}
+.lg-penseel.play .p0{transform-origin:50% 0;animation:growY .55s cubic-bezier(.3,1.4,.5,1) both}
+.lg-penseel.play .p1{animation:wipeX .9s .3s cubic-bezier(.7,0,.2,1) both}
+.lg-bord.play .p1{transform-origin:50% 50%;animation:pop .7s cubic-bezier(.3,1.6,.5,1) both}
+.lg-bord.play .p2{animation:fadein .4s .15s both}
+.lg-bord.play .p3{animation:wipeUp .7s .45s cubic-bezier(.6,0,.2,1) both}
+.lg-bord.play .p4{animation:wipeUp .7s .65s cubic-bezier(.6,0,.2,1) both}
+.lg-bord.play .p5{transform-origin:50% 50%;animation:growX .5s .95s cubic-bezier(.3,1.4,.5,1) both}
+.lg-bord.play .p0{transform-origin:50% 0;animation:growY .5s .25s cubic-bezier(.3,1.4,.5,1) both}
+.lg-vlag.play .p8{transform-origin:50% 50%;animation:growX .5s cubic-bezier(.3,1.3,.5,1) both}
+.lg-vlag.play .p7{animation:wipeX .8s .25s cubic-bezier(.6,0,.2,1) both}
+.lg-vlag.play .p0{transform-origin:0 50%;animation:growX .45s .85s ease-out both}
+.lg-vlag.play :is(.p1,.p2,.p3,.p4,.p5,.p6){transform-origin:50% 0;animation:flag .8s cubic-bezier(.3,1.6,.5,1) both}
+.lg-vlag.play .p1{animation-delay:1.1s}.lg-vlag.play .p2{animation-delay:1.18s}.lg-vlag.play .p3{animation-delay:1.26s}.lg-vlag.play .p4{animation-delay:1.34s}.lg-vlag.play .p5{animation-delay:1.42s}.lg-vlag.play .p6{animation-delay:1.5s}
+.lg-gladiool.play .p0{transform-origin:50% 100%;animation:growY .8s cubic-bezier(.4,0,.2,1) both}
+.lg-gladiool.play :is(.p1,.p2,.p3,.p4,.p5,.p6,.p7,.p8,.p9,.p10,.p11,.p12,.p13,.p14,.p15,.p16,.p17,.p18,.p19){transform-origin:50% 50%;animation:bloom .55s cubic-bezier(.3,1.7,.5,1) both}
+.lg-gladiool.play .p6{animation-delay:.5s}.lg-gladiool.play .p7{animation-delay:.6s}.lg-gladiool.play .p8{animation-delay:.7s}.lg-gladiool.play .p9{animation-delay:.8s}.lg-gladiool.play .p10{animation-delay:.9s}.lg-gladiool.play .p11{animation-delay:1s}.lg-gladiool.play .p12{animation-delay:1.1s}
+.lg-gladiool.play .p1{animation-delay:1.2s}.lg-gladiool.play .p2{animation-delay:1.27s}.lg-gladiool.play .p3{animation-delay:1.34s}.lg-gladiool.play .p4{animation-delay:1.41s}.lg-gladiool.play .p5{animation-delay:1.48s}
+.lg-gladiool.play .p13{animation-delay:.7s}.lg-gladiool.play .p14{animation-delay:.8s}.lg-gladiool.play .p15{animation-delay:.9s}.lg-gladiool.play .p16{animation-delay:1s}.lg-gladiool.play .p17{animation-delay:1.1s}.lg-gladiool.play .p18{animation-delay:1.2s}.lg-gladiool.play .p19{animation-delay:1.3s}
+@keyframes growY{from{transform:scaleY(0)}}
+@keyframes growX{from{transform:scaleX(0)}}
+@keyframes pop{from{transform:scale(.4) rotate(-8deg);opacity:0}}
+@keyframes bloom{from{transform:scale(0) rotate(-40deg)}}
+@keyframes flag{from{transform:translateY(-40%) rotate(-35deg);opacity:0}}
+@keyframes wipeX{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes wipeUp{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0 0 0 0)}}
 @supports (animation-timeline:view()){
-  .ch-text>*{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
-  @keyframes rise{from{opacity:.35;transform:translateY(28px)}}
+  .ch-text>*{animation:rise2 linear both;animation-timeline:view();animation-range:entry 0% entry 70%}
+  @keyframes rise2{from{opacity:.35;transform:translateY(28px)}}
 }
 @media (max-width:899px){
   .ch-grid{grid-template-columns:minmax(0,1fr);min-height:0;gap:var(--s4)}
@@ -266,24 +355,24 @@ figcaption{font-size:14px;color:var(--inkt2);margin-top:10px}
   .ch-text{padding-block:0}
   .stage{position:relative;top:auto;order:-1}
 }
-@media (max-width:600px){.ch .wrap{padding-inline:20px}.frame{margin-inline:-20px;border-radius:0}.spec{grid-template-columns:minmax(0,1fr)}.spec .ic{width:80px;height:80px}}
+@media (max-width:600px){.ch .wrap{padding-inline:20px}.frame{margin-inline:-20px;border-radius:0;transform:none}.spec{grid-template-columns:minmax(0,1fr)}.anim{width:112px;height:112px}.pal .opts{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="richtingen" class="band ri-intro" aria-labelledby="t-ri">
   <div class="wrap">
-    <h2 id="t-ri" class="sec-h">Vijf richtingen, elk met één idee</h2>
-    <p class="lead">Van losjes geschilderd tot helder en compact. Elke richting is in één zin te vertellen. Scroll door een hoofdstuk en het logo verschijnt op het product.</p>
+    <h2 id="t-ri" class="sec-h">Vier richtingen, elk met één idee</h2>
+    <p class="lead">Van één losse kwaststreek tot een bloem uit de Vierdaagse. Elke richting is in één zin te vertellen. Scroll door een hoofdstuk en het logo verschijnt op het product. Tik op een beeldmerk om het opnieuw te zien opbouwen.</p>
   </div>
 </section>
 
 <article id="penseel" class="ch" aria-labelledby="t-penseel">
   <div class="wrap ch-grid">
     <div class="ch-text">
-      <p class="ch-num">Richting 1 van 5</p>
-      <h2 id="t-penseel">Penseelstreek</h2>
+      <p class="ch-num lab">Richting 1 van 4</p>
+      <h2 id="t-penseel" class="nm nm-dm">Penseelstreek</h2>
       <p class="idea">Het bord is één streek verf.</p>
-      <p class="story">Elk bord wordt met de hand gemaakt. Dit logo laat precies dat moment zien: één vlotte streek op een paal, en je ziet een bord. Het is het meest directe idee van de vijf, en het meest losse.</p>
+      <p class="story">Elk bord wordt met de hand gemaakt. Dit logo laat precies dat moment zien: één vlotte streek op een paal, en je ziet een bord. Het is het meest directe idee van de vier, en het meest losse.</p>
       <div class="spec">
-        <img class="ic" src="assets/logos/penseel-icoon.svg" alt="Beeldmerk Penseelstreek">
+        <div class="anim lg-penseel" data-svg="penseel-icoon" role="img" aria-label="Beeldmerk Penseelstreek"><img src="assets/logos/penseel-icoon.svg" alt=""></div>
         <img class="lg" src="assets/logos/penseel-logo.svg" alt="Liggend logo Penseelstreek" width="711" height="256">
         <ul class="sw" aria-label="Kleuren"><li><i style="--c:#E1623F"></i>Terracotta</li><li><i style="--c:#3A2A23"></i>Walnoot</li></ul>
       </div>
@@ -302,69 +391,69 @@ figcaption{font-size:14px;color:var(--inkt2);margin-top:10px}
   </div>
 </article>
 
-<article id="bord" class="ch flip" style="--band:var(--proze)" aria-labelledby="t-bord">
+<article id="bord" class="ch flip" style="--band:#EFE3D0;--tilt:.6deg" aria-labelledby="t-bord">
   <div class="wrap ch-grid">
     <div class="ch-text">
-      <p class="ch-num">Richting 2 van 5</p>
-      <h2 id="t-bord">Geschilderd bord</h2>
+      <p class="ch-num lab">Richting 2 van 4</p>
+      <h2 id="t-bord" class="nm">Geschilderd bord</h2>
       <p class="idea">Een bord met de Waalbrug erop geschilderd.</p>
-      <p class="story">Het idee van het huidige logo, bord en brug, maar nu zoals het echt in de tuin staat: een licht bord met een geschilderde rand en de brug in warme kleuren. Het water is weg, de boog blijft.</p>
+      <p class="story">Het idee van het huidige logo, bord en brug, maar nu zoals het echt in de tuin staat: een licht bord met een geschilderde rand en de brug erop. Het water is weg, de boog blijft. De kleuren kies je zelf.</p>
       <div class="spec">
-        <img class="ic" src="assets/logos/bord-icoon.svg" alt="Beeldmerk Geschilderd bord">
-        <img class="lg" src="assets/logos/bord-logo.svg" alt="Liggend logo Geschilderd bord" width="689" height="256">
-        <ul class="sw" aria-label="Kleuren"><li><i style="--c:#3A2A23"></i>Walnoot</li><li><i style="--c:#E1623F"></i>Terracotta</li><li><i style="--c:#E9A93A"></i>Oker</li><li><i style="--c:#F5EDE0"></i>Zand</li></ul>
+        <div class="anim lg-bord" data-svg="bord-icoon" role="img" aria-label="Beeldmerk Geschilderd bord"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg" alt=""></div>
+        <img class="lg" data-logo="bord-logo" src="assets/logos/bord-logo.svg" alt="Liggend logo Geschilderd bord" width="689" height="256">
+        <fieldset class="pal" data-fam="bord"><legend><span class="lab">Kies de kleuren</span><span class="scr">probeer maar</span></legend><div class="opts" role="radiogroup" aria-label="Kleuren voor Geschilderd bord"></div></fieldset>
       </div>
       <h3>Waarom het werkt</h3>
       <ul class="pro">
         <li>Het houdt het verhaal van het huidige logo vast.</li>
         <li>Bord en brug lees je in één blik; geen paraplu meer.</li>
-        <li>Werkt als stempel, label en sticker.</li>
+        <li>Werkt als stempel, label en sticker, in elke kleurenset.</li>
       </ul>
-      <p class="risk"><b>Let op:</b> in oranje en geel leest de boog ook als regenboog. Dat kan charmant zijn, maar het is een tweede betekenis.</p>
+      <p class="risk"><b>Let op:</b> in warme tinten leest de boog ook als regenboog. Dat kan charmant zijn, maar het is een tweede betekenis.</p>
     </div>
     <figure class="stage">
-      <div class="frame"><img class="leeg" src="assets/bord-leeg.webp" srcset="assets/bord-leeg-sm.webp 800w, assets/bord-leeg.webp 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img class="met" src="assets/bord-logo.webp" srcset="assets/bord-logo-sm.webp 800w, assets/bord-logo.webp 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Geboortebord met Welkom Sem in een voortuin, met aan de paal een houten label met het logo Geschilderd bord." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
+      <div class="frame"><img class="leeg" src="assets/bord-leeg.webp" srcset="assets/bord-leeg-sm.webp 800w, assets/bord-leeg.webp 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img class="met" data-fam="bord" src="assets/bord-logo-origineel.webp" srcset="assets/bord-logo-origineel-sm.webp 800w, assets/bord-logo-origineel.webp 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Geboortebord met Welkom Sem in een voortuin, met aan de paal een houten label met het logo Geschilderd bord." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
       <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">Getekende scène</span></figcaption>
     </figure>
   </div>
 </article>
 
-<article id="vlag" class="ch" aria-labelledby="t-vlag">
+<article id="vlag" class="ch" style="--tilt:-.8deg" aria-labelledby="t-vlag">
   <div class="wrap ch-grid">
     <div class="ch-text">
-      <p class="ch-num">Richting 3 van 5</p>
-      <h2 id="t-vlag">Vlag uit</h2>
+      <p class="ch-num lab">Richting 3 van 4</p>
+      <h2 id="t-vlag" class="nm nm-mans">Vlag uit</h2>
       <p class="idea">De Waalbrug hangt vol vlaggetjes.</p>
-      <p class="story">Als er in Nijmegen iets te vieren is, gaat de vlag uit. Hier hangt de brug vol vlaggetjes in oranje en groen, de kleuren van de Vierdaagse. Eén getekende boog, een slinger, en de hele stad viert mee.</p>
+      <p class="story">Als er in Nijmegen iets te vieren is, gaat de vlag uit. Hier hangt de brug vol vlaggetjes. Eén getekende boog, een slinger, en de hele stad viert mee. Welke vlaggen er hangen, kies je zelf.</p>
       <div class="spec">
-        <img class="ic" src="assets/logos/vlag-icoon.svg" alt="Beeldmerk Vlag uit">
-        <img class="lg" src="assets/logos/vlag-logo.svg" alt="Liggend logo Vlag uit" width="904" height="256">
-        <ul class="sw" aria-label="Kleuren"><li><i style="--c:#3A2A23"></i>Walnoot</li><li><i style="--c:#EF7D2D"></i>Oranje</li><li><i style="--c:#2E8550"></i>Groen</li></ul>
+        <div class="anim lg-vlag" data-svg="vlag-icoon" role="img" aria-label="Beeldmerk Vlag uit"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg" alt=""></div>
+        <img class="lg" data-logo="vlag-logo" src="assets/logos/vlag-logo.svg" alt="Liggend logo Vlag uit" width="904" height="256">
+        <fieldset class="pal" data-fam="vlag"><legend><span class="lab">Kies de vlaggen</span><span class="scr">ook de slinger bovenaan doet mee</span></legend><div class="opts" role="radiogroup" aria-label="Kleuren voor Vlag uit"></div></fieldset>
       </div>
       <h3>Waarom het werkt</h3>
       <ul class="pro">
         <li>Feestelijk zonder de gebruikelijke ooievaars en rompertjes.</li>
-        <li>Echt Nijmeegs: de brug en de Vierdaagsekleuren.</li>
+        <li>Echt Nijmeegs: de brug, en in oranje en groen de Vierdaagse.</li>
         <li>De slinger is vanzelf een patroon voor verpakking en social.</li>
       </ul>
       <p class="risk"><b>Let op:</b> het beeldmerk is breed. Voor een vierkant icoon is een eigen, compactere versie nodig.</p>
     </div>
     <figure class="stage">
-      <div class="frame"><img class="leeg" src="assets/vlag-leeg.webp" srcset="assets/vlag-leeg-sm.webp 800w, assets/vlag-leeg.webp 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img class="met" src="assets/vlag-logo.webp" srcset="assets/vlag-logo-sm.webp 800w, assets/vlag-logo.webp 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Canvas tas met het logo Vlag uit, aan een haakje onder een slinger oranje en groene vlaggetjes." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
+      <div class="frame"><img class="leeg" src="assets/vlag-leeg.webp" srcset="assets/vlag-leeg-sm.webp 800w, assets/vlag-leeg.webp 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img class="met" data-fam="vlag" src="assets/vlag-logo-vierdaagse.webp" srcset="assets/vlag-logo-vierdaagse-sm.webp 800w, assets/vlag-logo-vierdaagse.webp 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Canvas tas met het logo Vlag uit, aan een haakje onder een slinger vlaggetjes." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
       <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">Getekende scène</span></figcaption>
     </figure>
   </div>
 </article>
 
-<article id="gladiool" class="ch flip" style="--band:var(--pblauw)" aria-labelledby="t-gladiool">
+<article id="gladiool" class="ch flip" style="--band:#E8E6D6;--tilt:.5deg" aria-labelledby="t-gladiool">
   <div class="wrap ch-grid">
     <div class="ch-text">
-      <p class="ch-num">Richting 4 van 5</p>
-      <h2 id="t-gladiool">Gladiool</h2>
+      <p class="ch-num lab">Richting 4 van 4</p>
+      <h2 id="t-gladiool" class="nm nm-play">Gladiool</h2>
       <p class="idea">Een gladiool, zoals bij de finish van de Vierdaagse.</p>
       <p class="story">Wie in Nijmegen binnenkomt, krijgt een gladiool. Na vier dagen lopen, en na negen maanden wachten ook. Het logo is een tak gladiolen, met de hand getekend, in warm oranje.</p>
       <div class="spec">
-        <img class="ic" src="assets/logos/gladiool-icoon.svg" alt="Beeldmerk Gladiool">
+        <div class="anim lg-gladiool" data-svg="gladiool-icoon" role="img" aria-label="Beeldmerk Gladiool"><img src="assets/logos/gladiool-icoon.svg" alt=""></div>
         <img class="lg" src="assets/logos/gladiool-logo.svg" alt="Liggend logo Gladiool" width="573" height="256">
         <ul class="sw" aria-label="Kleuren"><li><i style="--c:#E1623F"></i>Terracotta</li><li><i style="--c:#E9A93A"></i>Oker</li><li><i style="--c:#56784F"></i>Bladgroen</li><li><i style="--c:#3A2A23"></i>Walnoot</li></ul>
       </div>
@@ -383,86 +472,59 @@ figcaption{font-size:14px;color:var(--inkt2);margin-top:10px}
   </div>
 </article>
 
-<article id="postzegel" class="ch" aria-labelledby="t-postzegel">
-  <div class="wrap ch-grid">
-    <div class="ch-text">
-      <p class="ch-num">Richting 5 van 5</p>
-      <h2 id="t-postzegel">Postzegel</h2>
-      <p class="idea">Het nieuws voor de hele straat, met een bord als postzegel.</p>
-      <p class="story">Vroeger stuurde je een geboortekaartje, nu zet je een bord in de tuin. Dit logo verbindt de twee: een postzegel met een bord erop. Teruggebracht tot drie vormen, een vlak, een bord en een tandrand, zodat hij ook klein overeind blijft.</p>
-      <div class="spec">
-        <img class="ic" src="assets/logos/postzegel-icoon.svg" alt="Beeldmerk Postzegel">
-        <img class="lg" src="assets/logos/postzegel-logo.svg" alt="Liggend logo Postzegel" width="680" height="256">
-        <ul class="sw" aria-label="Kleuren"><li><i style="--c:#3D6B79"></i>Petrol</li><li><i style="--c:#E1623F"></i>Terracotta</li><li><i style="--c:#F5EDE0"></i>Zand</li><li><i style="--c:#3A2A23"></i>Walnoot</li></ul>
-      </div>
-      <h3>Waarom het werkt</h3>
-      <ul class="pro">
-        <li>Een compact vierkant: ideaal als avatar, favicon en sticker.</li>
-        <li>Het bord staat centraal en het verhaal past in één zin.</li>
-        <li>De tandrand is een eigen detail dat je overal kunt inzetten.</li>
-      </ul>
-      <p class="risk"><b>Let op:</b> postzegels zijn een bekend beeld. Kleur en bord moeten hem eigen maken, en dat vraagt discipline in het gebruik.</p>
-    </div>
-    <figure class="stage">
-      <div class="frame"><img class="leeg" src="assets/postzegel-leeg.webp" srcset="assets/postzegel-leeg-sm.webp 800w, assets/postzegel-leeg.webp 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img class="met" src="assets/postzegel-logo.webp" srcset="assets/postzegel-logo-sm.webp 800w, assets/postzegel-logo.webp 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Envelop voor de hele straat in de Hertogstraat, met het Postzegel-logo als postzegel en een poststempel uit Nijmegen." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
-      <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">Getekende scène</span></figcaption>
-    </figure>
-  </div>
-</article>
-
 <style>
-.cmp-sec{background:var(--proze)}
+.cmp-sec{background:#EFE3D0}
 .cmp-sec .lead{margin-top:var(--s3)}
 .tabs{display:flex;gap:var(--s1);overflow-x:auto;margin:var(--s4) 0 var(--s3);padding-bottom:4px;scroll-snap-type:x mandatory}
-.tabs button{flex:none;scroll-snap-align:start;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 16px 8px 8px;border-radius:999px;border:1px solid var(--lijn);background:var(--wit);font-size:15px}
+.tabs button{flex:none;scroll-snap-align:start;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 16px 8px 8px;border-radius:999px;border:1px solid var(--lijn);background:var(--papier);font-size:15px}
 .tabs button img{width:32px;height:32px;object-fit:contain}
-.tabs button[aria-pressed=true]{background:var(--inkt);color:var(--room);border-color:var(--inkt)}
-.cmp{--x:50%;position:relative;display:grid;border-radius:var(--r);overflow:hidden;border:1px solid var(--lijn);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize}
-.lay{grid-area:1/1;background:var(--room);padding:clamp(16px,3vw,32px);display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(16px,2.5vw,28px);align-items:start}
+.tabs button[aria-pressed=true]{background:var(--wal);color:var(--zand);border-color:var(--wal)}
+.cmp{--x:92%;position:relative;display:grid;border-radius:var(--r);overflow:hidden;border:1px solid var(--lijn);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize}
+.lay{grid-area:1/1;background:var(--zand);padding:clamp(16px,3vw,32px);display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(16px,2.5vw,28px);align-items:start}
 .lay.new{clip-path:inset(0 0 0 var(--x))}
-.mk{background:var(--wit);border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -28px rgba(31,48,80,.5);border:1px solid var(--lijn)}
+.mk{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -28px rgba(58,42,35,.5);border:1px solid var(--lijn)}
 .br{background:#E9E4DC;padding:10px 12px 0;display:flex;align-items:flex-end;gap:12px}
-.br .tab{display:flex;align-items:center;gap:8px;background:var(--wit);border-radius:10px 10px 0 0;padding:8px 14px;font-size:13px;white-space:nowrap;overflow:hidden;max-width:240px}
+.br .tab{display:flex;align-items:center;gap:8px;background:#fff;border-radius:10px 10px 0 0;padding:8px 14px;font-size:13px;white-space:nowrap;overflow:hidden;max-width:240px}
 .br .tab img{width:16px;height:16px;object-fit:contain;flex:none}
-.br .url{font-size:13px;color:var(--inkt2);padding-bottom:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.br .url{font-size:13px;color:var(--wal2);padding-bottom:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .site header{display:flex;align-items:center;gap:var(--s3);padding:14px 20px;border-bottom:1px solid var(--lijn)}
 .site header img{height:40px;width:auto;max-width:42%;object-fit:contain;object-position:left}
 .site nav{display:flex;gap:16px;font-size:14px;margin-left:auto;white-space:nowrap}
+.site header b{font-weight:500;font-size:14px;background:var(--wal);color:var(--zand);padding:8px 14px;border-radius:999px;white-space:nowrap}
 @media (max-width:1100px){.site nav{display:none}.site header b{margin-left:auto}}
-.site header b{font-weight:500;font-size:14px;background:var(--inkt);color:var(--room);padding:8px 14px;border-radius:999px;white-space:nowrap}
 .site .sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
 .site .sh div{padding:20px}
 .site .sh p{font-size:clamp(20px,2.2vw,28px);font-weight:500;line-height:1.1}
-.site .sh small{display:block;margin-top:8px;font-size:14px;color:var(--inkt2)}
+.site .sh small{display:block;margin-top:8px;font-size:14px;color:var(--wal2)}
 .site .sh img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%}
-.ig{background:var(--wit);border-radius:14px;padding:var(--s3);border:1px solid var(--lijn);box-shadow:0 18px 40px -28px rgba(31,48,80,.5);display:grid;gap:var(--s2);justify-items:start}
-.ava{width:96px;height:96px;border-radius:50%;background:var(--room);display:grid;place-items:center;outline:3px solid var(--wit);box-shadow:0 0 0 5px var(--fram),0 0 0 7px var(--delft)}
+.ig{background:#fff;border-radius:14px;padding:var(--s3);border:1px solid var(--lijn);box-shadow:0 18px 40px -28px rgba(58,42,35,.5);display:grid;gap:var(--s2);justify-items:start}
+.ava{width:96px;height:96px;border-radius:50%;background:var(--papier);display:grid;place-items:center;outline:3px solid #fff;box-shadow:0 0 0 5px var(--kor),0 0 0 7px var(--oker)}
 .ava img{width:68%;height:68%;object-fit:contain}
 .ig b{font-weight:500;font-size:16px;display:block}
-.ig span,.ig small{display:block;font-size:14px;color:var(--inkt2)}
-.ig small{margin-top:6px;color:var(--inkt)}
-.ig .dm{display:flex;gap:8px}.ig .dm i{font-style:normal;font-size:13px;padding:6px 12px;border-radius:8px;background:var(--pblauw)}
-.cseam{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--inkt);pointer-events:none}
-.cseam::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--inkt) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FBF6F0' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/22px no-repeat}
-.ctag{position:absolute;top:12px;font-size:13px;font-weight:500;padding:4px 12px;border-radius:999px;background:var(--inkt);color:var(--room);pointer-events:none}
+.ig span,.ig small{display:block;font-size:14px;color:var(--wal2)}
+.ig small{margin-top:6px;color:var(--wal)}
+.ig .dm{display:flex;gap:8px}.ig .dm i{font-style:normal;font-size:13px;padding:6px 12px;border-radius:8px;background:#EFE3D0}
+.cseam{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--wal);pointer-events:none}
+.cseam::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--wal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F5EDE0' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/22px no-repeat}
+.ctag{position:absolute;top:12px;font-size:13px;font-weight:500;padding:4px 12px;border-radius:999px;background:var(--wal);color:var(--zand);pointer-events:none}
 .ctag.l{left:12px}.ctag.r{right:12px}
-.rng{display:grid;gap:6px;margin-top:var(--s2);font-size:15px}
-.rng input{width:100%;height:44px;accent-color:var(--delft);margin:0}
-@media (max-width:760px){.lay{grid-template-columns:minmax(0,1fr)}.site nav{display:none}.site .sh{grid-template-columns:minmax(0,1fr)}.site .sh img{display:none}.br .url{display:none}}
+.rng{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;margin-top:var(--s2);font-size:15px;align-items:end}
+.rng input{grid-column:1/-1;width:100%;height:44px;accent-color:var(--kort);margin:0}
+.rng .scr{font-size:18px}
+@media (max-width:760px){.lay{grid-template-columns:minmax(0,1fr)}.site .sh{grid-template-columns:minmax(0,1fr)}.site .sh img{display:none}.br .url{display:none}}
 @media (max-width:420px){.site header b{display:none}.site header img{max-width:100%}}
 </style>
 <section id="vergelijk" class="band cmp-sec" aria-labelledby="t-cmp">
   <div class="wrap">
     <h2 id="t-cmp" class="sec-h">Oud naast nieuw, waar het logo echt leeft</h2>
-    <p class="lead">Kies een richting en schuif. Links van de lijn staat het huidige logo, rechts het nieuwe, op de plekken waar klanten het als eerste zien: de browsertab, de website en Instagram.</p>
+    <p class="lead">Kies een richting en schuif. Links van de lijn staat het huidige logo, rechts het nieuwe, op de plekken waar klanten het als eerste zien: de browsertab, de website en Instagram. Gekozen kleuren gaan mee.</p>
     <div class="tabs" role="group" aria-label="Kies een richting om te vergelijken">
-      <button type="button" data-k="penseel" aria-pressed="false"><img src="assets/logos/penseel-icoon.svg" alt="">Penseelstreek</button>
-      <button type="button" data-k="bord" aria-pressed="false"><img src="assets/logos/bord-icoon.svg" alt="">Geschilderd bord</button>
-      <button type="button" data-k="vlag" aria-pressed="false"><img src="assets/logos/vlag-icoon.svg" alt="">Vlag uit</button>
-      <button type="button" data-k="gladiool" aria-pressed="false"><img src="assets/logos/gladiool-icoon.svg" alt="">Gladiool</button>
-      <button type="button" data-k="postzegel" aria-pressed="true"><img src="assets/logos/postzegel-icoon.svg" alt="">Postzegel</button>
+      <button type="button" data-k="penseel" aria-pressed="true"><img data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg" alt="">Penseelstreek</button>
+      <button type="button" data-k="bord" aria-pressed="false"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg" alt="">Geschilderd bord</button>
+      <button type="button" data-k="vlag" aria-pressed="false"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg" alt="">Vlag uit</button>
+      <button type="button" data-k="gladiool" aria-pressed="false"><img data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg" alt="">Gladiool</button>
     </div>
-    <div class="cmp" id="cmp" style="--x:92%">
+    <div class="cmp" id="cmp">
       <div class="lay old">
         <div class="mk">
           <div class="br"><div class="tab"><img class="c-ic" src="assets/logos/oud-icoon.png" alt="">Geboortebord Nijmegen</div><div class="url">geboortebordnijmegen.nl</div></div>
@@ -478,19 +540,19 @@ figcaption{font-size:14px;color:var(--inkt2);margin-top:10px}
         </div>
       </div>
       <span class="cseam"></span>
-      <span class="ctag l">Nu</span><span class="ctag r">Nieuw: <span id="cmp-n">Postzegel</span></span>
+      <span class="ctag l">Nu</span><span class="ctag r">Nieuw: <span id="cmp-n">Penseelstreek</span></span>
     </div>
-    <label class="rng"><span>Schuif tussen het huidige en het nieuwe logo</span><input id="cmpx" type="range" min="0" max="100" value="92"></label>
+    <label class="rng"><span>Schuif tussen het huidige en het nieuwe logo</span><span class="scr" aria-hidden="true">of sleep over het beeld</span><input id="cmpx" type="range" min="0" max="100" value="92"></label>
   </div>
 </section>
 
 <style>
-.lad{margin-top:var(--s5);background:var(--wit);border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden}
+.lad{margin-top:var(--s5);background:var(--papier);border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden}
 .lr{display:grid;grid-template-columns:minmax(120px,1.1fr) 72px 40px 24px 72px minmax(0,2fr);gap:var(--s3);align-items:center;padding:16px var(--s3);border-top:1px solid var(--lijn)}
 .lr:first-child{border-top:0}
-.lr.hd{font-size:14px;color:var(--inkt2);padding-block:12px;background:var(--room)}
+.lr.hd{font-size:14px;color:var(--wal2);padding-block:12px;background:var(--zand)}
 .lr b{font-weight:500}
-.lr.cur{background:rgba(247,221,227,.45)}
+.lr.cur{background:rgba(201,88,125,.08)}
 .lr .s64,.lr .s32,.lr .s16{object-fit:contain}
 .lr .s64{width:64px;height:64px}.lr .s32{width:32px;height:32px}.lr .s16{width:16px;height:16px}
 .lr canvas{width:64px;height:64px;image-rendering:pixelated;border-radius:6px;outline:1px solid var(--lijn)}
@@ -508,47 +570,48 @@ figcaption{font-size:14px;color:var(--inkt2);margin-top:10px}
     <div class="lad" role="table" aria-label="Beeldmerken op 64, 32 en 16 pixels">
       <div class="lr hd" role="row"><span role="columnheader">Beeldmerk</span><span role="columnheader">64 px</span><span role="columnheader">32</span><span role="columnheader">16</span><span role="columnheader">16, vergroot</span><span role="columnheader">Wat je ziet</span></div>
       <div class="lr cur" role="row"><b role="cell">Huidig logo</b><img class="s64" src="assets/logos/oud-icoon.png" alt="" role="cell"><img class="s32" src="assets/logos/oud-icoon.png" alt="" role="cell"><img class="s16" src="assets/logos/oud-icoon.png" alt="" role="cell"><canvas width="16" height="16" data-src="assets/logos/oud-icoon.png" role="cell" aria-hidden="true"></canvas><p role="cell">De bogen lopen in elkaar en roze en blauw vloeien samen. Wat blijft, is een paraplu.</p></div>
-      <div class="lr" role="row"><b role="cell">Penseelstreek</b><img class="s64" src="assets/logos/penseel-icoon.svg" alt="" role="cell"><img class="s32" src="assets/logos/penseel-icoon.svg" alt="" role="cell"><img class="s16" src="assets/logos/penseel-icoon.svg" alt="" role="cell"><canvas width="16" height="16" data-src="assets/logos/penseel-icoon.svg" role="cell" aria-hidden="true"></canvas><p role="cell">Blijft een bord op een paal.</p></div>
-      <div class="lr" role="row"><b role="cell">Geschilderd bord</b><img class="s64" src="assets/logos/bord-icoon.svg" alt="" role="cell"><img class="s32" src="assets/logos/bord-icoon.svg" alt="" role="cell"><img class="s16" src="assets/logos/bord-icoon.svg" alt="" role="cell"><canvas width="16" height="16" data-src="assets/logos/bord-icoon.svg" role="cell" aria-hidden="true"></canvas><p role="cell">Het bord blijft staan, de brug wordt een warm vlekje.</p></div>
-      <div class="lr" role="row"><b role="cell">Vlag uit</b><img class="s64" src="assets/logos/vlag-icoon.svg" alt="" role="cell"><img class="s32" src="assets/logos/vlag-icoon.svg" alt="" role="cell"><img class="s16" src="assets/logos/vlag-icoon.svg" alt="" role="cell"><canvas width="16" height="16" data-src="assets/logos/vlag-icoon.svg" role="cell" aria-hidden="true"></canvas><p role="cell">Te plat voor een vierkant: de brug wordt een streep. Vraagt een eigen kleine versie.</p></div>
-      <div class="lr" role="row"><b role="cell">Gladiool</b><img class="s64" src="assets/logos/gladiool-icoon.svg" alt="" role="cell"><img class="s32" src="assets/logos/gladiool-icoon.svg" alt="" role="cell"><img class="s16" src="assets/logos/gladiool-icoon.svg" alt="" role="cell"><canvas width="16" height="16" data-src="assets/logos/gladiool-icoon.svg" role="cell" aria-hidden="true"></canvas><p role="cell">De kleur blijft, de bloem niet: een smalle oranje streep.</p></div>
-      <div class="lr" role="row"><b role="cell">Postzegel</b><img class="s64" src="assets/logos/postzegel-icoon.svg" alt="" role="cell"><img class="s32" src="assets/logos/postzegel-icoon.svg" alt="" role="cell"><img class="s16" src="assets/logos/postzegel-icoon.svg" alt="" role="cell"><canvas width="16" height="16" data-src="assets/logos/postzegel-icoon.svg" role="cell" aria-hidden="true"></canvas><p role="cell">Vlak, bord en paal blijven alle drie leesbaar.</p></div>
+      <div class="lr" role="row"><b role="cell">Penseelstreek</b><img class="s64" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg" alt="" role="cell"><img class="s32" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg" alt="" role="cell"><img class="s16" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg" alt="" role="cell"><canvas width="16" height="16" data-logo="penseel-icoon" role="cell" aria-hidden="true"></canvas><p role="cell">Blijft een bord op een paal.</p></div>
+      <div class="lr" role="row"><b role="cell">Geschilderd bord</b><img class="s64" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg" alt="" role="cell"><img class="s32" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg" alt="" role="cell"><img class="s16" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg" alt="" role="cell"><canvas width="16" height="16" data-logo="bord-icoon" role="cell" aria-hidden="true"></canvas><p role="cell">Het bord blijft staan, de brug wordt een vlekje in de gekozen kleuren.</p></div>
+      <div class="lr" role="row"><b role="cell">Vlag uit</b><img class="s64" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg" alt="" role="cell"><img class="s32" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg" alt="" role="cell"><img class="s16" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg" alt="" role="cell"><canvas width="16" height="16" data-logo="vlag-icoon" role="cell" aria-hidden="true"></canvas><p role="cell">Te plat voor een vierkant: de brug wordt een streep. Vraagt een eigen kleine versie.</p></div>
+      <div class="lr" role="row"><b role="cell">Gladiool</b><img class="s64" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg" alt="" role="cell"><img class="s32" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg" alt="" role="cell"><img class="s16" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg" alt="" role="cell"><canvas width="16" height="16" data-logo="gladiool-icoon" role="cell" aria-hidden="true"></canvas><p role="cell">De kleur blijft, de bloem niet: een smalle oranje streep.</p></div>
     </div>
   </div>
 </section>
 
 <style>
-.adv{background:var(--inkt);color:var(--room)}
-.adv .lead{margin-top:var(--s3);max-width:38em}
-.vbtns{margin-top:var(--s5);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:var(--s2)}
-.vbtns button{display:grid;align-content:start;justify-items:start;gap:10px;text-align:left;padding:var(--s3);border-radius:var(--r);border:1px solid rgba(251,246,240,.22);background:#283B60;color:var(--room);min-height:44px;transition:border-color .2s,background .2s,transform .25s cubic-bezier(.2,.8,.2,1)}
-.vbtns button:hover{border-color:rgba(251,246,240,.6);transform:translateY(-2px)}
-.vbtns img{width:72px;height:72px;object-fit:contain;background:var(--room);border-radius:14px;padding:8px}
-.vbtns b{font-weight:500;font-size:20px;line-height:1.2}
-.vbtns span{font-size:15px;line-height:1.45;color:#C9CFDB}
-.vbtns button[aria-pressed=true]{background:var(--room);color:var(--inkt);border-color:var(--room)}
-.vbtns button[aria-pressed=true] span{color:var(--inkt2)}
-.msg{margin-top:var(--s3);background:#283B60;border-radius:14px;padding:var(--s2) var(--s3);display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2)}
-.msg output{flex:1 1 240px;font-size:16px}
-.cp{min-height:44px;padding:10px 18px;border-radius:999px;border:0;background:var(--room);color:var(--inkt);font-weight:500}
+.adv{background:var(--wal);color:var(--zand);position:relative;overflow:hidden}
+.adv .lead{margin-top:var(--s3);max-width:38em;color:#E8DCC8}
+.vbtns{margin-top:var(--s5);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s2)}
+.vbtns button{display:grid;align-content:start;justify-items:start;gap:10px;text-align:left;padding:var(--s3);border-radius:var(--r);border:1px solid rgba(245,237,224,.22);background:#4A3830;color:var(--zand);min-height:44px;transition:border-color .2s,background .3s,transform .35s cubic-bezier(.3,1.5,.5,1)}
+.vbtns button:hover{border-color:rgba(245,237,224,.6);transform:translateY(-4px) rotate(-1deg)}
+.vbtns img{width:88px;height:88px;object-fit:contain;background:var(--zand);border-radius:16px;padding:10px}
+.vbtns b{font-family:"Caveat Brush",cursive;font-weight:400;font-size:34px;line-height:1}
+.vbtns span{font-size:15px;line-height:1.45;color:#D9CBB8}
+.vbtns .pn{font-family:Mansalva,cursive;font-size:17px;color:var(--oker)}
+.vbtns button[aria-pressed=true]{background:var(--zand);color:var(--wal);border-color:var(--zand);transform:translateY(-6px) rotate(-1.5deg)}
+.vbtns button[aria-pressed=true] span{color:var(--wal2)}
+.vbtns button[aria-pressed=true] .pn{color:var(--kort)}
+.msg{margin-top:var(--s3);background:#4A3830;border-radius:14px;padding:var(--s2) var(--s3);display:flex;flex-wrap:wrap;align-items:center;gap:var(--s2)}
+.msg output{flex:1 1 240px;font-size:17px}
+.cp{min-height:44px;padding:10px 18px;border-radius:999px;border:0;background:var(--oker);color:var(--wal);font-family:"Playpen Sans",sans-serif;font-weight:500}
 .cp:disabled{opacity:.45;cursor:default}
-.next{margin-top:var(--s6);border-top:1px solid rgba(251,246,240,.2);padding-top:var(--s4);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--s4)}
-.next h3{font-size:clamp(24px,2.4vw,30px)}
-.next ol{margin:0;padding-left:1.2em;display:grid;gap:10px}
+.next{margin-top:var(--s6);border-top:1px solid rgba(245,237,224,.2);padding-top:var(--s4);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--s4)}
+.next h3{font-family:"Caveat Brush",cursive;font-weight:400;font-size:clamp(34px,3.4vw,44px)}
+.next ol{margin:0;padding-left:1.2em;display:grid;gap:10px;color:#E8DCC8}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:50}
 @media (max-width:1000px){.vbtns{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:899px){.next{grid-template-columns:minmax(0,1fr)}}
-@media (max-width:520px){.vbtns{grid-template-columns:minmax(0,1fr)}.vbtns button{grid-template-columns:56px minmax(0,1fr);column-gap:var(--s2);align-items:center}.vbtns img{width:56px;height:56px;grid-row:span 2}}
+@media (max-width:520px){.vbtns{grid-template-columns:minmax(0,1fr)}.vbtns button{grid-template-columns:64px minmax(0,1fr);column-gap:var(--s2);align-items:center}.vbtns img{width:64px;height:64px;grid-row:span 3}}
 </style>
 <section id="kiezen" class="band adv" aria-labelledby="t-kies">
   <div class="wrap">
     <h2 id="t-kies" class="sec-h">Welk logo wordt het?</h2>
-    <p class="lead">Vijf richtingen, elk met een eigen idee. Leg ze naast de vijf eisen en kies de richting die het best past bij hoe Geboortebord Nijmegen wil voelen. Tik op je keuze en kopieer hem, dan kun je hem direct doorsturen.</p>
+    <p class="lead">Vier richtingen, elk met een eigen idee. Leg ze naast de vijf eisen en kies de richting die het best past bij hoe Geboortebord Nijmegen wil voelen. Voor het geschilderde bord en de vlag gaan je gekozen kleuren mee. Tik op je keuze en kopieer hem, dan kun je hem direct doorsturen.</p>
     <div class="vbtns" role="group" aria-label="Jouw keuze">
-      <button type="button" data-k="penseel" aria-pressed="false"><img src="assets/logos/penseel-icoon.svg" alt=""><b>Penseelstreek</b><span>Het bord is één streek verf.</span></button>
-      <button type="button" data-k="bord" aria-pressed="false"><img src="assets/logos/bord-icoon.svg" alt=""><b>Geschilderd bord</b><span>Een bord met de Waalbrug erop geschilderd.</span></button>
-      <button type="button" data-k="vlag" aria-pressed="false"><img src="assets/logos/vlag-icoon.svg" alt=""><b>Vlag uit</b><span>De Waalbrug hangt vol vlaggetjes.</span></button>
-      <button type="button" data-k="gladiool" aria-pressed="false"><img src="assets/logos/gladiool-icoon.svg" alt=""><b>Gladiool</b><span>Een gladiool, zoals bij de finish van de Vierdaagse.</span></button>
-      <button type="button" data-k="postzegel" aria-pressed="false"><img src="assets/logos/postzegel-icoon.svg" alt=""><b>Postzegel</b><span>Het nieuws voor de hele straat, met een bord als postzegel.</span></button>
+      <button type="button" data-k="penseel" aria-pressed="false"><img data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg" alt=""><b>Penseelstreek</b><span>Het bord is één streek verf.</span></button>
+      <button type="button" data-k="bord" aria-pressed="false"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg" alt=""><b>Geschilderd bord</b><span>Een bord met de Waalbrug erop geschilderd.</span><em class="pn" data-pn="bord">in Terracotta &amp; oker</em></button>
+      <button type="button" data-k="vlag" aria-pressed="false"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg" alt=""><b>Vlag uit</b><span>De Waalbrug hangt vol vlaggetjes.</span><em class="pn" data-pn="vlag">in Vierdaagse</em></button>
+      <button type="button" data-k="gladiool" aria-pressed="false"><img data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg" alt=""><b>Gladiool</b><span>Een gladiool, zoals bij de finish van de Vierdaagse.</span></button>
     </div>
     <div class="msg"><output id="vote-out" aria-live="polite">Nog geen keuze gemaakt.</output><button class="cp" id="vote-cp" type="button" disabled>Kopieer keuze</button></div>
     <div class="next">
@@ -564,35 +627,101 @@ figcaption{font-size:14px;color:var(--inkt2);margin-top:10px}
 </main>
 
 <style>
-.foot{padding-block:var(--s5);font-size:15px;color:var(--inkt2)}
+.foot{padding-block:var(--s5);font-size:15px;color:var(--wal2)}
 .foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--s3)}
-.foot b{font-weight:500;color:var(--inkt);display:flex;align-items:center;gap:10px}
+.foot b{font-family:"Caveat Brush",cursive;font-weight:400;font-size:26px;color:var(--wal)}
 @media (max-width:760px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <footer class="foot">
   <div class="wrap">
-    <b><span class="pair" aria-hidden="true"></span>Geboortebord Nijmegen</b>
-    <p>Logokeuze, december 2026. De scènes op deze pagina zijn getekende voorbeelden en worden vervangen door foto's. Alle logo's zijn concepten; laat vóór de definitieve keuze een merkonderzoek doen.</p>
+    <b>Geboortebord Nijmegen</b>
+    <p>Logokeuze, december 2026. De scènes op deze pagina zijn getekend. Alle logo's zijn concepten; laat vóór de definitieve keuze een merkonderzoek doen.</p>
   </div>
 </footer>
+<canvas id="confetti" aria-hidden="true"></canvas>
 
 <script>
 {
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
-const N={penseel:'Penseelstreek',bord:'Geschilderd bord',vlag:'Vlag uit',gladiool:'Gladiool',postzegel:'Postzegel'};
+const PAL={"bord": {"origineel": {"n": "Terracotta & oker", "c": {"bl": "#3A2A23", "bv": "#F5EDE0", "b1": "#E1623F", "b2": "#E9A93A"}}, "roze-blauw": {"n": "Roze & blauw", "c": {"bl": "#1F3050", "bv": "#FBF6F0", "b1": "#C9587D", "b2": "#3D6FA8"}}, "vierdaagse": {"n": "Vierdaagse", "c": {"bl": "#3A2A23", "bv": "#F5EDE0", "b1": "#EF7D2D", "b2": "#2E8550"}}, "waal": {"n": "Waal & oker", "c": {"bl": "#2B3A40", "bv": "#F3EEE4", "b1": "#3D6B79", "b2": "#E9A93A"}}}, "vlag": {"vierdaagse": {"n": "Vierdaagse", "c": {"vl": "#3A2A23", "f1": "#EF7D2D", "f2": "#2E8550", "f3": "#EF7D2D", "f4": "#2E8550", "f5": "#EF7D2D", "f6": "#2E8550", "va": "#EF7D2D"}}, "bont": {"n": "Bont feest", "c": {"vl": "#3A2A23", "f1": "#E1623F", "f2": "#E9A93A", "f3": "#8FA57E", "f4": "#3D6B79", "f5": "#E1623F", "f6": "#E9A93A", "va": "#E1623F"}}, "roze-blauw": {"n": "Roze & blauw", "c": {"vl": "#1F3050", "f1": "#C9587D", "f2": "#3D6FA8", "f3": "#C9587D", "f4": "#3D6FA8", "f5": "#C9587D", "f6": "#3D6FA8", "va": "#C9587D"}}, "terracotta": {"n": "Terracotta & oker", "c": {"vl": "#3A2A23", "f1": "#E1623F", "f2": "#E9A93A", "f3": "#E1623F", "f4": "#E9A93A", "f5": "#E1623F", "f6": "#E9A93A", "va": "#E1623F"}}}};
+const N={penseel:'Penseelstreek',bord:'Geschilderd bord',vlag:'Vlag uit',gladiool:'Gladiool'};
 const RM=matchMedia('(prefers-reduced-motion: reduce)'), WIDE=matchMedia('(min-width: 900px)');
 const clamp=v=>Math.max(0,Math.min(1,v));
-const bar=$('.prog i');
-const stages=$$('.stage');
+const root=document.documentElement;
+const state={bord:'origineel',vlag:'vierdaagse'};
+try{const s=JSON.parse(localStorage.getItem('gbn-kleur')||'{}');for(const f in state)if(PAL[f][s[f]])state[f]=s[f]}catch(e){}
+const SRC={}, cache={};
 
+/* ---------- logo-kleuren ---------- */
+function urlFor(name){
+  const fam=name.split('-')[0];
+  if(!PAL[fam]||!SRC[name])return 'assets/logos/'+name+'.svg';
+  const k=name+'|'+state[fam];
+  if(!cache[k]){const c=PAL[fam][state[fam]].c;cache[k]=URL.createObjectURL(new Blob([SRC[name].replace(/var\(--(\w+),#[0-9A-Fa-f]{6}\)/g,(m,t)=>c[t]||m)],{type:'image/svg+xml'}))}
+  return cache[k];
+}
+function drawCanvas(c){
+  const src=c.dataset.logo?urlFor(c.dataset.logo):c.dataset.src;if(!src)return;
+  const img=new Image();img.onload=()=>{const x=c.getContext('2d');x.clearRect(0,0,16,16);x.fillStyle='#FBF7F0';x.fillRect(0,0,16,16);const w=img.naturalWidth||16,h=img.naturalHeight||16,k=Math.min(16/w,16/h);x.imageSmoothingQuality='high';x.drawImage(img,(16-w*k)/2,(16-h*k)/2,w*k,h*k)};img.src=src;
+}
+function refresh(fam){
+  $$('img[data-logo]').forEach(i=>{if(fam&&!i.dataset.logo.startsWith(fam))return;const u=urlFor(i.dataset.logo);if(i.getAttribute('src')!==u)i.src=u});
+  $$('image[data-logo]').forEach(i=>{if(fam&&!i.dataset.logo.startsWith(fam))return;i.setAttribute('href',urlFor(i.dataset.logo))});
+  $$('canvas[data-logo]').forEach(c=>{if(!fam||c.dataset.logo.startsWith(fam))drawCanvas(c)});
+}
+function setPal(fam,k,user){
+  state[fam]=k;const c=PAL[fam][k].c;for(const t in c)root.style.setProperty('--'+t,c[t]);
+  refresh(fam);
+  $$('img.met[data-fam="'+fam+'"]').forEach(i=>{i.srcset='assets/'+fam+'-logo-'+k+'-sm.webp 800w, assets/'+fam+'-logo-'+k+'.webp 1600w';i.src='assets/'+fam+'-logo-'+k+'.webp'});
+  $$('.pal[data-fam="'+fam+'"] button').forEach(b=>b.setAttribute('aria-checked',b.dataset.k===k));
+  $$('[data-pn="'+fam+'"]').forEach(e=>e.textContent='in '+PAL[fam][k].n);
+  if(mine===fam)writeVote();
+  try{localStorage.setItem('gbn-kleur',JSON.stringify(state))}catch(e){}
+  if(user){const a=$('#'+fam+' .anim');if(a)replay(a)}
+}
+for(const fs of $$('.pal')){
+  const fam=fs.dataset.fam, box=$('.opts',fs);
+  box.innerHTML=Object.entries(PAL[fam]).map(([k,v])=>{const cols=[...new Set(Object.entries(v.c).filter(([t])=>t!=='bv'&&t!=='va').map(([,h])=>h))];return '<button type="button" role="radio" aria-checked="false" data-k="'+k+'"><span class="dots">'+cols.map(h=>'<i style="--c:'+h+'"></i>').join('')+'</span>'+v.n.replace(/&/g,'&amp;')+'</button>'}).join('');
+  box.addEventListener('click',e=>{const b=e.target.closest('button');if(b)setPal(fam,b.dataset.k,true)});
+  box.addEventListener('keydown',e=>{if(!/Arrow/.test(e.key))return;const bs=$$('button',box),i=bs.findIndex(b=>b.dataset.k===state[fam]),n=bs[(i+(e.key==='ArrowRight'||e.key==='ArrowDown'?1:bs.length-1))%bs.length];e.preventDefault();setPal(fam,n.dataset.k,true);n.focus()});
+}
+
+/* ---------- opbouw-animaties ---------- */
+function replay(a){if(RM.matches)return;a.classList.remove('play','pre');void a.offsetWidth;a.classList.add('play')}
+const aio=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){aio.unobserve(e.target);replay(e.target)}},{rootMargin:'0px 0px -12% 0px'});
+Promise.all(['penseel-icoon','gladiool-icoon','bord-icoon','bord-logo','vlag-icoon','vlag-logo'].map(n=>fetch('assets/logos/'+n+'.svg').then(r=>r.ok?r.text():'').then(t=>{if(t)SRC[n]=t}).catch(()=>{}))).then(()=>{
+  for(const a of $$('.anim')){
+    const t=SRC[a.dataset.svg];if(!t)continue;
+    a.innerHTML=t.replace(/<title[^>]*>.*?<\/title>/,'').replace('<svg ','<svg aria-hidden="true" ');
+    if(!RM.matches){const r=a.getBoundingClientRect();if(r.top>innerHeight*.9)a.classList.add('pre');aio.observe(a)}
+    a.addEventListener('click',()=>replay(a));
+  }
+  setPal('bord',state.bord);setPal('vlag',state.vlag);refresh();
+});
+$$('canvas[data-src]').forEach(drawCanvas);
+
+/* ---------- scroll: voortgang, straat, scènes ---------- */
+const top=$('.top'), stages=$$('.stage');
+const street=$('#verhaal'), track=$('.track',street), beats=$$('.beat',street), signs=$$('.sg',street);
+if(RM.matches)street.classList.add('rm');
 function setP(s,p){
-  s.style.setProperty('--p',p.toFixed(3));
-  const on=p>.5;
+  s.style.setProperty('--p',p.toFixed(3));const on=p>.5;
   if(s._on!==on){s._on=on;$('.state',s).textContent=on?'Met logo':'Zonder logo';$('.tg',s).textContent=on?'Toon zonder logo':'Toon met logo'}
 }
+let lastBeat=-1;
 function tick(){
-  const vh=innerHeight, max=document.documentElement.scrollHeight-vh;
-  bar.style.transform='scaleX('+(max>0?scrollY/max:0)+')';
+  const vh=innerHeight, max=root.scrollHeight-vh;
+  top.style.setProperty('--sp',(max>0?scrollY/max:0).toFixed(4));
+  if(!RM.matches){
+    const r=street.getBoundingClientRect();
+    if(r.bottom>0&&r.top<vh){
+      const p=clamp(-r.top/(r.height-vh)), svg=track.firstElementChild, W=svg.getBoundingClientRect().width;
+      track.style.transform='translateX('+(-p*Math.max(0,W-innerWidth)).toFixed(1)+'px)';
+      const b=Math.min(4,Math.floor(p*5.2));
+      if(b!==lastBeat){lastBeat=b;beats.forEach((e,i)=>e.classList.toggle('on',i===b))}
+      signs.forEach((g,i)=>g.classList.toggle('up',p>.06+i*.2));
+    }
+  }
   for(const s of stages){
     const r=s.getBoundingClientRect();
     if(r.bottom<-vh*.5||r.top>vh*1.5){delete s.dataset.man;continue}
@@ -604,57 +733,68 @@ function tick(){
     setP(s,clamp(p));
   }
 }
-let raf=0;
-const onScroll=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;tick()})};
+let raf=0;const onScroll=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;tick()})};
 addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
 stages.forEach(s=>{setP(s,RM.matches?1:0);$('.tg',s).addEventListener('click',()=>{s.dataset.man='1';setP(s,s._on?0:1)})});
 tick();
 
-const stage=$('.nu-stage'), steps=$$('.steps li');
-const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){steps.forEach(l=>l.classList.toggle('on',l===e.target));stage.dataset.step=e.target.dataset.s}},{rootMargin:WIDE.matches?'-45% 0px -45% 0px':'-58% 0px -38% 0px'});
-steps.forEach(l=>io.observe(l));
+/* ---------- huidig logo: stappen ---------- */
+const nst=$('.nu-stage'), steps=$$('.steps li');
+const sio=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){steps.forEach(l=>l.classList.toggle('on',l===e.target));nst.dataset.step=e.target.dataset.s}},{rootMargin:WIDE.matches?'-45% 0px -45% 0px':'-58% 0px -38% 0px'});
+steps.forEach(l=>sio.observe(l));
 
-for(const c of $$('canvas[data-src]')){
-  const img=new Image();
-  img.onload=()=>{const x=c.getContext('2d');x.fillStyle='#FBF6F0';x.fillRect(0,0,16,16);const w=img.naturalWidth||16,h=img.naturalHeight||16,k=Math.min(16/w,16/h);x.imageSmoothingQuality='high';x.drawImage(img,(16-w*k)/2,(16-h*k)/2,w*k,h*k)};
-  img.src=c.dataset.src;
-}
-
+/* ---------- vergelijken ---------- */
 const cmp=$('#cmp'), oldL=$('.lay.old',cmp), newL=oldL.cloneNode(true), rng=$('#cmpx');
 newL.className='lay new';newL.setAttribute('aria-hidden','true');oldL.after(newL);
 function pick(k){
-  $$('.c-ic',newL).forEach(i=>i.src='assets/logos/'+k+'-icoon.svg');
-  const lg=$('.c-lg',newL);lg.src='assets/logos/'+k+'-logo.svg';lg.alt='';
+  $$('.c-ic',newL).forEach(i=>{i.dataset.logo=k+'-icoon';i.src=urlFor(k+'-icoon')});
+  const lg=$('.c-lg',newL);lg.dataset.logo=k+'-logo';lg.src=urlFor(k+'-logo');lg.alt='';
   $('#cmp-n').textContent=N[k];
   $$('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
 }
 $$('.tabs button').forEach(b=>b.addEventListener('click',()=>pick(b.dataset.k)));
-pick('postzegel');
+pick('penseel');
 const setX=v=>{v=Math.max(0,Math.min(100,v));cmp.style.setProperty('--x',v+'%');rng.value=Math.round(v)};
+let swept=false, drag=0, sx=0, sy=0;
 rng.addEventListener('input',()=>{swept=true;setX(+rng.value)});
-let swept=false;
 const sweep=()=>{if(swept)return;swept=true;if(RM.matches){setX(3);return}const t0=performance.now(),D=1700;const f=t=>{const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3);setX(92-89*e);if(k<1&&!drag)requestAnimationFrame(f)};requestAnimationFrame(f)};
 new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();setTimeout(sweep,250)}},{threshold:.45}).observe(cmp);
-let drag=0,sx=0,sy=0;
 const fromEv=e=>{const r=cmp.getBoundingClientRect();setX((e.clientX-r.left)/r.width*100)};
 cmp.addEventListener('pointerdown',e=>{swept=true;sx=e.clientX;sy=e.clientY;if(e.pointerType==='mouse'){drag=2;fromEv(e)}else drag=1});
 addEventListener('pointermove',e=>{if(drag===1&&Math.abs(e.clientX-sx)>8&&Math.abs(e.clientX-sx)>Math.abs(e.clientY-sy))drag=2;if(drag===2)fromEv(e)});
 cmp.addEventListener('click',e=>{if(drag!==2)fromEv(e)});
-const end=()=>setTimeout(()=>drag=0);addEventListener('pointerup',end);addEventListener('pointercancel',()=>drag=0);
+addEventListener('pointerup',()=>setTimeout(()=>drag=0));addEventListener('pointercancel',()=>drag=0);
 
+/* ---------- kiezen + confetti ---------- */
 const out=$('#vote-out'), cp=$('#vote-cp');
 let mine=null;
-function vote(k){
-  mine=k;$$('.vbtns button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
-  out.textContent='Mijn keuze voor het nieuwe logo van Geboortebord Nijmegen: '+N[k]+'.';cp.disabled=false;cp.textContent='Kopieer keuze';
+function writeVote(){if(!mine)return;out.textContent='Mijn keuze voor het nieuwe logo van Geboortebord Nijmegen: '+N[mine]+(PAL[mine]?', in de kleuren '+PAL[mine][state[mine]].n:'')+'.';cp.disabled=false;cp.textContent='Kopieer keuze'}
+function vote(k,btn){
+  mine=k;$$('.vbtns button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));writeVote();
   try{localStorage.setItem('gbn-keuze',k)}catch(e){}
+  if(btn)burst(btn,k);
 }
-$$('.vbtns button').forEach(b=>b.addEventListener('click',()=>vote(b.dataset.k)));
+$$('.vbtns button').forEach(b=>b.addEventListener('click',()=>vote(b.dataset.k,b)));
 try{const k=localStorage.getItem('gbn-keuze');if(N[k])vote(k)}catch(e){}
 cp.addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText(out.textContent);cp.textContent='Gekopieerd'}
   catch(e){const r=document.createRange();r.selectNodeContents(out);const s=getSelection();s.removeAllRanges();s.addRange(r);cp.textContent='Geselecteerd, kopieer zelf'}
 });
+const cv=$('#confetti'), cx=cv.getContext('2d');let parts=[], anim=0;
+function burst(el,k){
+  if(RM.matches)return;
+  const dpr=Math.min(2,devicePixelRatio||1);cv.width=innerWidth*dpr;cv.height=innerHeight*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+  const r=el.getBoundingClientRect(), ox=r.left+r.width/2, oy=r.top+r.height*.3;
+  const cols=PAL[k]?[...new Set(Object.values(PAL[k][state[k]].c))]:k==='gladiool'?['#E1623F','#E9A93A','#56784F','#F5EDE0']:['#E1623F','#3A2A23','#E9A93A','#F5EDE0'];
+  for(let i=0;i<110;i++){const a=Math.random()*Math.PI*2,s=4+Math.random()*9;parts.push({x:ox,y:oy,vx:Math.cos(a)*s,vy:Math.sin(a)*s-7,r:Math.random()*6.28,vr:(Math.random()-.5)*.4,c:cols[i%cols.length],t:Math.random()<.6,s:7+Math.random()*7,life:0})}
+  if(!anim)anim=requestAnimationFrame(step);
+}
+function step(){
+  cx.clearRect(0,0,cv.width,cv.height);
+  parts=parts.filter(p=>p.life<130&&p.y<innerHeight+40);
+  for(const p of parts){p.life++;p.vy+=.32;p.vx*=.985;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;if(p.t){cx.beginPath();cx.moveTo(-p.s/2,0);cx.lineTo(p.s/2,0);cx.lineTo(0,p.s*1.1);cx.closePath();cx.fill()}else cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()}
+  anim=parts.length?requestAnimationFrame(step):0;if(!anim)cx.clearRect(0,0,cv.width,cv.height);
+}
 }
 </script>
 </body>
