@@ -475,7 +475,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 </article>
 
 <style>
-.cmp-sec{background:#EFE3D0;padding-bottom:var(--s5)}
+.cmp-sec{background:#F5EDE0}
 .cmp-sec .lead{margin-top:var(--s3)}
 .tabs{display:flex;gap:var(--s1);overflow-x:auto;margin:var(--s4) 0 var(--s3);padding-bottom:4px;scroll-snap-type:x mandatory}
 .tabs button{flex:none;scroll-snap-align:start;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 16px 8px 8px;border-radius:999px;border:1px solid var(--lijn);background:var(--papier);font-size:15px}
@@ -549,42 +549,40 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 </section>
 
 <style>
-.klein-sec{padding-block:0 clamp(48px,6vw,80px);background:#EFE3D0}
-.kd{border-top:1px solid var(--lijn);padding-top:var(--s3)}
-.kd summary{cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;min-height:44px;list-style:none}
-.kd summary::-webkit-details-marker{display:none}
-.kd summary .lab::before{content:"+ ";color:var(--kort)}
-.kd[open] summary .lab::before{content:"– "}
-.kd summary .muted{font-size:15px}
-.lad{margin-top:var(--s3);background:var(--papier);border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden}
-.lr{display:grid;grid-template-columns:minmax(120px,1.1fr) 72px 40px 24px 72px minmax(0,2fr);gap:var(--s3);align-items:center;padding:16px var(--s3);border-top:1px solid var(--lijn)}
-.lr:first-child{border-top:0}
-.lr.hd{font-size:14px;color:var(--wal2);padding-block:12px;background:var(--zand)}
-.lr b{font-weight:500}
-.lr.cur{background:rgba(201,88,125,.08)}
-.lr .s64,.lr .s32,.lr .s16{object-fit:contain}
-.lr .s64{width:64px;height:64px}.lr .s32{width:32px;height:32px}.lr .s16{width:16px;height:16px}
-.lr canvas{width:64px;height:64px;image-rendering:pixelated;border-radius:6px;outline:1px solid var(--lijn)}
-.lr p{font-size:16px}
-@media (max-width:760px){
-  .lr.hd{display:none}
-  .lr{grid-template-columns:64px 32px 16px 64px;grid-template-areas:"n n n n" "a b c d" "t t t t";gap:12px 20px;justify-content:start}
-  .lr b{grid-area:n}.lr .s64{grid-area:a}.lr .s32{grid-area:b}.lr .s16{grid-area:c}.lr canvas{grid-area:d}.lr p{grid-area:t}
-}
+.gebruik{background:#EFE3D0}
+.gebruik .lead{margin-top:var(--s3)}
+.gu-grid{margin-top:var(--s5);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s3)}
+.gu{background:var(--papier);border:1px solid var(--lijn);border-radius:var(--r);padding:var(--s3)}
+.gu-n{font-family:"Caveat Brush",cursive;font-weight:400;font-size:36px;line-height:1;margin-bottom:var(--s2)}
+.gu-n.nm-dm,.gu-n.nm-play{font-size:28px!important}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.tl{margin:0}
+.tl figcaption{font-size:13px;line-height:1.3;margin-top:6px}
+.tb{aspect-ratio:1;border-radius:14px;display:grid;place-items:center;padding:16%}
+.tb img{width:100%;height:100%;object-fit:contain}
+.tb.pos{background:#fff;border:1px solid var(--lijn)}
+.tb.neg{background:var(--wal)}
+.tb.mono{background:#D9BF98}
+.tb.sm{background:#fff;border:1px solid var(--lijn);padding:10%;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px}
+.tb.sm .s32{width:32px;height:32px}.tb.sm .s16{width:16px;height:16px}
+.tb.sm canvas{width:48px;height:48px;image-rendering:pixelated;border-radius:4px;outline:1px solid var(--lijn)}
+.gu-t{margin-top:var(--s2);font-size:15px;color:var(--wal2)}
+@media (max-width:999px){.gu-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:480px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section id="klein" class="klein-sec" aria-label="Klein formaat">
+<section id="gebruik" class="band gebruik" aria-labelledby="t-geb">
   <div class="wrap">
-   <details class="kd">
-    <summary><span class="lab">Ook even klein bekeken</span><span class="muted">Hoe de beeldmerken eruitzien als favicon, op 64, 32 en 16 pixels</span></summary>
-    <div class="lad" role="table" aria-label="Beeldmerken op 64, 32 en 16 pixels">
-      <div class="lr hd" role="row"><span role="columnheader">Beeldmerk</span><span role="columnheader">64 px</span><span role="columnheader">32</span><span role="columnheader">16</span><span role="columnheader">16, vergroot</span><span role="columnheader">Wat je ziet</span></div>
-      <div class="lr cur" role="row"><b role="cell">Huidig logo</b><img class="s64" src="assets/logos/oud-icoon.png?v=4" alt="" role="cell"><img class="s32" src="assets/logos/oud-icoon.png?v=4" alt="" role="cell"><img class="s16" src="assets/logos/oud-icoon.png?v=4" alt="" role="cell"><canvas width="16" height="16" data-src="assets/logos/oud-icoon.png?v=4" role="cell" aria-hidden="true"></canvas><p role="cell">De bogen lopen in elkaar en roze en blauw vloeien samen. Wat blijft, is een paraplu.</p></div>
-      <div class="lr" role="row"><b role="cell">Penseelstreek</b><img class="s64" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="" role="cell"><img class="s32" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="" role="cell"><img class="s16" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="" role="cell"><canvas width="16" height="16" data-logo="penseel-icoon" role="cell" aria-hidden="true"></canvas><p role="cell">Blijft een bord op een paal.</p></div>
-      <div class="lr" role="row"><b role="cell">Geschilderd bord</b><img class="s64" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="" role="cell"><img class="s32" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="" role="cell"><img class="s16" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="" role="cell"><canvas width="16" height="16" data-logo="bord-icoon" role="cell" aria-hidden="true"></canvas><p role="cell">Het bord blijft staan, de brug wordt een vlekje in de gekozen kleuren.</p></div>
-      <div class="lr" role="row"><b role="cell">Vlag uit</b><img class="s64" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="" role="cell"><img class="s32" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="" role="cell"><img class="s16" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="" role="cell"><canvas width="16" height="16" data-logo="vlag-icoon" role="cell" aria-hidden="true"></canvas><p role="cell">Te plat voor een vierkant: de brug wordt een streep. Vraagt een eigen kleine versie.</p></div>
-      <div class="lr" role="row"><b role="cell">Gladiool</b><img class="s64" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="" role="cell"><img class="s32" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="" role="cell"><img class="s16" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="" role="cell"><canvas width="16" height="16" data-logo="gladiool-icoon" role="cell" aria-hidden="true"></canvas><p role="cell">De kleur blijft, de bloem niet: een smalle oranje streep.</p></div>
-    </div>
-   </details>
+    <h2 id="t-geb" class="sec-h">Het logo in gebruik</h2>
+    <p class="lead">Een logo staat niet alleen op een lichte achtergrond. Zo werkt elke richting als negatief op donker, in één kleur als stempel op karton en klein als favicon. Gekozen kleuren gaan mee.</p>
+    <div class="gu-grid"><article class="gu"><h3 class="gu-n nm-dm">Penseelstreek</h3>
+<div class="tiles"><figure class="tl"><div class="tb pos"><img data-logo="penseel-icoon" data-mode="pos" src="assets/logos/penseel-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img data-logo="penseel-icoon" data-mode="neg" src="assets/logos/penseel-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img data-logo="penseel-icoon" data-mode="mono" src="assets/logos/penseel-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img class="s32" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><img class="s16" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="penseel-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
+<p class="gu-t">Werkt in elke vorm. De streek blijft een bord: negatief, in één kleur en op 16 pixels.</p></article><article class="gu"><h3 class="gu-n ">Geschilderd bord</h3>
+<div class="tiles"><figure class="tl"><div class="tb pos"><img data-logo="bord-icoon" data-mode="pos" src="assets/logos/bord-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img data-logo="bord-icoon" data-mode="neg" src="assets/logos/bord-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img data-logo="bord-icoon" data-mode="mono" src="assets/logos/bord-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img class="s32" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><img class="s16" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="bord-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
+<p class="gu-t">Negatief blijft het bord zelf licht, zodat de brug in de gekozen kleuren zichtbaar blijft. Klein wordt de brug een vlekje.</p></article><article class="gu"><h3 class="gu-n nm-mans">Vlag uit</h3>
+<div class="tiles"><figure class="tl"><div class="tb pos"><img data-logo="vlag-icoon" data-mode="pos" src="assets/logos/vlag-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img data-logo="vlag-icoon" data-mode="neg" src="assets/logos/vlag-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img data-logo="vlag-icoon" data-mode="mono" src="assets/logos/vlag-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img class="s32" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><img class="s16" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="vlag-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
+<p class="gu-t">In één kleur lopen de vlaggetjes op in de boog. Voor stempel en favicon is een compactere versie nodig.</p></article><article class="gu"><h3 class="gu-n nm-play">Gladiool</h3>
+<div class="tiles"><figure class="tl"><div class="tb pos"><img data-logo="gladiool-icoon" data-mode="pos" src="assets/logos/gladiool-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img data-logo="gladiool-icoon" data-mode="neg" src="assets/logos/gladiool-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img data-logo="gladiool-icoon" data-mode="mono" src="assets/logos/gladiool-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img class="s32" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><img class="s16" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="gladiool-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
+<p class="gu-t">Negatief en in één kleur een sterk silhouet. Op 16 pixels blijft vooral een oranje streep.</p></article></div>
   </div>
 </section>
 
@@ -663,11 +661,18 @@ try{const s=JSON.parse(localStorage.getItem('gbn-kleur')||'{}');for(const f in s
 const SRC={}, cache={};
 
 /* ---------- logo-kleuren ---------- */
-function urlFor(name){
+const DARK=/#(3A2A23|1F3050|2B3A40)/gi;
+function urlFor(name,mode){
   const fam=name.split('-')[0];
-  if(!PAL[fam]||!SRC[name])return 'assets/logos/'+name+'.svg?v=4';
-  const k=name+'|'+state[fam];
-  if(!cache[k]){const c=PAL[fam][state[fam]].c;cache[k]=URL.createObjectURL(new Blob([SRC[name].replace(/var\(--(\w+),#[0-9A-Fa-f]{6}\)/g,(m,t)=>c[t]||m)],{type:'image/svg+xml'}))}
+  if(!SRC[name]||(!PAL[fam]&&!mode))return 'assets/logos/'+name+'.svg?v=4';
+  const st=PAL[fam]?state[fam]:'-', k=name+'|'+st+'|'+(mode||'');
+  if(!cache[k]){
+    const c=PAL[fam]?PAL[fam][st].c:{};
+    let t=SRC[name].replace(/var\(--(\w+),(#[0-9A-Fa-f]{6})\)/g,(m,v,h)=>c[v]||h);
+    if(mode==='neg')t=t.replace(DARK,'#F5EDE0');
+    if(mode==='mono'){const light=['#F5EDE0','#FBF6F0','#F3EEE4'];t=t.replace(/fill:(#[0-9A-Fa-f]{6})|fill="(#[0-9A-Fa-f]{6})"/g,(m,x,y)=>{const v=light.includes((x||y).toUpperCase())?'#D9BF98':'#3A2A23';return x?'fill:'+v:'fill="'+v+'"'})}
+    cache[k]=URL.createObjectURL(new Blob([t],{type:'image/svg+xml'}));
+  }
   return cache[k];
 }
 function drawCanvas(c){
@@ -675,7 +680,7 @@ function drawCanvas(c){
   const img=new Image();img.onload=()=>{const x=c.getContext('2d');x.clearRect(0,0,16,16);x.fillStyle='#FBF7F0';x.fillRect(0,0,16,16);const w=img.naturalWidth||16,h=img.naturalHeight||16,k=Math.min(16/w,16/h);x.imageSmoothingQuality='high';x.drawImage(img,(16-w*k)/2,(16-h*k)/2,w*k,h*k)};img.src=src;
 }
 function refresh(fam){
-  $$('img[data-logo]').forEach(i=>{if(fam&&!i.dataset.logo.startsWith(fam))return;const u=urlFor(i.dataset.logo);if(i.getAttribute('src')!==u)i.src=u});
+  $$('img[data-logo]').forEach(i=>{if(fam&&!i.dataset.logo.startsWith(fam))return;const u=urlFor(i.dataset.logo,i.dataset.mode);if(i.getAttribute('src')!==u)i.src=u});
   $$('image[data-logo]').forEach(i=>{if(fam&&!i.dataset.logo.startsWith(fam))return;i.setAttribute('href',urlFor(i.dataset.logo))});
   $$('canvas[data-logo]').forEach(c=>{if(!fam||c.dataset.logo.startsWith(fam))drawCanvas(c)});
 }
