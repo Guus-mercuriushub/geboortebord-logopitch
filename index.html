@@ -896,7 +896,9 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 .fin h2 em{font-style:normal;color:#E1623F}
 .fin-l{font-family:"Playpen Sans",cursive;font-weight:700;font-size:clamp(20px,2vw,26px);line-height:1.3;margin:14px 0 0;color:#F5EDE0;text-wrap:balance}
 .fin-q{display:block;font-size:15px;color:#D9CBB8;margin:var(--s4) 0 10px}
-.fin-ch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fin-ch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;align-items:start}
+.fc{display:grid}
+.fc button{width:100%}
 .fin-ch button{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:14px;align-items:center;text-align:left;min-height:76px;padding:12px;border-radius:16px;border:1.5px solid rgba(245,237,224,.22);background:rgba(245,237,224,.05);color:#F5EDE0;transition:border-color .2s,background .2s,color .2s}
 .fin-ch img{width:52px;height:52px;border-radius:12px;background:#F5EDE0;padding:6px;object-fit:contain;grid-row:span 2}
 .fin-ch b{font:400 26px/1 "Caveat Brush",cursive}
@@ -904,10 +906,12 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 .fin-ch button:hover{border-color:rgba(245,237,224,.6)}
 .fin-ch button[aria-checked=true]{background:#F5EDE0;color:#3A2A23;border-color:#F5EDE0}
 .fin-ch button[aria-checked=true] span{color:#5E5047}
-.fin-cl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.fin-cl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:-14px;padding:22px 12px 12px;border-radius:0 0 16px 16px;background:#E9DCC7;color:#3A2A23}
+.fc button[aria-checked=true]{position:relative;z-index:1}
 .fin-cl[hidden]{display:none}
-.fin-cl button{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:4px 14px;border-radius:999px;border:1.5px solid rgba(245,237,224,.28);background:transparent;color:#F5EDE0;font:500 14px/1 "DM Sans",sans-serif}
-.fin-cl button[aria-checked=true]{background:#F5EDE0;color:#3A2A23;border-color:#F5EDE0}
+.fin-cl button{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 10px;text-align:left;line-height:1.15;border-radius:12px;border:1.5px solid rgba(58,42,35,.22);background:transparent;color:#3A2A23;font:500 14px/1 "DM Sans",sans-serif}
+.fin-cl button:hover{border-color:#5E5047}
+.fin-cl button[aria-checked=true]{background:#3A2A23;color:#F5EDE0;border-color:#3A2A23}
 .fin-cl .dots{display:inline-flex}.fin-cl i{width:14px;height:14px;border-radius:50%;background:var(--c);margin-left:-4px;box-shadow:0 0 0 2px rgba(0,0,0,.15)}.fin-cl i:first-child{margin-left:0}
 .fin-fb{display:block;width:100%;min-height:104px;margin-top:6px;padding:12px 14px;border-radius:14px;border:1.5px solid rgba(245,237,224,.28);background:rgba(245,237,224,.06);color:#F5EDE0;font:400 16px/1.5 "DM Sans",sans-serif;resize:vertical}
 .fin-fb::placeholder{color:#B9AA98}
@@ -934,12 +938,12 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="fin-l">Ik ben ontzettend benieuwd wat jullie ervan vinden.</p>
       <span class="fin-q" id="fin-lb">Welk logo wordt het?</span>
       <div class="fin-ch" role="radiogroup" aria-labelledby="fin-lb">
-        <button type="button" role="radio" aria-checked="false" data-k="penseel"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><b>Penseelstreek</b><span>Het bord is één streek verf.</span></button>
-        <button type="button" role="radio" aria-checked="false" data-k="bord"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><b>Geschilderd bord</b><span>De Waalbrug op een bord.</span></button>
-        <button type="button" role="radio" aria-checked="false" data-k="vlag"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><b>Vlag uit</b><span>De Waalbrug vol vlaggetjes.</span></button>
-        <button type="button" role="radio" aria-checked="false" data-k="gladiool"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><b>Gladiool</b><span>Zoals bij de finish van de Vierdaagse.</span></button>
+        <div class="fc"><button type="button" role="radio" aria-checked="false" data-k="penseel"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><b>Penseelstreek</b><span>Het bord is één streek verf.</span></button></div>
+        <div class="fc"><button type="button" role="radio" aria-checked="false" data-k="bord"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><b>Geschilderd bord</b><span>De Waalbrug op een bord.</span></button></div>
+        <div class="fc"><button type="button" role="radio" aria-checked="false" data-k="vlag"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><b>Vlag uit</b><span>De Waalbrug vol vlaggetjes.</span></button></div>
+        <div class="fc"><button type="button" role="radio" aria-checked="false" data-k="gladiool"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><b>Gladiool</b><span>Zoals bij de finish van de Vierdaagse.</span></button></div>
       </div>
-      <div class="fin-cl" role="radiogroup" aria-label="Kleuren" hidden></div>
+      <div class="fin-cl" role="radiogroup" aria-label="Kleuren voor dit logo" hidden></div>
       <label class="fin-q" for="fin-fb">Jullie feedback</label>
       <textarea class="fin-fb" id="fin-fb" placeholder="Wat valt op, waar twijfelen jullie over, wat zou je anders willen?"></textarea>
       <div class="fin-cta"><a class="go" id="fin-wa" href="https://wa.me/" target="_blank" rel="noopener">Zet klaar in WhatsApp</a><button class="cp2" id="fin-cp" type="button">Kopieer bericht</button></div>
@@ -1387,13 +1391,14 @@ const upd=()=>{wa.href='https://wa.me/?text='+encodeURIComponent(msg())};
 finSync=()=>{
   $$('button',ch).forEach(b=>b.setAttribute('aria-checked',b.dataset.k===mine));
   const fam=PAL[mine]?mine:null;cl.hidden=!fam;
+  if(fam){const fc=$('button[data-k="'+fam+'"]',ch).parentNode;if(cl.parentNode!==fc)fc.appendChild(cl)}
   if(!fam){cl.innerHTML='';cl.dataset.f=''}else{
     if(cl.dataset.f!==fam){cl.dataset.f=fam;cl.innerHTML=Object.entries(PAL[fam]).map(([k,v])=>{const cols=[...new Set(Object.entries(v.c).filter(([t])=>t!=='bv'&&t!=='va').map(([,h])=>h))];return '<button type="button" role="radio" data-k="'+k+'"><span class="dots">'+cols.map(h=>'<i style="--c:'+h+'"></i>').join('')+'</span>'+v.n.replace(/&/g,'&amp;')+'</button>'}).join('')}
     $$('button',cl).forEach(b=>b.setAttribute('aria-checked',b.dataset.k===state[fam]));
   }
   upd();
 };
-ch.addEventListener('click',e=>{const b=e.target.closest('button');if(b)vote(b.dataset.k,b)});
+ch.addEventListener('click',e=>{if(e.target.closest('.fin-cl'))return;const b=e.target.closest('button');if(b&&N[b.dataset.k])vote(b.dataset.k,b)});
 cl.addEventListener('click',e=>{const b=e.target.closest('button');if(b&&PAL[mine])setPal(mine,b.dataset.k,false)});
 try{fb.value=localStorage.getItem('gbn-fb')||''}catch(e){}
 fb.addEventListener('input',()=>{upd();try{localStorage.setItem('gbn-fb',fb.value)}catch(e){}});
