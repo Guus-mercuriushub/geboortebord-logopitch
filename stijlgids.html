@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stijlgids · Geboortebord Nijmegen</title>
+<meta name="description" content="Zo werkt het nieuwe logo van Geboortebord Nijmegen als complete huisstijl: logo's, kleuren, letters en voorbeelden.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F5EDE0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stijlgids · Geboortebord Nijmegen">
+<meta property="og:description" content="Logo's, kleuren, letters en voorbeelden van het nieuwe logo, met downloads.">
+<meta property="og:image" content="https://geboortebord-logopitch.vercel.app/og-v2.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Mansalva&family=Playpen+Sans:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* STIJLGIDS: dezelfde wereld als de pitch: zand, walnoot, terracotta, oker. Per logo wisselen kopletter en accent mee (--t-*). */
+:root{--zand:#F5EDE0;--papier:#FBF7F0;--wal:#3A2A23;--wal2:#5E5047;--kor:#E1623F;--oker:#E9A93A;--lijn:rgba(58,42,35,.14);--r:18px;
+--t-f:"DM Sans",sans-serif;--t-w:500;--t-a:#E1623F;--t-b:#E9A93A;--t-d:#3A2A23}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--zand);color:var(--wal);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Caveat Brush","Comic Sans MS",cursive;font-weight:400;line-height:1;margin:0}
+p{margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #3D6B79;outline-offset:3px;border-radius:6px}
+.wrap{width:min(1120px,100% - 48px);margin:0 auto}
+.muted{color:var(--wal2)}
+/* borden */
+.bn{font-family:"Caveat Brush",cursive;fill:#3B2A22}.bw{font-family:"Caveat Brush",cursive;font-size:40px;fill:#E1623F}.bdt{font-family:"DM Sans",sans-serif;font-size:20px;fill:#5E5047}
+.brush,.dust{display:none}
+
+/* kop */
+.top{position:sticky;top:0;z-index:20;background:rgba(245,237,224,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--lijn)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.brand{font-family:"Caveat Brush",cursive;font-size:24px;line-height:1;text-decoration:none;color:var(--wal);white-space:nowrap}
+.brand small{font-family:"DM Sans",sans-serif;font-size:14px;color:var(--wal2);margin-left:6px}
+.tabs{display:flex;gap:6px;margin-left:auto}
+.tabs button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 14px 4px 4px;border-radius:999px;border:1.5px solid var(--lijn);background:transparent;font-size:15px;font-weight:500;transition:border-color .2s,background .2s,color .2s}
+.tabs button:hover{border-color:var(--wal2)}
+.tabs img{width:34px;height:34px;border-radius:50%;background:#fff;padding:4px;object-fit:contain}
+.tabs button[aria-pressed=true]{background:var(--wal);color:var(--zand);border-color:var(--wal)}
+.back{font-size:15px;color:var(--wal2);white-space:nowrap}
+@media (max-width:980px){.tabs button span{display:none}.tabs button{padding:4px}.back{display:none}}
+@media (max-width:620px){.top .wrap{flex-wrap:wrap;gap:8px 10px;padding:10px 0}.brand{font-size:22px}.tabs{order:3;width:100%;margin-left:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}.tabs button{justify-content:center}.back{display:inline;margin-left:auto;font-size:14px}}
+html{scroll-padding-top:130px}@media (min-width:621px){html{scroll-padding-top:90px}}
+
+/* intro */
+.intro{padding:56px 0 24px}
+.intro h1{font-size:clamp(56px,8vw,104px)}
+.intro .lead{font-size:clamp(18px,1.6vw,21px);max-width:38em;margin-top:14px}
+.concept{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:6px 14px;border-radius:999px;background:#EADFCC;font-size:14px;color:var(--wal2)}
+.concept i{width:8px;height:8px;border-radius:50%;background:var(--oker)}
+.held{margin-top:32px;border-radius:24px;background:var(--papier);border:1px solid var(--lijn);padding:clamp(28px,6vw,72px);display:grid;place-items:center;gap:22px;text-align:center}
+.held img{width:min(620px,100%);height:auto;max-height:230px;object-fit:contain}
+.held p{font-family:var(--t-f);font-weight:var(--t-w);font-size:clamp(22px,2.4vw,30px);color:var(--t-d);line-height:1.2}
+
+/* secties */
+.sec{padding:64px 0;border-top:1px solid var(--lijn)}
+.sh{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:24px;align-items:end;margin-bottom:28px}
+.sh h2{font-size:clamp(40px,5vw,64px)}
+.sh h2 small{display:block;font-family:"DM Sans",sans-serif;font-size:14px;font-weight:500;letter-spacing:.06em;color:var(--t-a);margin-bottom:6px}
+.sh p{color:var(--wal2);max-width:40em}
+@media (max-width:760px){.sh{grid-template-columns:minmax(0,1fr);gap:10px}.sec{padding:48px 0}}
+.tag{display:inline-block;font-size:12px;font-weight:500;letter-spacing:.04em;padding:2px 8px;border-radius:999px;background:#EADFCC;color:var(--wal2);vertical-align:middle}
+
+/* 1 logo-versies */
+.ver{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.vt{min-width:0;border-radius:var(--r);border:1px solid var(--lijn);background:#fff;overflow:hidden;display:grid;grid-template-rows:1fr auto}
+.vt .vis{min-height:220px;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:28px;background:var(--papier);min-width:0}
+.vt .vis img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.vt.wide{grid-column:span 2}.vt.wide .vis{aspect-ratio:auto}
+
+.vt.dk .vis{background:var(--wal)}
+.vt .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 16px;border-top:1px solid var(--lijn)}
+.vt .meta b{font-weight:500;flex:1 1 100%}
+.vt.wide .meta b{flex:1 1 auto}
+.vt .meta span{display:block;font-size:14px;color:var(--wal2);font-weight:400}
+.dl{min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--lijn);background:transparent;font-size:14px;font-weight:500}
+.dl:hover{border-color:var(--wal)}
+@media (max-width:900px){.ver{grid-template-columns:repeat(2,minmax(0,1fr))}.vt.wide{grid-column:1/-1}}
+@media (max-width:560px){.ver{grid-template-columns:minmax(0,1fr)}}
+
+/* 2 ruimte */
+.ruimte{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:16px}
+.box{border-radius:var(--r);border:1px solid var(--lijn);background:#fff;padding:24px}
+.cs{display:grid;place-items:center;background:var(--papier);border-radius:12px;padding:28px}
+.cs .frame{max-width:100%;position:relative;padding:var(--x,40px);outline:2px dashed var(--t-a);outline-offset:-2px;background:repeating-linear-gradient(45deg,transparent 0 8px,rgba(58,42,35,.05) 8px 9px)}
+.cs .frame img{display:block;width:380px;max-width:100%;height:auto;background:var(--papier)}
+@media (max-width:620px){.cs{padding:14px}.cs .frame{--x:22px}}
+.cs .frame em{position:absolute;font-style:normal;font-size:13px;font-weight:700;color:var(--t-a)}
+.cs .frame em.t{top:calc(var(--x,40px)/2 - 10px);left:50%;transform:translateX(-50%)}
+.cs .frame em.l{left:calc(var(--x,40px)/2 - 5px);top:50%;transform:translateY(-50%)}
+.box h3{font-family:"DM Sans",sans-serif;font-weight:500;font-size:18px;margin:18px 0 6px;line-height:1.3}
+.box p{font-size:15px;color:var(--wal2)}
+.mins{display:grid;gap:14px;margin:6px 0 0;padding:0;list-style:none}
+.mins li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center}
+.mins .s{display:grid;place-items:center;height:64px;border-radius:10px;background:var(--papier)}
+.mins .s img{height:auto}
+.mins b{display:block;font-weight:500}
+.mins span{font-size:14px;color:var(--wal2)}
+@media (max-width:760px){.ruimte{grid-template-columns:minmax(0,1fr)}}
+
+/* 3 kleuren */
+.pals{display:none;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.pals.on{display:flex}
+.pals button{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:4px 14px;border-radius:999px;border:1.5px solid var(--lijn);background:transparent;font-size:14px;font-weight:500}
+.pals button[aria-checked=true]{background:var(--wal);color:var(--zand);border-color:var(--wal)}
+.pals i{width:14px;height:14px;border-radius:50%;background:var(--c);margin-left:-4px;box-shadow:0 0 0 2px rgba(0,0,0,.1)}.pals i:first-child{margin-left:0}
+.kl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.sw{border-radius:var(--r);border:1px solid var(--lijn);background:#fff;overflow:hidden;text-align:left;padding:0;display:grid;grid-template-rows:140px auto}
+.sw .c{background:var(--c);box-shadow:inset 0 -1px 0 var(--lijn)}
+.sw .i{padding:14px 16px}
+.sw b{display:block;font-weight:500}
+.sw code{display:block;font:500 15px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--wal)}
+.sw small{display:block;font-size:13px;color:var(--wal2)}
+.sw .cp{display:block;margin-top:8px;font-size:13px;color:var(--wal2)}
+.sw:hover .cp{color:var(--wal)}
+.verh{display:flex;height:22px;border-radius:999px;overflow:hidden;margin-top:18px;box-shadow:inset 0 0 0 1px var(--lijn)}
+.verh span{background:var(--c)}
+.vlab{display:flex;justify-content:space-between;font-size:13px;color:var(--wal2);margin-top:6px}
+@media (max-width:900px){.kl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* 4 letters */
+.lt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.spec{border-radius:var(--r);border:1px solid var(--lijn);background:#fff;padding:28px;display:grid;gap:14px;align-content:start}
+.spec .nm{font-size:14px;color:var(--wal2)}
+.spec .big{font-family:var(--t-f);font-weight:var(--t-w);font-size:clamp(48px,6vw,76px);line-height:1;color:var(--t-d)}
+.spec .big.b{font-family:"DM Sans",sans-serif;font-weight:500}
+.spec .abc{font-family:var(--t-f);font-weight:var(--t-w);font-size:22px;letter-spacing:.02em;color:var(--wal2);word-break:break-all}
+.spec .abc.b{font-family:"DM Sans",sans-serif;font-weight:400}
+.spec ul{margin:0;padding-left:1.1em;color:var(--wal2);font-size:15px;display:grid;gap:4px}
+.sample{grid-column:1/-1;border-radius:var(--r);background:var(--papier);border:1px solid var(--lijn);padding:28px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center}
+.sample h3{font-family:var(--t-f);font-weight:var(--t-w);font-size:clamp(34px,4vw,48px);color:var(--t-d);line-height:1.05}
+.sample p{color:var(--wal2);max-width:34em}
+@media (max-width:760px){.lt,.sample{grid-template-columns:minmax(0,1fr)}}
+
+/* 5 wel/niet */
+.wn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.wt{border-radius:var(--r);border:1px solid var(--lijn);background:#fff;overflow:hidden}
+.wt .vis{aspect-ratio:16/10;display:grid;place-items:center;padding:28px;background:var(--papier);overflow:hidden}
+.wt .vis img{max-width:80%;max-height:70%;object-fit:contain}
+.wt.dk .vis{background:var(--wal)}
+.wt .lb{display:flex;align-items:center;gap:10px;padding:12px 16px;font-size:15px;font-weight:500;border-top:1px solid var(--lijn)}
+.wt .lb i{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:14px;color:#fff;background:#56784F}
+.wt.no .lb i{background:#B3402A}
+.wt .lb span{font-weight:400;color:var(--wal2);font-size:14px;display:block}
+.x-str img{transform:scaleX(1.45)}
+.x-rot img{transform:rotate(-14deg)}
+.x-kl img{filter:hue-rotate(150deg) saturate(1.6)}
+.x-bg .vis{background:#B5654A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='28'%3E%3Cpath d='M0 27.5H60M30 0V14M0 14H60M0 14V28M60 14V28' stroke='%23000' stroke-opacity='.2' stroke-width='2' fill='none'/%3E%3C/svg%3E")}
+.x-fx img{filter:drop-shadow(6px 8px 0 #E9A93A) drop-shadow(0 0 10px rgba(0,0,0,.4))}
+@media (max-width:900px){.wn{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.wn{grid-template-columns:minmax(0,1fr)}}
+
+/* 6 in gebruik */
+.ig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.it{border-radius:var(--r);border:1px solid var(--lijn);background:#fff;overflow:hidden}
+.it .vis{aspect-ratio:1;display:grid;place-items:center;padding:24px;position:relative;overflow:hidden}
+.it figcaption{padding:12px 16px;border-top:1px solid var(--lijn);font-size:15px;font-weight:500}
+.it figcaption span{display:block;font-weight:400;font-size:14px;color:var(--wal2)}
+.it figure{margin:0}
+.u-bord .vis{background:linear-gradient(#CFDDE3 0 62%,#8FA57E 62%)}
+.u-bord svg{width:78%;height:auto;overflow:visible}
+.u-ig .vis{background:#EFE6D8}
+.phone{width:72%;border-radius:22px;background:#fff;box-shadow:0 18px 30px -16px rgba(58,42,35,.45);padding:16px;display:grid;gap:10px}
+.phone .row{display:flex;align-items:center;gap:12px}
+.av{width:68px;height:68px;border-radius:50%;background:var(--t-bgav,#F5EDE0);display:grid;place-items:center;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--t-a)}
+.av img{width:74%;height:74%;object-fit:contain}
+.phone b{font-size:14px;font-weight:700;display:block;line-height:1.2}
+.phone small{font-size:12px;color:var(--wal2)}
+.phone .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.phone .grid i{aspect-ratio:1;background:var(--c)}
+.u-vk .vis{background:#D9CDBB}
+.card{width:84%;aspect-ratio:85/55;border-radius:10px;background:#FBF7F0;box-shadow:0 18px 30px -16px rgba(58,42,35,.5);padding:8%;display:grid;align-content:space-between;transform:rotate(-4deg);border-left:8px solid var(--t-a)}
+.card img{width:70%;height:auto}
+.card b{font-family:var(--t-f);font-weight:var(--t-w);font-size:clamp(18px,2vw,22px);color:var(--t-d);display:block;line-height:1.1}
+.card small{font-size:12px;color:var(--wal2)}
+.card.bk{position:absolute;transform:rotate(6deg) translate(10%,12%);background:var(--t-d);border:0;display:grid;place-items:center;z-index:0}
+.card.bk img{width:34%}
+.u-vk .card:not(.bk){position:relative;z-index:1;transform:rotate(-4deg) translate(-6%,-8%)}
+.u-st .vis{background:#C9A27A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.12'/%3E%3C/svg%3E")}
+.stamp{width:62%;aspect-ratio:1;border-radius:50%;border:5px solid #3A2A23;display:grid;place-items:center;opacity:.82;transform:rotate(-12deg);mix-blend-mode:multiply}
+.stamp img{width:66%;height:auto}
+.u-zak .vis{background:#EADFCC}
+.bag{width:58%;aspect-ratio:3/4;background:#B88A5E;border-radius:6px 6px 10px 10px;position:relative;display:grid;place-items:center;box-shadow:0 18px 30px -16px rgba(58,42,35,.5)}
+.bag::before{content:"";position:absolute;top:-16%;left:30%;right:30%;height:24%;border:6px solid #8C6440;border-bottom:0;border-radius:40px 40px 0 0}
+.bag .lbl{width:70%;aspect-ratio:1;border-radius:50%;background:#FBF7F0;display:grid;place-items:center}
+.bag .lbl img{width:72%;height:auto}
+.u-web .vis{background:var(--papier);padding:18px}
+.br{width:100%;border-radius:12px;background:#fff;box-shadow:0 18px 30px -18px rgba(58,42,35,.5);overflow:hidden}
+.br .bar{display:flex;gap:5px;padding:8px 10px;background:#EFE6D8}.br .bar i{width:8px;height:8px;border-radius:50%;background:#CDBFA9}
+.br .nav{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border-bottom:1px solid var(--lijn)}
+.br .nav img{height:26px;width:auto}
+.br .nav span{font-size:11px;padding:4px 10px;border-radius:999px;background:var(--t-a);color:#fff}
+.br .hd{padding:16px 14px 18px}
+.br .hd b{font-family:var(--t-f);font-weight:var(--t-w);font-size:24px;line-height:1.05;color:var(--t-d);display:block}
+.br .hd small{display:block;font-size:12px;color:var(--wal2);margin-top:6px}
+.br .hd i{display:block;width:40%;height:8px;border-radius:4px;background:var(--t-b);margin-top:12px}
+@media (max-width:900px){.ig{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.ig{grid-template-columns:minmax(0,1fr)}}
+
+.foot{padding:40px 0 56px;border-top:1px solid var(--lijn);font-size:15px;color:var(--wal2)}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+.foot a{color:var(--wal)}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--wal);color:var(--zand);padding:10px 18px;border-radius:999px;font-size:15px;transition:opacity .2s,transform .2s;pointer-events:none;z-index:30}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#start">Geboortebord Nijmegen <small>stijlgids</small></a>
+    <div class="tabs" role="group" aria-label="Welk logo bekijk je?">
+      <button type="button" data-k="penseel" aria-pressed="false"><img src="assets/logos/penseel-icoon.svg?v=4" alt=""><span>Penseelstreek</span></button>
+      <button type="button" data-k="bord" aria-pressed="false"><img src="assets/logos/bord-icoon.svg?v=4" alt="" data-ic="bord"><span>Geschilderd bord</span></button>
+      <button type="button" data-k="vlag" aria-pressed="false"><img src="assets/logos/vlag-icoon.svg?v=4" alt="" data-ic="vlag"><span>Vlag uit</span></button>
+      <button type="button" data-k="gladiool" aria-pressed="false"><img src="assets/logos/gladiool-icoon.svg?v=4" alt=""><span>Gladiool</span></button>
+    </div>
+    <a class="back" href="./">Naar de pitch</a>
+  </div>
+</header>
+
+<main id="start">
+<section class="intro">
+  <div class="wrap">
+    <h1>Stijlgids</h1>
+    <p class="lead">Zo werkt het nieuwe logo als complete huisstijl: welke versies er zijn, welke kleuren en letters erbij horen en hoe het eruitziet in het echt. Wissel bovenaan tussen de vier richtingen.</p>
+    <p class="concept"><i></i><span id="conc">Concept: alle vier de richtingen staan nog open.</span></p>
+    <div class="held"><img class="L" data-v="logo" alt=""><p id="idee"></p></div>
+  </div>
+</section>
+
+<section class="sec" id="logo" aria-labelledby="h1">
+  <div class="wrap">
+    <div class="sh"><h2 id="h1"><small>01</small>Het logo</h2><p>Vijf versies voor elke plek. Download ze als SVG voor drukwerk en de website, of als PNG met transparante achtergrond.</p></div>
+    <div class="ver">
+      <article class="vt wide"><div class="vis"><img class="L" data-v="logo" alt="Het logo, liggend"></div><div class="meta"><b>Liggend<span>De standaard. Gebruik deze waar het kan.</span></b><button class="dl" data-dl="logo" data-f="svg">SVG</button><button class="dl" data-dl="logo" data-f="png">PNG</button></div></article>
+      <article class="vt"><div class="vis"><img class="L" data-v="icoon" alt="Het beeldmerk"></div><div class="meta"><b>Beeldmerk<span>Voor vierkante plekken.</span></b><button class="dl" data-dl="icoon" data-f="svg">SVG</button><button class="dl" data-dl="icoon" data-f="png">PNG</button></div></article>
+      <article class="vt dk"><div class="vis"><img class="L" data-v="neg" alt="Het logo in negatief"></div><div class="meta"><b>Negatief<span>Op walnoot en donkere foto's.</span></b><button class="dl" data-dl="neg" data-f="svg">SVG</button><button class="dl" data-dl="neg" data-f="png">PNG</button></div></article>
+      <article class="vt"><div class="vis"><img class="L" data-v="mono" alt="Het logo in één kleur"></div><div class="meta"><b>Eén kleur<span>Stempel, gravure, fax.</span></b><button class="dl" data-dl="mono" data-f="svg">SVG</button><button class="dl" data-dl="mono" data-f="png">PNG</button></div></article>
+      <article class="vt"><div class="vis"><img class="L" data-v="klein" alt="Het logo op klein formaat"></div><div class="meta"><b>Klein formaat<span>Favicon en profielfoto.</span></b><button class="dl" data-dl="klein" data-f="svg">SVG</button><button class="dl" data-dl="klein" data-f="png">PNG</button></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="ruimte" aria-labelledby="h2">
+  <div class="wrap">
+    <div class="sh"><h2 id="h2"><small>02</small>Ruimte en formaat</h2><p>Geef het logo lucht en maak het nooit zo klein dat het gaat dichtlopen. <span class="tag">voorstel</span></p></div>
+    <div class="ruimte">
+      <div class="box"><div class="cs"><div class="frame"><em class="t">x</em><em class="l">x</em><img class="L" data-v="logo" alt="Het logo met vrije ruimte eromheen"></div></div><h3>Vrije ruimte</h3><p>Rondom het logo blijft minstens <b>x</b> vrij: een kwart van de hoogte van het logo. Daarbinnen geen tekst, randen of andere beelden.</p></div>
+      <div class="box"><ul class="mins">
+        <li><div class="s"><img class="L" data-v="logo" alt="" style="width:80px"></div><div><b>Logo liggend</b><span>Vanaf 120 px breed op een scherm, 30 mm in druk.</span></div></li>
+        <li><div class="s"><img class="L" data-v="icoon" alt="" style="width:40px"></div><div><b>Beeldmerk</b><span>Vanaf 40 px, 12 mm in druk.</span></div></li>
+        <li><div class="s"><img class="L" data-v="klein" alt="" style="width:24px"></div><div><b>Klein formaat</b><span>Daaronder: favicon, sticker of stempel vanaf 16 px.</span></div></li>
+      </ul><h3>Minimale grootte</h3><p>Kleiner dan dit? Pak de volgende versie in het rijtje.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="kleuren" aria-labelledby="h3">
+  <div class="wrap">
+    <div class="sh"><h2 id="h3"><small>03</small>Kleuren</h2><p id="kl-tx">Vier kleuren. Tik op een kleur om de code te kopiëren.</p></div>
+    <div class="pals" role="radiogroup" aria-label="Kleurenset"></div>
+    <div class="kl"></div>
+    <div class="verh" aria-hidden="true"></div><div class="vlab" aria-hidden="true"><span>Zo verdeel je ze ongeveer: veel basis en licht, een beetje accent</span></div>
+  </div>
+</section>
+
+<section class="sec" id="letters" aria-labelledby="h4">
+  <div class="wrap">
+    <div class="sh"><h2 id="h4"><small>04</small>Letters</h2><p>Eén letter voor koppen en namen, één voor de lopende tekst. Nooit meer dan deze twee.</p></div>
+    <div class="lt">
+      <div class="spec"><span class="nm">Kopletter</span><span class="big" id="lf-k">Aa</span><span class="abc">ABCDEFGHIJKLM abcdefghijklm 0123456789</span><ul><li>Koppen, namen op borden, korte uitroepen</li><li>Niet voor lange zinnen</li></ul></div>
+      <div class="spec"><span class="nm">Tekstletter · DM Sans</span><span class="big b">Aa</span><span class="abc b">ABCDEFGHIJKLM abcdefghijklm 0123456789</span><ul><li>Lopende tekst, prijzen, uitleg</li><li>Regular voor tekst, Medium voor nadruk</li></ul></div>
+      <div class="sample"><h3>Welkom Luna!</h3><p>Kies een figuur, een naam en een datum. Wij maken er een bord van dat de hele straat laat weten dat er iemand nieuw is.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="wel-niet" aria-labelledby="h5">
+  <div class="wrap">
+    <div class="sh"><h2 id="h5"><small>05</small>Zo wel, zo niet</h2><p>Het logo is altijd hetzelfde. Niet vervormen, niet draaien en niet zelf inkleuren.</p></div>
+    <div class="wn">
+      <figure class="wt" style="margin:0"><div class="vis"><img class="L" data-v="logo" alt=""></div><figcaption class="lb"><i aria-hidden="true">✓</i><div>Op zand of wit<span>De eerste keus.</span></div></figcaption></figure>
+      <figure class="wt dk" style="margin:0"><div class="vis"><img class="L" data-v="neg" alt=""></div><figcaption class="lb"><i aria-hidden="true">✓</i><div>Negatief op donker<span>Walnoot of een rustige donkere foto.</span></div></figcaption></figure>
+      <figure class="wt no x-str" style="margin:0"><div class="vis"><img class="L" data-v="logo" alt=""></div><figcaption class="lb"><i aria-hidden="true">✕</i><div>Niet uitrekken<span>Altijd in de eigen verhouding.</span></div></figcaption></figure>
+      <figure class="wt no x-rot" style="margin:0"><div class="vis"><img class="L" data-v="logo" alt=""></div><figcaption class="lb"><i aria-hidden="true">✕</i><div>Niet draaien<span>Recht is herkenbaar.</span></div></figcaption></figure>
+      <figure class="wt no x-kl" style="margin:0"><div class="vis"><img class="L" data-v="logo" alt=""></div><figcaption class="lb"><i aria-hidden="true">✕</i><div>Geen eigen kleuren<span>Alleen de kleuren hierboven.</span></div></figcaption></figure>
+      <figure class="wt no x-bg" style="margin:0"><div class="vis"><img class="L" data-v="logo" alt=""></div><figcaption class="lb"><i aria-hidden="true">✕</i><div>Niet op een drukke achtergrond<span>Leg er een vlak onder of kies negatief.</span></div></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="gebruik" aria-labelledby="h6">
+  <div class="wrap">
+    <div class="sh"><h2 id="h6"><small>06</small>In gebruik</h2><p>Zo ziet het logo eruit op de plekken waar het straks komt.</p></div>
+    <div class="ig">
+      <div class="it u-bord"><figure><div class="vis"><svg viewBox="0 0 400 560" role="img" aria-label="Een geboortebord in de tuin met een houten label met het logo"><g id="u-bd"></g></svg></div><figcaption>Op het bord<span>Houten label aan elk bord.</span></figcaption></figure></div>
+      <div class="it u-ig"><figure><div class="vis"><div class="phone"><div class="row"><span class="av"><img class="L" data-v="klein" alt=""></span><div><b>geboortebordnijmegen</b><small>Geboorteborden uit Nijmegen</small></div></div><div class="grid" id="ig-grid"></div></div></div><figcaption>Instagram<span>Het kleine formaat als profielfoto.</span></figcaption></figure></div>
+      <div class="it u-vk"><figure><div class="vis"><div class="card bk"><img class="L" data-v="neg-icoon" alt=""></div><div class="card"><img class="L" data-v="logo" alt=""><div><b>Hester</b><small>Geboortebord Nijmegen</small></div></div></div><figcaption>Visitekaartje<span>Voorkant licht, achterkant walnoot.</span></figcaption></figure></div>
+      <div class="it u-web"><figure><div class="vis"><div class="br"><div class="bar"><i></i><i></i><i></i></div><div class="nav"><img class="L" data-v="logo" alt=""><span>Bestel</span></div><div class="hd"><b>Een bord in de tuin, met de hand gemaakt</b><small>Kies een figuur, een naam en een datum.</small><i></i></div></div></div><figcaption>Website<span>Logo linksboven, accent op de knop.</span></figcaption></figure></div>
+      <div class="it u-st"><figure><div class="vis"><div class="stamp"><img class="L" data-v="mono-icoon" alt=""></div></div><figcaption>Stempel<span>Op kraftpapier en verzenddozen.</span></figcaption></figure></div>
+      <div class="it u-zak"><figure><div class="vis"><div class="bag"><div class="lbl"><img class="L" data-v="icoon" alt=""></div></div></div><figcaption>Sticker op de verpakking<span>Het beeldmerk op een rond etiket.</span></figcaption></figure></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap"><p>Concept-stijlgids, december 2026. Hij toont alle vier de richtingen tot de keuze definitief is; maten zijn voorstellen. Laat vóór definitief gebruik een merkonderzoek doen.</p><a href="./">Terug naar de pitch</a></div></footer>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const PAL={"bord": {"origineel": {"n": "Terracotta & oker", "c": {"bl": "#3A2A23", "bv": "#F5EDE0", "b1": "#E1623F", "b2": "#E9A93A"}}, "roze-blauw": {"n": "Roze & blauw", "c": {"bl": "#1F3050", "bv": "#FBF6F0", "b1": "#C9587D", "b2": "#3D6FA8"}}, "vierdaagse": {"n": "Vierdaagse", "c": {"bl": "#3A2A23", "bv": "#F5EDE0", "b1": "#EF7D2D", "b2": "#2E8550"}}, "waal": {"n": "Waal & oker", "c": {"bl": "#2B3A40", "bv": "#F3EEE4", "b1": "#3D6B79", "b2": "#E9A93A"}}}, "vlag": {"vierdaagse": {"n": "Vierdaagse", "c": {"vl": "#3A2A23", "f1": "#EF7D2D", "f2": "#2E8550", "f3": "#EF7D2D", "f4": "#2E8550", "f5": "#EF7D2D", "f6": "#2E8550", "va": "#EF7D2D"}}, "bont": {"n": "Bont feest", "c": {"vl": "#3A2A23", "f1": "#E1623F", "f2": "#E9A93A", "f3": "#8FA57E", "f4": "#3D6B79", "f5": "#E1623F", "f6": "#E9A93A", "va": "#E1623F"}}, "roze-blauw": {"n": "Roze & blauw", "c": {"vl": "#1F3050", "f1": "#C9587D", "f2": "#3D6FA8", "f3": "#C9587D", "f4": "#3D6FA8", "f5": "#C9587D", "f6": "#3D6FA8", "va": "#C9587D"}}, "terracotta": {"n": "Terracotta & oker", "c": {"vl": "#3A2A23", "f1": "#E1623F", "f2": "#E9A93A", "f3": "#E1623F", "f4": "#E9A93A", "f5": "#E1623F", "f6": "#E9A93A", "va": "#E1623F"}}}};
+const N={penseel:'Penseelstreek',bord:'Geschilderd bord',vlag:'Vlag uit',gladiool:'Gladiool'};
+const RM=matchMedia('(prefers-reduced-motion: reduce)'), WIDE=matchMedia('(min-width: 900px)');
+const clamp=v=>Math.max(0,Math.min(1,v));
+const root=document.documentElement;
+const state={bord:'origineel',vlag:'vierdaagse'};let finSync=null;
+try{const s=JSON.parse(localStorage.getItem('gbn-kleur')||'{}');for(const f in state)if(PAL[f][s[f]])state[f]=s[f]}catch(e){}
+const SRC={}, cache={};
+
+/* ---------- logo-kleuren ---------- */
+const DARK=/#(3A2A23|1F3050|2B3A40)/gi;
+function urlFor(name,mode){
+  const fam=name.split('-')[0];
+  if(!SRC[name]||(!PAL[fam]&&!mode))return 'assets/logos/'+name+'.svg?v=4';
+  const st=PAL[fam]?state[fam]:'-', k=name+'|'+st+'|'+(mode||'');
+  if(!cache[k]){
+    const c=PAL[fam]?PAL[fam][st].c:{};
+    let t=SRC[name].replace(/var\(--(\w+),(#[0-9A-Fa-f]{6})\)/g,(m,v,h)=>c[v]||h);
+    if(mode==='neg'){if(fam==='bord')t=t.replace(/(<path class="p5"[^>]*?fill:)#([0-9A-Fa-f]{6})/,'$1KEEP$2');t=t.replace(DARK,'#F5EDE0').replace(/KEEP([0-9A-Fa-f]{6})/,'#$1')}
+    if(mode==='mono'){const light=['#F5EDE0','#FBF6F0','#F3EEE4'];t=t.replace(/fill:(#[0-9A-Fa-f]{6})|fill="(#[0-9A-Fa-f]{6})"/g,(m,x,y)=>{const v=light.includes((x||y).toUpperCase())?'#D9BF98':'#3A2A23';return x?'fill:'+v:'fill="'+v+'"'})}
+    cache[k]=URL.createObjectURL(new Blob([t],{type:'image/svg+xml'}));
+  }
+  return cache[k];
+}
+/* ---------- uitgezaagde borden (eigen ontwerpen in de stijl van Geboortebord Nijmegen) ---------- */
+const FIG=(()=>{
+let U=0;const D='#3B2A22',CR='#FBFAF5';
+const c=(x,y,r,f,e='')=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${e}/>`;
+const el=(x,y,rx,ry,f,e='')=>`<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${f}" ${e}/>`;
+const eyes=(y,dx=24)=>c(200-dx,y,7,D)+c(200+dx,y,7,D)+c(202-dx,y-2,2,'#fff')+c(202+dx,y-2,2,'#fff');
+const F={
+ giraffe:{n:'Giraf',back(){const O='#F4A62A',S='#6B3B22';return `<path d="M170 335L176 212Q200 198 224 212L230 335Z" fill="${O}"/>`+c(190,248,10,S)+c(216,284,12,S)+c(184,306,9,S)+c(219,322,8,S)
+  +`<g transform="rotate(-24 122 128)">${el(122,128,30,15,O)}${el(124,128,17,8,S)}</g><g transform="rotate(24 278 128)">${el(278,128,30,15,O)}${el(276,128,17,8,S)}</g>`
+  +`<path d="M174 104L166 64" stroke="${O}" stroke-width="12" stroke-linecap="round"/><path d="M226 104L234 64" stroke="${O}" stroke-width="12" stroke-linecap="round"/>`+c(165,58,12,S)+c(235,58,12,S)
+  +el(200,160,72,64,O)+c(150,132,10,S)+c(246,122,8,S)+c(240,186,7,S)+c(156,184,6,S)+el(200,192,50,33,'#FBF3E4')+eyes(152)+c(191,186,3,D)+c(209,186,3,D)+`<path d="M186 201Q200 212 214 201" stroke="${D}" stroke-width="4" fill="none" stroke-linecap="round"/>`},
+  front(){const O='#F4A62A',S='#6B3B22';return el(152,352,36,24,O)+c(124,354,17,S)+c(165,345,7,S)+el(248,352,36,24,O)+c(276,354,17,S)+c(236,346,7,S)}},
+ olifant:{n:'Olifant',back(){const G='#A9B6C4',P='#F2B8C2';return el(200,330,96,70,G)+el(116,166,54,66,G)+el(121,170,35,45,P)+el(284,166,54,66,G)+el(279,170,35,45,P)+c(200,165,70,G)
+  +`<path d="M182 196Q176 250 204 276Q226 296 242 270Q232 260 222 266Q206 254 218 200Z" fill="${G}"/>`+eyes(150,22)+c(165,186,10,P,'opacity=".8"')+c(235,186,10,P,'opacity=".8"')+`<path d="M194 98q6-16 14-2" stroke="${D}" stroke-width="4" fill="none" stroke-linecap="round"/>`},
+  front(){const G='#A9B6C4';return el(158,350,28,20,G)+el(242,350,28,20,G)+c(146,356,4,CR)+c(158,358,4,CR)+c(170,356,4,CR)+c(230,356,4,CR)+c(242,358,4,CR)+c(254,356,4,CR)}},
+ beer:{n:'Beer in streepjesshirt',back(u){const B='#9C6538',L='#D9A876';let st='';const cols=['#C8312C','#2E7D46','#1E1E1E'];for(let i=0;i<9;i++)st+=`<rect x="${100+i*25}" y="255" width="25" height="160" fill="${cols[i%3]}"/>`;
+  return `<clipPath id="bs${u}"><ellipse cx="200" cy="335" rx="98" ry="76"/></clipPath><g clip-path="url(#bs${u})">${st}</g>`+el(200,262,30,12,B)+c(146,112,25,B)+c(146,112,13,L)+c(254,112,25,B)+c(254,112,13,L)+c(200,170,70,B)+el(200,198,34,26,L)+el(200,187,12,8,D)+`<path d="M200 195v9M189 207Q200 214 211 207" stroke="${D}" stroke-width="4" fill="none" stroke-linecap="round"/>`+eyes(160)},
+  front(){const B='#9C6538';return c(150,352,25,B)+c(250,352,25,B)}},
+ uil:{n:'Uil',back(){const W='#B5804B',Cr='#F3E3C3';return `<polygon points="122,150 140,92 168,138" fill="${W}"/><polygon points="278,150 260,92 232,138" fill="${W}"/>`+el(200,245,100,125,W)
+  +`<g transform="rotate(14 104 262)">${el(104,262,30,72,'#97683C')}</g><g transform="rotate(-14 296 262)">${el(296,262,30,72,'#97683C')}</g>`+el(200,292,62,76,Cr)
+  +`<path d="M168 270q16 12 32 0q16 12 32 0M160 300q20 12 40 0q20 12 40 0" stroke="${W}" stroke-width="4" fill="none" opacity=".6"/>`
+  +c(164,182,33,'#fff',`stroke="${D}" stroke-width="4"`)+c(236,182,33,'#fff',`stroke="${D}" stroke-width="4"`)+c(169,186,14,D)+c(231,186,14,D)+c(173,181,4,'#fff')+c(235,181,4,'#fff')+`<polygon points="189,208 211,208 200,232" fill="#E9A93A"/>`},
+  front(){const O='#E9A93A';return el(176,352,10,14,O)+el(190,354,10,14,O)+el(210,354,10,14,O)+el(224,352,10,14,O)}},
+ leeuw:{n:'Leeuw',back(){const M='#C8742A',Fc='#F2B84B';let m=c(200,166,92,M);for(let i=0;i<14;i++){const a=i/14*Math.PI*2;m+=c((200+Math.cos(a)*84).toFixed(1),(166+Math.sin(a)*84).toFixed(1),30,M)}
+  return el(200,336,90,70,Fc)+m+c(150,116,17,Fc)+c(250,116,17,Fc)+c(200,172,62,Fc)+el(200,198,30,22,'#FBEBC8')+`<path d="M190 186h20l-10 11z" fill="${D}"/>`+eyes(160,22)+c(186,204,2.5,D)+c(214,204,2.5,D)+`<path d="M200 197v8M191 210Q200 216 209 210" stroke="${D}" stroke-width="4" fill="none" stroke-linecap="round"/>`},
+  front(){const Fc='#F2B84B';return c(155,352,23,Fc)+c(245,352,23,Fc)}},
+ vos:{n:'Vos',back(){const O='#E0782F',W='#FBF3E4';return `<path d="M262 352Q356 352 352 262Q348 226 322 236Q336 300 252 318Z" fill="${O}"/><path d="M352 262Q348 226 322 236Q330 254 330 268Q342 262 352 262Z" fill="${W}"/>`+el(200,318,84,78,O)+el(200,300,42,50,W)+`<polygon points="122,128 136,52 182,106" fill="${O}"/><polygon points="278,128 264,52 218,106" fill="${O}"/><polygon points="136,112 143,72 168,104" fill="${D}"/><polygon points="264,112 257,72 232,104" fill="${D}"/>`
+  +`<path d="M116 120Q200 76 284 120Q266 204 200 244Q134 204 116 120Z" fill="${O}"/><path d="M132 150Q176 160 200 244Q148 214 132 150Z" fill="${W}"/><path d="M268 150Q224 160 200 244Q252 214 268 150Z" fill="${W}"/>`+c(200,238,9,D)+eyes(160,30)},
+  front(){return c(152,352,22,'#4A2E22')+c(248,352,22,'#4A2E22')}},
+ walvis:{n:'Walvis',back(){const B='#6FA3C7';return `<path d="M318 214Q352 168 348 136Q330 156 306 160Q300 136 318 112Q290 128 288 168Z" fill="${B}"/>`+el(196,262,128,86,B)+`<path d="M80 280Q196 350 318 270Q300 336 196 346Q100 340 80 280Z" fill="#CFE3EF"/>`
+  +c(146,246,8,D)+c(148,243,2.5,'#fff')+`<path d="M98 282Q120 296 142 284" stroke="${D}" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M196 176q-6-40-26-52M196 176q2-44 18-58M196 176q12-34 34-40" stroke="#8FC3E0" stroke-width="8" fill="none" stroke-linecap="round"/>`+c(126,268,9,'#F2B8C2','opacity=".7"')},
+  front(){return ''}},
+ ooievaar:{n:'Ooievaar',back(){const W='#FFFFFF',G='#D9CBB8';return `<path d="M232 180Q236 236 214 268" stroke="${W}" stroke-width="30" fill="none" stroke-linecap="round"/>`+el(196,300,82,52,W,`stroke="${G}" stroke-width="3"`)+`<path d="M130 290Q170 270 250 300Q200 334 130 290Z" fill="#3B2A22"/>`
+  +c(238,160,34,W,`stroke="${G}" stroke-width="3"`)+`<path d="M266 152L336 170L266 172Z" fill="#E1623F"/>`+c(244,152,6,D)+`<path d="M318 168q4 30 6 46" stroke="#C9B79C" stroke-width="3"/>`+el(324,232,26,22,'#F2B8C2')+`<path d="M300 222q24-14 48 0" stroke="#E7A4B2" stroke-width="5" fill="none"/>`},
+  front(){return ''}},
+ eend:{n:'Eendje',back(){const Y='#F7C843';return el(196,318,92,60,Y)+c(224,212,56,Y)+`<path d="M214 158q6-20 18-10q-8 2-6 12" fill="${Y}"/>`+el(282,224,32,13,'#EF7D2D')+c(240,200,7,D)+c(242,197,2,'#fff')+c(222,230,9,'#F2B8C2','opacity=".7"')+`<path d="M142 306Q182 286 226 312Q184 338 142 306Z" fill="#EBB52F"/>`},
+  front(){return el(176,352,16,9,'#EF7D2D')+el(216,352,16,9,'#EF7D2D')}},
+ bord:{n:'Klassiek bord'}
+};
+const BASES={wolk:{n:'Wolk',y:452,w:250,svg:()=>c(96,430,78,CR)+c(166,384,88,CR)+c(246,380,92,CR)+c(314,426,78,CR)+c(132,472,62,CR)+c(270,474,64,CR)+`<rect x="70" y="430" width="262" height="86" rx="42" fill="${CR}"/>`},
+ hart:{n:'Hart',y:425,w:220,svg:()=>`<path d="M200 535C72 452 34 338 114 312C162 297 192 322 200 356C208 322 238 297 286 312C366 338 328 452 200 535Z" fill="${CR}"/>`},
+ ovaal:{n:'Ovaal',y:440,w:260,svg:()=>el(200,430,158,96,CR)},
+ ster:{n:'Ster',y:458,w:170,svg:()=>(()=>{let p='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,r=i%2?88:178;p+=(200+Math.cos(a)*r).toFixed(1)+','+(424+Math.sin(a)*r*.92).toFixed(1)+' '}return `<polygon points="${p}" fill="${CR}" stroke-linejoin="round"/>`})()},
+ regenboog:{n:'Regenboog',y:518,w:250,svg:()=>`<path d="M24 520A176 176 0 0 1 376 520Z" fill="#E1623F"/><path d="M58 520A142 142 0 0 1 342 520Z" fill="#E9A93A"/><path d="M92 520A108 108 0 0 1 308 520Z" fill="#8FA57E"/><path d="M122 520A78 78 0 0 1 278 520Z" fill="#BFD3D9"/><rect x="40" y="466" width="320" height="76" rx="20" fill="${CR}"/>`},
+ huisje:{n:'Huisje',y:488,w:230,svg:()=>`<rect x="262" y="318" width="34" height="70" fill="${CR}"/><path d="M40 430L200 300L360 430Z" fill="${CR}"/><rect x="62" y="420" width="276" height="120" rx="10" fill="${CR}"/>`}};
+function fs(t,max,w){return Math.max(26,Math.min(max,w/(Math.max(1,t.length)*.47)))}
+function esc(t){return String(t).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
+function brush(y){return `<g class="brush" transform="translate(56 ${y-34})"><g class="bru"><rect x="-4" y="-70" width="8" height="58" rx="3" fill="#3D6B79" transform="rotate(25)"/><path d="M-6 -14h12l3 16q-9 6-18 0z" fill="#B9B4A8" transform="rotate(25)"/><path d="M-5 2h10l-1 12q-4 4-8 0z" fill="#E1623F" transform="rotate(25)"/></g></g>`}
+/* o: {fig, base, name, date, welkom, logo, icons, u} */
+function board(o){
+  const u=++U, f=F[o.fig]||F.giraffe, name=o.name||'', isB=o.fig==='bord';
+  let s=`<ellipse class="shad" cx="200" cy="548" rx="150" ry="14" fill="#000" opacity=".18"/><rect x="190" y="470" width="20" height="90" fill="#8B6A4E"/>`;
+  let ty;
+  if(isB){
+    s+=`<rect x="112" y="430" width="18" height="130" fill="#5A4030"/><rect x="270" y="430" width="18" height="130" fill="#5A4030"/><rect x="36" y="250" width="328" height="210" rx="14" fill="${CR}" stroke="${D}" stroke-width="10"/>`;
+    ty=o.icons?380:372;
+    if(o.welkom!==false)s+=`<text x="200" y="${ty-62}" text-anchor="middle" class="bw">${esc(o.top||'Welkom')}</text>`;
+  }else{
+    const b=BASES[o.base]||BASES.wolk;
+    s+=f.back(u)+b.svg()+f.front();ty=b.y;
+  }
+  const size=fs(name,isB?78:70,isB?280:((BASES[o.base]||BASES.wolk).w||250));
+  s+=`<clipPath id="nw${u}"><rect class="wipe" x="40" y="${ty-100}" width="320" height="150"/></clipPath><g clip-path="url(#nw${u})"><text x="200" y="${ty}" text-anchor="middle" class="bn" style="font-size:${size.toFixed(0)}px">${esc(name)}</text>`;
+  if(o.date)s+=`<text x="200" y="${ty+34}" text-anchor="middle" class="bdt">${esc(o.date)}</text>`;
+  s+='</g>'+brush(ty);
+  if(o.icons)s+=o.icons.map((k,j)=>`<image data-logo="${k}-icoon" href="${urlFor(k+'-icoon')}" x="${88+j*58}" y="398" width="46" height="46"/>`).join('');
+  if(o.logo)s+=`<g transform="translate(${isB?318:304} ${isB?452:478}) rotate(9)"><path d="M0 -26V-6" stroke="#B89A6A" stroke-width="3"/><rect x="-30" y="-8" width="60" height="58" rx="9" fill="#D8B387" stroke="#B08655" stroke-width="2"/><circle cx="0" cy="0" r="3.5" fill="#8B6A4E"/><image data-logo="${o.logo}-icoon" href="${urlFor(o.logo+'-icoon')}" x="-21" y="6" width="42" height="40"/></g>`;
+  s+=`<g class="dust">${[[-70,0],[-40,-14],[0,-8],[45,-16],[78,-2]].map(([x,y],i)=>c(200+x,548+y,10+i%3*3,'#C9B79C',`style="--i:${i}"`)).join('')}</g>`;
+  return s;
+}
+function make(g,o,anim){
+  g.innerHTML=board(o);
+  if(!anim||RM.matches){g.classList.remove('pre','lift','plop');return Promise.resolve()}
+  g.classList.remove('plop','paint');g.classList.add('pre','lift');void g.getBoundingClientRect();
+  return new Promise(res=>{
+    setTimeout(()=>{g.classList.remove('pre');g.classList.add('paint')},350);
+    setTimeout(()=>{g.classList.remove('lift','paint');g.classList.add('plop');res()},1950);
+  });
+}
+return {F,BASES,board,make};
+})();
+const IDEE={penseel:'Het bord is één streek verf.',bord:'De Waalbrug, geschilderd op een bord.',vlag:'De Waalbrug hangt vol vlaggetjes.',gladiool:'Zoals bij de finish van de Vierdaagse.'};
+const KLEIN={penseel:'penseel-icoon',bord:'bord-icoon',vlag:'vlag-klein',gladiool:'gladiool-klein'};
+let K='penseel';
+try{const k=new URLSearchParams(location.search).get('logo')||localStorage.getItem('gbn-keuze');if(N[k])K=k}catch(e){}
+const picked=(()=>{try{return localStorage.getItem('gbn-keuze')}catch(e){return null}})();
+function names(k){return {logo:k+'-logo',icoon:k+'-icoon',neg:[k+'-logo','neg'],mono:[k+'-logo','mono'],klein:KLEIN[k],'neg-icoon':[k+'-icoon','neg'],'mono-icoon':[k+'-icoon','mono']}}
+function src(v){const n=names(K)[v];return Array.isArray(n)?urlFor(n[0],n[1]):urlFor(n)}
+const toast=(t)=>{const e=$('.toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
+const rgb=h=>{const n=parseInt(h.slice(1),16);return [n>>16,n>>8&255,n&255].join(', ')};
+const NAMES={'#3A2A23':'Walnoot','#1F3050':'Nachtblauw','#2B3A40':'Leisteen','#E1623F':'Terracotta','#E9A93A':'Oker','#F5EDE0':'Zand','#FBF6F0':'Kalk','#F3EEE4':'Kalk','#EF7D2D':'Vierdaagse-oranje','#2E8550':'Vierdaagse-groen','#C9587D':'Roze','#3D6FA8':'Blauw','#3D6B79':'Waal','#56784F':'Bladgroen','#8FA57E':'Salie'};
+function theme(k){
+  if(k==='bord'){const c=PAL.bord[state.bord].c;return {f:'"Caveat Brush",cursive',w:400,fn:'Caveat Brush',a:c.b1,b:c.b2,d:c.bl,sw:[c.bl,c.b1,c.b2,c.bv]}}
+  if(k==='vlag'){const c=PAL.vlag[state.vlag].c;return {f:'Mansalva,cursive',w:400,fn:'Mansalva',a:c.f1,b:c.f2,d:c.vl,sw:[c.vl,c.f1,c.f2,c.f3!==c.f1?c.f3:'#F5EDE0']}}
+  if(k==='gladiool')return {f:'"Playpen Sans",sans-serif',w:700,fn:'Playpen Sans',a:'#E1623F',b:'#56784F',d:'#3A2A23',sw:['#3A2A23','#E1623F','#E9A93A','#56784F']};
+  return {f:'"DM Sans",sans-serif',w:500,fn:'DM Sans',a:'#E1623F',b:'#E9A93A',d:'#3A2A23',sw:['#3A2A23','#E1623F','#E9A93A','#F5EDE0']};
+}
+function apply(){
+  const t=theme(K),r=document.documentElement.style;
+  r.setProperty('--t-f',t.f);r.setProperty('--t-w',t.w);r.setProperty('--t-a',t.a);r.setProperty('--t-b',t.b);r.setProperty('--t-d',t.d);
+  $$('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===K));
+  $$('img[data-ic]').forEach(i=>i.src=urlFor(i.dataset.ic+'-icoon'));
+  $$('img.L').forEach(i=>{i.src=src(i.dataset.v)});
+  $('#idee').textContent=N[K]+' · '+IDEE[K];
+  $('#conc').textContent=picked&&N[picked]?'Concept: '+N[picked]+' is jullie keuze op de pitch; de andere drie staan nog open.':'Concept: alle vier de richtingen staan nog open.';
+  document.title='Stijlgids '+N[K]+' · Geboortebord Nijmegen';
+  // kleuren
+  const pals=$('.pals');
+  if(PAL[K]){pals.classList.add('on');pals.innerHTML=Object.entries(PAL[K]).map(([k,v])=>{const cols=[...new Set(Object.entries(v.c).filter(([x])=>x!=='bv'&&x!=='va').map(([,h])=>h))];return '<button type="button" role="radio" aria-checked="'+(k===state[K])+'" data-k="'+k+'"><span style="display:inline-flex">'+cols.map(h=>'<i style="--c:'+h+'"></i>').join('')+'</span>'+v.n.replace(/&/g,'&amp;')+'</button>'}).join('')}
+  else{pals.classList.remove('on');pals.innerHTML=''}
+  $('#kl-tx').textContent=PAL[K]?'Kies eerst de kleurenset; die verandert overal op deze pagina mee. Tik op een kleur om de code te kopiëren.':'Vier kleuren. Tik op een kleur om de code te kopiëren.';
+  const rol=['Basis','Accent','Steun','Licht'];
+  $('.kl').innerHTML=t.sw.map((h,i)=>'<button class="sw" type="button" data-h="'+h+'"><span class="c" style="--c:'+h+'"></span><span class="i"><b>'+rol[i]+' · '+(NAMES[h.toUpperCase()]||'')+'</b><code>'+h.toUpperCase()+'</code><small>RGB '+rgb(h)+'</small><span class="cp">Kopieer</span></span></button>').join('');
+  const share=[40,10,10,40];$('.verh').innerHTML=[0,3,2,1].map(i=>'<span style="--c:'+t.sw[i]+';flex:'+share[i]+'"></span>').join('');
+  $('#lf-k').parentNode.querySelector('.nm').textContent='Kopletter · '+t.fn;
+  // in gebruik
+  FIG.make($('#u-bd'),{fig:'vos',base:'wolk',name:'Luna',date:'12 november 2026',logo:K},false);
+  const g=[t.sw[1],t.sw[3],t.sw[2],t.sw[0],t.sw[1],t.sw[3]];$('#ig-grid').innerHTML=g.map(h=>'<i style="--c:'+h+'"></i>').join('');
+  $('.av').style.setProperty('--t-bgav',K==='penseel'||K==='gladiool'?'#F5EDE0':'#FBF7F0');
+}
+$('.tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;K=b.dataset.k;history.replaceState(null,'','?logo='+K+location.hash);apply()});
+$('.pals').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!PAL[K])return;state[K]=b.dataset.k;try{localStorage.setItem('gbn-kleur',JSON.stringify(state))}catch(x){}apply()});
+$('.kl').addEventListener('click',async e=>{const b=e.target.closest('.sw');if(!b)return;const h=b.dataset.h.toUpperCase();try{await navigator.clipboard.writeText(h);toast(h+' gekopieerd')}catch(x){toast(h)}});
+// downloads
+async function svgText(v){const u=src(v);return await (await fetch(u)).text()}
+function save(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+$('#logo').addEventListener('click',async e=>{
+  const b=e.target.closest('.dl');if(!b)return;const v=b.dataset.dl,f=b.dataset.f;
+  const kl=PAL[K]?'_'+state[K]:'';const base='geboortebord-nijmegen_'+K+kl+'_'+v;
+  const t=await svgText(v);
+  if(f==='svg'){save(new Blob([t],{type:'image/svg+xml'}),base+'.svg');return}
+  const img=new Image();img.src=URL.createObjectURL(new Blob([t],{type:'image/svg+xml'}));await img.decode();
+  const vb=(t.match(/viewBox="([^"]+)"/)||[])[1];const [,,vw,vh]=vb?vb.split(/[\s,]+/).map(Number):[0,0,img.width,img.height];
+  const W=vw>=vh?2400:Math.round(2400*vw/vh),H=Math.round(W*vh/vw);
+  const c=document.createElement('canvas');c.width=W;c.height=H;c.getContext('2d').drawImage(img,0,0,W,H);
+  c.toBlob(bl=>save(bl,base+'.png'),'image/png');
+});
+apply();
+Promise.all(Object.keys(N).flatMap(k=>[k+'-logo',k+'-icoon']).concat(['vlag-klein','gladiool-klein']).map(n=>fetch('assets/logos/'+n+'.svg?v=4').then(r=>r.ok?r.text():'').then(t=>{if(t)SRC[n]=t}).catch(()=>{}))).then(apply);
+}
+</script>
+</body>
+</html>

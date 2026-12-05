@@ -713,7 +713,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 <section id="merk" class="lazy full-only band merk" aria-labelledby="t-merk">
   <div class="wrap">
     <h2 id="t-merk" class="sec-h">Het merk eromheen</h2>
-    <p class="lead" style="margin-top:var(--s3)">Een logo neemt een hele huisstijl mee: kleuren, letters, knoppen, drukwerk. Kies een richting en zie hoe de website, de kleuren en het inpakpapier van Geboortebord Nijmegen er dan uitzien.</p>
+    <p class="lead" style="margin-top:var(--s3)">Een logo neemt een hele huisstijl mee: kleuren, letters, knoppen, drukwerk. Kies een richting en zie hoe de website, de kleuren en het inpakpapier van Geboortebord Nijmegen er dan uitzien. Alles op een rij, met logo's om te downloaden, staat in de <a id="sg-link" href="stijlgids.html?logo=penseel">stijlgids</a>.</p>
     <div class="mk-tabs" role="group" aria-label="Kies een richting voor de huisstijl"><button type="button" data-k="penseel" aria-pressed="true"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button><button type="button" data-k="bord" aria-pressed="false"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button><button type="button" data-k="vlag" aria-pressed="false"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button><button type="button" data-k="gladiool" aria-pressed="false"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button></div>
     <div class="mg">
       <div class="hpw"><span class="badge">Voorbeeld van de homepage</span><div class="hp" aria-hidden="true" inert>
@@ -1156,6 +1156,7 @@ function merkApply(){
   $('#hp-b1').innerHTML=FIG.board({fig:'giraffe',base:'wolk',name:'Luna',logo:k});
   $('#hp-b2').innerHTML=FIG.board({fig:'uil',base:'hart',name:'Noor',logo:k});
   $$('.mk-tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+  const sl=$('#sg-link');if(sl)sl.href='stijlgids.html?logo='+k;
 }
 $$('.mk-tabs button').forEach(b=>b.addEventListener('click',()=>{merkK=b.dataset.k;merkApply()}));
 
