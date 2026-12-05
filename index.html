@@ -192,6 +192,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 .sky i{position:absolute;border-radius:50%;width:clamp(56px,7vw,96px);aspect-ratio:1}
 .sun{background:#E9A93A;left:72%;top:calc(8% + var(--sun,0) * 60%);opacity:calc(1 - var(--night))}
 .moon{background:#F5EDE0;box-shadow:inset -18px -6px 0 #D9CBB8;left:84%;top:calc(70% - var(--night) * 58%);opacity:var(--night)}
+@media (max-width:600px){.sky i{display:none}}
 .sky b{position:absolute;width:3px;height:3px;border-radius:50%;background:#FFF6DC;opacity:var(--night)}
 .far{position:absolute!important;left:0;right:0;bottom:calc(min(58vh,560px) * .55);height:min(24vh,220px);opacity:calc(.75 - var(--night) * .4)}
 .farsvg{height:100%;width:auto;display:block}
@@ -726,8 +727,13 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 .mk-tabs button{flex:none;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 16px 8px 8px;border-radius:999px;border:1px solid var(--lijn);background:var(--papier);font-size:15px}
 .mk-tabs button img{width:32px;height:32px;object-fit:contain}
 .mk-tabs button[aria-pressed=true]{background:var(--wal);color:var(--zand);border-color:var(--wal)}
-.mg{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:var(--s3);align-items:start}
-.hp{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--lijn);box-shadow:0 24px 50px -32px rgba(58,42,35,.55)}
+.mg{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s4);max-width:980px}
+.hpw{position:relative;transform:rotate(-.6deg)}
+.badge{position:absolute;top:-12px;left:18px;z-index:2;font-family:Mansalva,cursive;font-size:17px;background:var(--wal);color:var(--zand);padding:4px 12px;border-radius:999px;transform:rotate(-2deg)}
+.hp{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--lijn);box-shadow:0 24px 50px -32px rgba(58,42,35,.55);pointer-events:none;user-select:none;-webkit-user-select:none}
+.kl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:14px;font-size:13px;color:var(--wal2)}
+.kl .pal2{display:flex;gap:4px}.kl .pal2 span{width:22px;height:22px;border-radius:50%;font-size:0;padding:0;box-shadow:inset 0 0 0 1px rgba(0,0,0,.1)}
+.kl .typo b{font-family:var(--t-f);font-weight:var(--t-w,500);font-size:20px;color:var(--t-d)}
 .hp *{transition:color .5s,background-color .5s,border-color .5s}
 .hp .bar{background:#E9E4DC;padding:9px 12px;display:flex;gap:6px}.hp .bar i{width:10px;height:10px;border-radius:50%;background:#CFC6BA}
 .hp .nav{display:flex;align-items:center;gap:var(--s3);padding:14px 22px;background:var(--t-bg);border-bottom:1px solid rgba(0,0,0,.06)}
@@ -737,7 +743,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 .hp .btn{display:inline-block;background:var(--t-a);color:#fff;border-radius:999px;padding:10px 18px;font-size:14px;font-weight:500;white-space:nowrap}
 .hp .btn.o{background:transparent;color:var(--t-d);box-shadow:inset 0 0 0 2px var(--t-d)}
 .hp .hero2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:center;gap:var(--s3);padding:clamp(20px,3vw,40px);background:var(--t-l)}
-.hp .hero2 h4{font-family:var(--t-f);font-weight:var(--t-w,500);font-size:clamp(26px,3vw,42px);line-height:1.02;margin:0;color:var(--t-d)}
+.hp .hero2 h4{font-family:var(--t-f);font-weight:var(--t-w,500);font-size:clamp(22px,2.4vw,34px);line-height:1.02;margin:0;color:var(--t-d)}
 .hp .hero2 p{margin:12px 0 18px;font-size:15px;color:var(--t-d);opacity:.8}
 .hp .hero2 .bs{display:flex;flex-wrap:wrap;gap:8px}
 .hp .hero2 svg{width:100%;height:auto}
@@ -759,7 +765,10 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 .vk img{width:64px;height:64px;object-fit:contain}
 .vk b{font-family:var(--t-f);font-weight:var(--t-w,500);font-size:20px;display:block;color:var(--t-d)}
 .vk span{font-size:12px;color:var(--wal2);display:block}
-.pats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.pats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pats .pt{aspect-ratio:4/3}
+.pt.lnt i{height:56px!important}
+.pt.pap{background-size:56px 56px,56px 56px!important;background-position:0 0,28px 28px!important}
 .pats figure{margin:0}
 .pats .pt{aspect-ratio:1;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
 .pats figcaption{font-size:13px;margin-top:6px}
@@ -778,17 +787,15 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
     <p class="lead" style="margin-top:var(--s3)">Een logo neemt een hele huisstijl mee: kleuren, letters, knoppen, drukwerk. Kies een richting en zie hoe de website, de kleuren en het inpakpapier van Geboortebord Nijmegen er dan uitzien.</p>
     <div class="mk-tabs" role="group" aria-label="Kies een richting voor de huisstijl"><button type="button" data-k="penseel" aria-pressed="true"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button><button type="button" data-k="bord" aria-pressed="false"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button><button type="button" data-k="vlag" aria-pressed="false"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button><button type="button" data-k="gladiool" aria-pressed="false"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button></div>
     <div class="mg">
-      <div class="hp" aria-label="Voorbeeld van de homepage">
+      <div class="hpw"><span class="badge">Voorbeeld van de homepage</span><div class="hp" aria-hidden="true" inert>
         <div class="bar"><i></i><i></i><i></i></div>
         <div class="nav"><img decoding="async" class="t-lg" data-logo="penseel-logo" src="assets/logos/penseel-logo.svg?v=4" alt="Logo"><div class="ln"><span>Borden</span><span>Zo werkt het</span><span>Over ons</span></div><span class="btn">Bestel je bord</span></div>
         <div class="hero2"><div><h4>Een bord in de tuin, met de hand gemaakt</h4><p>Met de naam en geboortedatum erop. Binnen twee dagen bij je in de tuin.</p><div class="bs"><span class="btn">Ontwerp je bord</span><span class="btn o">Bekijk voorbeelden</span></div></div>
           <svg viewBox="0 0 800 600" aria-hidden="true"><rect width="800" height="600" rx="24" fill="var(--t-bg)"/><rect y="470" width="800" height="130" fill="var(--t-b)" opacity=".35"/><g transform="translate(10 20) scale(.95)" id="hp-b1"></g><g transform="translate(390 60) scale(.85)" id="hp-b2"></g></svg></div>
-        <div class="feat"><div><i></i><b>Kies je figuur</b><span>Giraf, olifant, wolk of hart</span></div><div><i></i><b>Wij schilderen de naam</b><span>Met de hand, met de kwast</span></div><div><i></i><b>In twee dagen in de tuin</b><span>Wij plaatsen het bord</span></div></div>
         <div class="ft"></div>
       </div>
-      <div class="side">
-        <div class="hk"><h3>Kleuren en letters</h3><div class="pal2" id="hk-pal"></div><div class="typo"><b>Welkom Sem</b><span id="hk-font">DM Sans</span></div></div>
-                <div class="hk"><h3>Patronen</h3><div class="pats"><figure><div class="pt pap"></div><figcaption>Inpakpapier</figcaption></figure><figure><div class="pt stk"><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i></div><figcaption>Stickervel</figcaption></figure><figure><div class="pt lnt"><i></i></div><figcaption>Lint</figcaption></figure></div></div>
+      <div class="kl"><div class="pal2" id="hk-pal"></div><span class="typo"><b>Welkom Sem</b> <span id="hk-font">DM Sans</span></span></div></div>
+      <div class="side"><div class="hk"><h3>Patronen</h3><div class="pats"><figure><div class="pt pap"></div><figcaption>Inpakpapier</figcaption></figure><figure><div class="pt stk"><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i></div><figcaption>Stickervel</figcaption></figure><figure><div class="pt lnt"><i></i></div><figcaption>Lint</figcaption></figure></div></div>
       </div>
     </div>
   </div>
@@ -1018,7 +1025,7 @@ function urlFor(name,mode){
   if(!cache[k]){
     const c=PAL[fam]?PAL[fam][st].c:{};
     let t=SRC[name].replace(/var\(--(\w+),(#[0-9A-Fa-f]{6})\)/g,(m,v,h)=>c[v]||h);
-    if(mode==='neg')t=t.replace(DARK,'#F5EDE0');
+    if(mode==='neg'){if(fam==='bord')t=t.replace(/(<path class="p5"[^>]*?fill:)#([0-9A-Fa-f]{6})/,'$1KEEP$2');t=t.replace(DARK,'#F5EDE0').replace(/KEEP([0-9A-Fa-f]{6})/,'#$1')}
     if(mode==='mono'){const light=['#F5EDE0','#FBF6F0','#F3EEE4'];t=t.replace(/fill:(#[0-9A-Fa-f]{6})|fill="(#[0-9A-Fa-f]{6})"/g,(m,x,y)=>{const v=light.includes((x||y).toUpperCase())?'#D9BF98':'#3A2A23';return x?'fill:'+v:'fill="'+v+'"'})}
     cache[k]=URL.createObjectURL(new Blob([t],{type:'image/svg+xml'}));
   }
@@ -1269,7 +1276,7 @@ function wDraw(p){
   const f=p*6, i=Math.min(5,Math.floor(f)), k=RM.matches?1:f-i;
   if(i!==wIdx){wIdx=i;wsc.forEach((g,j)=>g.classList.toggle('on',j===i));rul.forEach((r,j)=>r.classList.toggle('on',j===i));$('#w-t').textContent=WC[i][0];$('#w-s').textContent=WC[i][1]}
   const set=(sel,v)=>{const e=$(sel,wr);if(e&&e._t!==v){e._t=v;e.setAttribute('transform',v)}};
-  if(i===0){const sc=5-4*ez(k*1.6);set('.zoomer','translate(250 145) scale('+sc.toFixed(3)+') translate(-250 -145)');set('.phone','translate('+(420-420*ez(sub(k,.55,.95))).toFixed(0)+' 0)')}
+  if(i===0){const sc=2.6-1.6*ez(k*1.6);set('.zoomer','translate(250 145) scale('+sc.toFixed(3)+') translate(-250 -145)');set('.phone','translate('+(420-420*ez(sub(k,.55,.95))).toFixed(0)+' 0)')}
   if(i===1){const e=ez(sub(k,0,.6));set('.stk','translate(460 380) rotate('+(-30+24*e).toFixed(1)+') scale('+(1.8-.8*e).toFixed(3)+') translate(-460 -380)');$('.stk',wr).style.opacity=e.toFixed(2)}
   if(i===2){const a=ez(sub(k,0,.3)),b=ez(sub(k,.25,.6)),c=ez(sub(k,.55,.95));set('.lint','translate(0 '+(-420*a).toFixed(0)+')');$('.lint',wr).style.opacity=(1-a).toFixed(2);set('.deksel','translate('+(190*b).toFixed(0)+' '+(-120*b).toFixed(0)+') rotate('+(18*b).toFixed(1)+' 600 312)');set('.kaart','translate(0 '+(90-300*c).toFixed(0)+')')}
   if(i===3){const e=ez(sub(k,0,.45)),x=-640+880*e;set('.bus','translate('+x.toFixed(0)+' 0)');$$('.wheel',wr).forEach((wh,j)=>wh.setAttribute('transform','rotate('+(x*1.2).toFixed(0)+' '+(j?460:110)+' 530)'));
