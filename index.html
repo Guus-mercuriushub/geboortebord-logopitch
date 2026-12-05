@@ -49,6 +49,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 .dust circle{opacity:0;transform-box:fill-box;transform-origin:center}
 .pl.plop .dust circle{animation:puff .9s .38s ease-out both}
 @keyframes puff{0%{opacity:.85;transform:scale(.3)}100%{opacity:0;transform:translate(calc((var(--i) - 2) * 14px),-18px) scale(1.9)}}
+.off :is(.fl,.bfl,.tail,.bike,.cut,.saw,.vroem,.road,.pbrush){animation-play-state:paused!important}
+.far,.track{will-change:transform}
+.lazy{content-visibility:auto;contain-intrinsic-size:auto 1100px}
 @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
@@ -158,10 +161,10 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
     <div class="picks">
       <p class="scr">de vier finalisten</p>
       <ul>
-        <li><a href="#penseel" style="--i:0"><img data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseel&shy;streek</a></li>
-        <li><a href="#bord" style="--i:1"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</a></li>
-        <li><a href="#vlag" style="--i:2"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</a></li>
-        <li><a href="#gladiool" style="--i:3"><img data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</a></li>
+        <li><a href="#penseel" style="--i:0"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseel&shy;streek</a></li>
+        <li><a href="#bord" style="--i:1"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</a></li>
+        <li><a href="#vlag" style="--i:2"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</a></li>
+        <li><a href="#gladiool" style="--i:3"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</a></li>
       </ul>
     </div>
   </div>
@@ -322,7 +325,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
   <div class="wrap nu-grid">
     <div class="nu-stage" data-step="1">
       <div class="nu-card" role="img" aria-label="Het huidige logo, stap voor stap toegelicht">
-        <div class="st st1"><img src="assets/logos/oud-staand.png?v=4" alt="" width="1000" height="482"></div>
+        <div class="st st1"><img decoding="async" src="assets/logos/oud-staand.png?v=4" alt="" width="1000" height="482"></div>
         <div class="st st2">
           <svg viewBox="43 125 1846 1846" aria-hidden="true">
             <path fill="#C9587D" d="M141.5 1020A597.5 597.5 0 0 1 1336.5 1020A42.5 42.5 0 0 1 1251.5 1020A512.5 512.5 0 0 0 226.5 1020A42.5 42.5 0 0 1 141.5 1020Z"/>
@@ -335,16 +338,16 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
         </div>
         <div class="st st3">
           <div class="sizes">
-            <figure><img src="assets/logos/oud-icoon.png?v=4" alt="" width="96" height="64">64 px</figure>
-            <figure><img src="assets/logos/oud-icoon.png?v=4" alt="" width="48" height="32">32 px</figure>
-            <figure><img src="assets/logos/oud-icoon.png?v=4" alt="" width="24" height="16">16 px</figure>
+            <figure><img decoding="async" src="assets/logos/oud-icoon.png?v=4" alt="" width="96" height="64">64 px</figure>
+            <figure><img decoding="async" src="assets/logos/oud-icoon.png?v=4" alt="" width="48" height="32">32 px</figure>
+            <figure><img decoding="async" src="assets/logos/oud-icoon.png?v=4" alt="" width="24" height="16">16 px</figure>
           </div>
           <div class="zoom16"><canvas width="16" height="16" data-src="assets/logos/oud-icoon.png?v=4"></canvas>16 px, vergroot</div>
         </div>
         <div class="st st5"><svg viewBox="0 0 400 400" aria-hidden="true"><rect class="fr" x="95" y="101" width="211" height="135" rx="14" fill="#F5EDE0" stroke="#3A2A23" stroke-width="13" pathLength="100"/><path class="a1" d="M30 215A100 100 0 0 1 230 215"/><path class="a2" d="M150 215A100 100 0 0 1 350 215"/><path class="tb" d="M80 220H300"/><path class="sm" d="M190 220V330"/><image class="fin" data-logo="bord-icoon" href="assets/logos/bord-icoon.svg?v=4" x="78" y="78" width="244.7" height="244.7"/></svg><span class="scr">van paraplu naar bord</span></div>
         <div class="st st4">
-          <div class="half"><img src="assets/logos/oud-logo.png?v=4" alt="" width="1000" height="268"></div>
-          <div class="half"><img class="ph" src="assets/bord-leeg-sm.webp?v=4" alt="" loading="lazy"><span>Het product: met de hand gemaakt</span></div>
+          <div class="half"><img decoding="async" src="assets/logos/oud-logo.png?v=4" alt="" width="1000" height="268"></div>
+          <div class="half"><img decoding="async" class="ph" src="assets/bord-leeg-sm.webp?v=4" alt="" loading="lazy"><span>Het product: met de hand gemaakt</span></div>
         </div>
       </div>
     </div>
@@ -495,8 +498,8 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="idea">Het bord is één streek verf.</p>
       <p class="story">Elk bord wordt met de hand gemaakt. Dit logo laat precies dat moment zien: één vlotte streek op een paal, en je ziet een bord. Het is het meest directe idee van de vier, en het meest losse.</p>
       <div class="spec">
-        <div class="anim lg-penseel" data-svg="penseel-icoon" role="img" aria-label="Beeldmerk Penseelstreek"><img src="assets/logos/penseel-icoon.svg?v=4" alt=""></div>
-        <img class="lg" src="assets/logos/penseel-logo.svg?v=4" alt="Liggend logo Penseelstreek" width="711" height="256">
+        <div class="anim lg-penseel" data-svg="penseel-icoon" role="img" aria-label="Beeldmerk Penseelstreek"><img decoding="async" src="assets/logos/penseel-icoon.svg?v=4" alt=""></div>
+        <img decoding="async" class="lg" src="assets/logos/penseel-logo.svg?v=4" alt="Liggend logo Penseelstreek" width="711" height="256">
         <ul class="sw" aria-label="Kleuren"><li><i style="--c:#E1623F"></i>Terracotta</li><li><i style="--c:#3A2A23"></i>Walnoot</li></ul>
       </div>
       <h3>Waarom het werkt</h3>
@@ -508,7 +511,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="risk"><b>Let op:</b> Nijmegen zit niet in het beeld; dat moet de naam doen.</p>
     </div>
     <figure class="stage">
-      <div class="frame"><img class="leeg" src="assets/penseel-leeg.webp?v=4" srcset="assets/penseel-leeg-sm.webp?v=4 800w, assets/penseel-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img class="met" src="assets/penseel-logo.webp?v=4" srcset="assets/penseel-logo-sm.webp?v=4 800w, assets/penseel-logo.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Visitekaartje met het Penseelstreek-logo op een werkbank, naast een blik terracotta verf en een kwast." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
+      <div class="frame"><img decoding="async" class="leeg" src="assets/penseel-leeg.webp?v=4" srcset="assets/penseel-leeg-sm.webp?v=4 800w, assets/penseel-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img decoding="async" class="met" src="assets/penseel-logo.webp?v=4" srcset="assets/penseel-logo-sm.webp?v=4 800w, assets/penseel-logo.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Visitekaartje met het Penseelstreek-logo op een werkbank, naast een blik terracotta verf en een kwast." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
       <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">Getekende scène</span></figcaption>
     </figure>
   </div>
@@ -522,8 +525,8 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="idea">Een bord met de Waalbrug erop geschilderd.</p>
       <p class="story">Het idee van het huidige logo, bord en brug, maar nu zoals het echt in de tuin staat: een licht bord met een geschilderde rand en de brug erop. Het water is weg, de boog blijft. De kleuren kies je zelf.</p>
       <div class="spec">
-        <div class="anim lg-bord" data-svg="bord-icoon" role="img" aria-label="Beeldmerk Geschilderd bord"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""></div>
-        <img class="lg" data-logo="bord-logo" src="assets/logos/bord-logo.svg?v=4" alt="Liggend logo Geschilderd bord" width="689" height="256">
+        <div class="anim lg-bord" data-svg="bord-icoon" role="img" aria-label="Beeldmerk Geschilderd bord"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""></div>
+        <img decoding="async" class="lg" data-logo="bord-logo" src="assets/logos/bord-logo.svg?v=4" alt="Liggend logo Geschilderd bord" width="689" height="256">
         <fieldset class="pal" data-fam="bord"><legend><span class="lab">Kies de kleuren</span><span class="scr">probeer maar</span></legend><div class="opts" role="radiogroup" aria-label="Kleuren voor Geschilderd bord"></div></fieldset>
       </div>
       <h3>Waarom het werkt</h3>
@@ -535,7 +538,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="risk"><b>Let op:</b> in warme tinten leest de boog ook als regenboog. Dat kan charmant zijn, maar het is een tweede betekenis.</p>
     </div>
     <figure class="stage">
-      <div class="frame"><img class="leeg" src="assets/bord-leeg.webp?v=4" srcset="assets/bord-leeg-sm.webp?v=4 800w, assets/bord-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img class="met" data-fam="bord" src="assets/bord-logo-origineel.webp?v=4" srcset="assets/bord-logo-origineel-sm.webp?v=4 800w, assets/bord-logo-origineel.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Geboortebord met Welkom Sem in een voortuin, met aan de paal een houten label met het logo Geschilderd bord." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
+      <div class="frame"><img decoding="async" class="leeg" src="assets/bord-leeg.webp?v=4" srcset="assets/bord-leeg-sm.webp?v=4 800w, assets/bord-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img decoding="async" class="met" data-fam="bord" src="assets/bord-logo-origineel.webp?v=4" srcset="assets/bord-logo-origineel-sm.webp?v=4 800w, assets/bord-logo-origineel.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Geboortebord met Welkom Sem in een voortuin, met aan de paal een houten label met het logo Geschilderd bord." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
       <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">Getekende scène</span></figcaption>
     </figure>
   </div>
@@ -549,8 +552,8 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="idea">De Waalbrug hangt vol vlaggetjes.</p>
       <p class="story">Als er in Nijmegen iets te vieren is, gaat de vlag uit. Hier hangt de brug vol vlaggetjes. Eén getekende boog, een slinger, en de hele stad viert mee. Welke vlaggen er hangen, kies je zelf.</p>
       <div class="spec">
-        <div class="anim lg-vlag" data-svg="vlag-icoon" role="img" aria-label="Beeldmerk Vlag uit"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""></div>
-        <img class="lg" data-logo="vlag-logo" src="assets/logos/vlag-logo.svg?v=4" alt="Liggend logo Vlag uit" width="904" height="256">
+        <div class="anim lg-vlag" data-svg="vlag-icoon" role="img" aria-label="Beeldmerk Vlag uit"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""></div>
+        <img decoding="async" class="lg" data-logo="vlag-logo" src="assets/logos/vlag-logo.svg?v=4" alt="Liggend logo Vlag uit" width="904" height="256">
         <fieldset class="pal" data-fam="vlag"><legend><span class="lab">Kies de vlaggen</span><span class="scr">ook de slinger bovenaan doet mee</span></legend><div class="opts" role="radiogroup" aria-label="Kleuren voor Vlag uit"></div></fieldset>
       </div>
       <h3>Waarom het werkt</h3>
@@ -562,7 +565,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="risk"><b>Let op:</b> het beeldmerk is breed. Voor een vierkant icoon is een eigen, compactere versie nodig.</p>
     </div>
     <figure class="stage">
-      <div class="frame"><img class="leeg" src="assets/vlag-leeg.webp?v=4" srcset="assets/vlag-leeg-sm.webp?v=4 800w, assets/vlag-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img class="met" data-fam="vlag" src="assets/vlag-logo-vierdaagse.webp?v=4" srcset="assets/vlag-logo-vierdaagse-sm.webp?v=4 800w, assets/vlag-logo-vierdaagse.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Canvas tas met het logo Vlag uit, aan een haakje onder een slinger vlaggetjes." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
+      <div class="frame"><img decoding="async" class="leeg" src="assets/vlag-leeg.webp?v=4" srcset="assets/vlag-leeg-sm.webp?v=4 800w, assets/vlag-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img decoding="async" class="met" data-fam="vlag" src="assets/vlag-logo-vierdaagse.webp?v=4" srcset="assets/vlag-logo-vierdaagse-sm.webp?v=4 800w, assets/vlag-logo-vierdaagse.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Canvas tas met het logo Vlag uit, aan een haakje onder een slinger vlaggetjes." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
       <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">Getekende scène</span></figcaption>
     </figure>
   </div>
@@ -576,8 +579,8 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="idea">Een gladiool, zoals bij de finish van de Vierdaagse.</p>
       <p class="story">Wie in Nijmegen binnenkomt, krijgt een gladiool. Na vier dagen lopen, en na negen maanden wachten ook. Het logo is een tak gladiolen, met de hand getekend, in warm oranje.</p>
       <div class="spec">
-        <div class="anim lg-gladiool" data-svg="gladiool-icoon" role="img" aria-label="Beeldmerk Gladiool"><img src="assets/logos/gladiool-icoon.svg?v=4" alt=""></div>
-        <img class="lg" src="assets/logos/gladiool-logo.svg?v=4" alt="Liggend logo Gladiool" width="573" height="256">
+        <div class="anim lg-gladiool" data-svg="gladiool-icoon" role="img" aria-label="Beeldmerk Gladiool"><img decoding="async" src="assets/logos/gladiool-icoon.svg?v=4" alt=""></div>
+        <img decoding="async" class="lg" src="assets/logos/gladiool-logo.svg?v=4" alt="Liggend logo Gladiool" width="573" height="256">
         <ul class="sw" aria-label="Kleuren"><li><i style="--c:#E1623F"></i>Terracotta</li><li><i style="--c:#E9A93A"></i>Oker</li><li><i style="--c:#56784F"></i>Bladgroen</li><li><i style="--c:#3A2A23"></i>Walnoot</li></ul>
       </div>
       <h3>Waarom het werkt</h3>
@@ -589,7 +592,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="risk"><b>Let op:</b> het bord zelf zit niet in het beeld. Op 16 pixels wordt de tak een oranje streep.</p>
     </div>
     <figure class="stage">
-      <div class="frame"><img class="leeg" src="assets/gladiool-leeg.webp?v=4" srcset="assets/gladiool-leeg-sm.webp?v=4 800w, assets/gladiool-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img class="met" src="assets/gladiool-logo.webp?v=4" srcset="assets/gladiool-logo-sm.webp?v=4 800w, assets/gladiool-logo.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Kraftkartonnen doos met een ronde sticker met het Gladiool-logo en een oranje-groen lint, naast een felicitatiekaartje." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
+      <div class="frame"><img decoding="async" class="leeg" src="assets/gladiool-leeg.webp?v=4" srcset="assets/gladiool-leeg-sm.webp?v=4 800w, assets/gladiool-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img decoding="async" class="met" src="assets/gladiool-logo.webp?v=4" srcset="assets/gladiool-logo-sm.webp?v=4 800w, assets/gladiool-logo.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Kraftkartonnen doos met een ronde sticker met het Gladiool-logo en een oranje-groen lint, naast een felicitatiekaartje." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
       <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">Getekende scène</span></figcaption>
     </figure>
   </div>
@@ -642,22 +645,22 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
     <h2 id="t-cmp" class="sec-h">Oud naast nieuw, waar het logo echt leeft</h2>
     <p class="lead">Kies een richting en schuif. Links van de lijn staat het huidige logo, rechts het nieuwe, op de plekken waar klanten het als eerste zien: de browsertab, de website en Instagram. Gekozen kleuren gaan mee.</p>
     <div class="tabs" role="group" aria-label="Kies een richting om te vergelijken">
-      <button type="button" data-k="penseel" aria-pressed="true"><img data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button>
-      <button type="button" data-k="bord" aria-pressed="false"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button>
-      <button type="button" data-k="vlag" aria-pressed="false"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button>
-      <button type="button" data-k="gladiool" aria-pressed="false"><img data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button>
+      <button type="button" data-k="penseel" aria-pressed="true"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button>
+      <button type="button" data-k="bord" aria-pressed="false"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button>
+      <button type="button" data-k="vlag" aria-pressed="false"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button>
+      <button type="button" data-k="gladiool" aria-pressed="false"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button>
     </div>
     <div class="cmp" id="cmp">
       <div class="lay old">
         <div class="mk">
-          <div class="br"><div class="tab"><img class="c-ic" src="assets/logos/oud-icoon.png?v=4" alt="">Geboortebord Nijmegen</div><div class="url">geboortebordnijmegen.nl</div></div>
+          <div class="br"><div class="tab"><img decoding="async" class="c-ic" src="assets/logos/oud-icoon.png?v=4" alt="">Geboortebord Nijmegen</div><div class="url">geboortebordnijmegen.nl</div></div>
           <div class="site">
-            <header><img class="c-lg" src="assets/logos/oud-logo.png?v=4" alt="Huidig logo"><nav><span>Borden</span><span>Zo werkt het</span><span>Over ons</span></nav><b>Bestel je bord</b></header>
-            <div class="sh"><div><p>Een bord in de tuin</p><small>Elk bord maken we met de hand, met de naam en geboortedatum erop.</small></div><img src="assets/hero-sm.webp?v=4" alt="" loading="lazy"></div>
+            <header><img decoding="async" class="c-lg" src="assets/logos/oud-logo.png?v=4" alt="Huidig logo"><nav><span>Borden</span><span>Zo werkt het</span><span>Over ons</span></nav><b>Bestel je bord</b></header>
+            <div class="sh"><div><p>Een bord in de tuin</p><small>Elk bord maken we met de hand, met de naam en geboortedatum erop.</small></div><img decoding="async" src="assets/hero-sm.webp?v=4" alt="" loading="lazy"></div>
           </div>
         </div>
         <div class="ig">
-          <div class="ava"><img class="c-ic" src="assets/logos/oud-icoon.png?v=4" alt=""></div>
+          <div class="ava"><img decoding="async" class="c-ic" src="assets/logos/oud-icoon.png?v=4" alt=""></div>
           <div><b>geboortebordnijmegen</b><span>Geboortebord Nijmegen</span><small>Binnen twee dagen bij je in de tuin.</small></div>
           <div class="dm"><i>Volgen</i><i>Bericht</i></div>
         </div>
@@ -691,18 +694,18 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 @media (max-width:999px){.gu-grid{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:480px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section id="gebruik" class="full-only band gebruik" aria-labelledby="t-geb">
+<section id="gebruik" class="lazy full-only band gebruik" aria-labelledby="t-geb">
   <div class="wrap">
     <h2 id="t-geb" class="sec-h">Het logo in gebruik</h2>
     <p class="lead">Een logo staat niet alleen op een lichte achtergrond. Zo werkt elke richting als negatief op donker, in één kleur als stempel op karton en klein als favicon. Gekozen kleuren gaan mee.</p>
     <div class="gu-grid"><article class="gu"><h3 class="gu-n nm-dm">Penseelstreek</h3>
-<div class="tiles"><figure class="tl"><div class="tb pos"><img data-logo="penseel-icoon" data-mode="pos" src="assets/logos/penseel-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img data-logo="penseel-icoon" data-mode="neg" src="assets/logos/penseel-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img data-logo="penseel-icoon" data-mode="mono" src="assets/logos/penseel-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img class="s32" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><img class="s16" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="penseel-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
+<div class="tiles"><figure class="tl"><div class="tb pos"><img decoding="async" data-logo="penseel-icoon" data-mode="pos" src="assets/logos/penseel-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img decoding="async" data-logo="penseel-icoon" data-mode="neg" src="assets/logos/penseel-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img decoding="async" data-logo="penseel-icoon" data-mode="mono" src="assets/logos/penseel-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img decoding="async" class="s32" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><img decoding="async" class="s16" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="penseel-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
 <p class="gu-t">Werkt in elke vorm. De streek blijft een bord: negatief, in één kleur en op 16 pixels.</p></article><article class="gu"><h3 class="gu-n ">Geschilderd bord</h3>
-<div class="tiles"><figure class="tl"><div class="tb pos"><img data-logo="bord-icoon" data-mode="pos" src="assets/logos/bord-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img data-logo="bord-icoon" data-mode="neg" src="assets/logos/bord-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img data-logo="bord-icoon" data-mode="mono" src="assets/logos/bord-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img class="s32" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><img class="s16" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="bord-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
+<div class="tiles"><figure class="tl"><div class="tb pos"><img decoding="async" data-logo="bord-icoon" data-mode="pos" src="assets/logos/bord-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img decoding="async" data-logo="bord-icoon" data-mode="neg" src="assets/logos/bord-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img decoding="async" data-logo="bord-icoon" data-mode="mono" src="assets/logos/bord-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img decoding="async" class="s32" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><img decoding="async" class="s16" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="bord-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
 <p class="gu-t">Negatief blijft het bord zelf licht, zodat de brug in de gekozen kleuren zichtbaar blijft. Klein wordt de brug een vlekje.</p></article><article class="gu"><h3 class="gu-n nm-mans">Vlag uit</h3>
-<div class="tiles"><figure class="tl"><div class="tb pos"><img data-logo="vlag-icoon" data-mode="pos" src="assets/logos/vlag-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img data-logo="vlag-icoon" data-mode="neg" src="assets/logos/vlag-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img data-logo="vlag-icoon" data-mode="mono" src="assets/logos/vlag-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img class="s32" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><img class="s16" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="vlag-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
+<div class="tiles"><figure class="tl"><div class="tb pos"><img decoding="async" data-logo="vlag-icoon" data-mode="pos" src="assets/logos/vlag-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img decoding="async" data-logo="vlag-icoon" data-mode="neg" src="assets/logos/vlag-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img decoding="async" data-logo="vlag-icoon" data-mode="mono" src="assets/logos/vlag-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img decoding="async" class="s32" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><img decoding="async" class="s16" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="vlag-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
 <p class="gu-t">In één kleur lopen de vlaggetjes op in de boog. Voor stempel en favicon is een compactere versie nodig.</p></article><article class="gu"><h3 class="gu-n nm-play">Gladiool</h3>
-<div class="tiles"><figure class="tl"><div class="tb pos"><img data-logo="gladiool-icoon" data-mode="pos" src="assets/logos/gladiool-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img data-logo="gladiool-icoon" data-mode="neg" src="assets/logos/gladiool-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img data-logo="gladiool-icoon" data-mode="mono" src="assets/logos/gladiool-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img class="s32" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><img class="s16" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="gladiool-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
+<div class="tiles"><figure class="tl"><div class="tb pos"><img decoding="async" data-logo="gladiool-icoon" data-mode="pos" src="assets/logos/gladiool-icoon.svg?v=4" alt=""></div><figcaption>Positief</figcaption></figure><figure class="tl"><div class="tb neg"><img decoding="async" data-logo="gladiool-icoon" data-mode="neg" src="assets/logos/gladiool-icoon.svg?v=4" alt=""></div><figcaption>Negatief</figcaption></figure><figure class="tl"><div class="tb mono"><img decoding="async" data-logo="gladiool-icoon" data-mode="mono" src="assets/logos/gladiool-icoon.svg?v=4" alt=""></div><figcaption>Eén kleur, als stempel</figcaption></figure><figure class="tl"><div class="tb sm"><img decoding="async" class="s32" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><img decoding="async" class="s16" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><canvas width="16" height="16" data-logo="gladiool-icoon" aria-hidden="true"></canvas></div><figcaption>32 en 16 px, en 16 vergroot</figcaption></figure></div>
 <p class="gu-t">Negatief en in één kleur een sterk silhouet. Op 16 pixels blijft vooral een oranje streep.</p></article></div>
   </div>
 </section>
@@ -759,15 +762,15 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 @media (max-width:999px){.mg{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:600px){.hp .nav .ln{display:none}.hp .nav .btn{margin-left:auto}.hp .hero2{grid-template-columns:minmax(0,1fr)}.hp .feat{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="merk" class="full-only band merk" aria-labelledby="t-merk">
+<section id="merk" class="lazy full-only band merk" aria-labelledby="t-merk">
   <div class="wrap">
     <h2 id="t-merk" class="sec-h">Het merk eromheen</h2>
     <p class="lead" style="margin-top:var(--s3)">Een logo neemt een hele huisstijl mee: kleuren, letters, knoppen, drukwerk. Kies een richting en zie hoe de website, het visitekaartje en het inpakpapier van Geboortebord Nijmegen er dan uitzien.</p>
-    <div class="mk-tabs" role="group" aria-label="Kies een richting voor de huisstijl"><button type="button" data-k="penseel" aria-pressed="true"><img data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button><button type="button" data-k="bord" aria-pressed="false"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button><button type="button" data-k="vlag" aria-pressed="false"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button><button type="button" data-k="gladiool" aria-pressed="false"><img data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button></div>
+    <div class="mk-tabs" role="group" aria-label="Kies een richting voor de huisstijl"><button type="button" data-k="penseel" aria-pressed="true"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button><button type="button" data-k="bord" aria-pressed="false"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button><button type="button" data-k="vlag" aria-pressed="false"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button><button type="button" data-k="gladiool" aria-pressed="false"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button></div>
     <div class="mg">
       <div class="hp" aria-label="Voorbeeld van de homepage">
         <div class="bar"><i></i><i></i><i></i></div>
-        <div class="nav"><img class="t-lg" data-logo="penseel-logo" src="assets/logos/penseel-logo.svg?v=4" alt="Logo"><div class="ln"><span>Borden</span><span>Zo werkt het</span><span>Over ons</span></div><span class="btn">Bestel je bord</span></div>
+        <div class="nav"><img decoding="async" class="t-lg" data-logo="penseel-logo" src="assets/logos/penseel-logo.svg?v=4" alt="Logo"><div class="ln"><span>Borden</span><span>Zo werkt het</span><span>Over ons</span></div><span class="btn">Bestel je bord</span></div>
         <div class="hero2"><div><h4>Een bord in de tuin, met de hand gemaakt</h4><p>Met de naam en geboortedatum erop. Binnen twee dagen bij je in de tuin.</p><div class="bs"><span class="btn">Ontwerp je bord</span><span class="btn o">Bekijk voorbeelden</span></div></div>
           <svg viewBox="0 0 800 600" aria-hidden="true"><rect width="800" height="600" rx="24" fill="var(--t-bg)"/><rect y="470" width="800" height="130" fill="var(--t-b)" opacity=".35"/><g transform="translate(10 20) scale(.95)" id="hp-b1"></g><g transform="translate(390 60) scale(.85)" id="hp-b2"></g></svg></div>
         <div class="feat"><div><i></i><b>Kies je figuur</b><span>Giraf, olifant, wolk of hart</span></div><div><i></i><b>Wij schilderen de naam</b><span>Met de hand, met de kwast</span></div><div><i></i><b>In twee dagen in de tuin</b><span>Wij plaatsen het bord</span></div></div>
@@ -775,8 +778,8 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       </div>
       <div class="side">
         <div class="hk"><h3>Kleuren en letters</h3><div class="pal2" id="hk-pal"></div><div class="typo"><b>Welkom Sem</b><span id="hk-font">DM Sans</span></div></div>
-        <div class="hk"><h3>Visitekaartje</h3><div class="vk"><img class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><div><b>Geboortebord Nijmegen</b><span>geboortebordnijmegen.nl</span><span>hallo@geboortebordnijmegen.nl</span></div></div></div>
-        <div class="hk"><h3>Patronen</h3><div class="pats"><figure><div class="pt pap"></div><figcaption>Inpakpapier</figcaption></figure><figure><div class="pt stk"><i><img class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i></div><figcaption>Stickervel</figcaption></figure><figure><div class="pt lnt"><i></i></div><figcaption>Lint</figcaption></figure></div></div>
+        <div class="hk"><h3>Visitekaartje</h3><div class="vk"><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><div><b>Geboortebord Nijmegen</b><span>geboortebordnijmegen.nl</span><span>hallo@geboortebordnijmegen.nl</span></div></div></div>
+        <div class="hk"><h3>Patronen</h3><div class="pats"><figure><div class="pt pap"></div><figcaption>Inpakpapier</figcaption></figure><figure><div class="pt stk"><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i><i><img decoding="async" class="t-ic" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""></i></div><figcaption>Stickervel</figcaption></figure><figure><div class="pt lnt"><i></i></div><figcaption>Lint</figcaption></figure></div></div>
       </div>
     </div>
   </div>
@@ -784,7 +787,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 
 
 <style>
-.wereld{position:relative;height:900vh;background:#EFE3D0}
+.wereld{position:relative;height:560vh;background:#EFE3D0}
 .w-pin{position:sticky;top:64px;height:calc(100vh - 64px);display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:10px;padding:clamp(12px,2vw,24px) max(5vw,20px) 16px;max-width:1340px;margin-inline:auto}
 .w-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px}
 .w-head h2{font-size:clamp(36px,4.6vw,62px)}
@@ -810,7 +813,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 </style>
 <section id="wereld" class="wereld full-only" aria-labelledby="t-wereld">
   <div class="w-pin">
-    <div class="w-head"><h2 id="t-wereld">Het logo in de wereld</h2><div class="w-tabs" role="group" aria-label="Kies een richting"><button type="button" data-k="penseel" aria-pressed="true"><img data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button><button type="button" data-k="bord" aria-pressed="false"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button><button type="button" data-k="vlag" aria-pressed="false"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button><button type="button" data-k="gladiool" aria-pressed="false"><img data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button></div></div>
+    <div class="w-head"><h2 id="t-wereld">Het logo in de wereld</h2><div class="w-tabs" role="group" aria-label="Kies een richting"><button type="button" data-k="penseel" aria-pressed="true"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button><button type="button" data-k="bord" aria-pressed="false"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button><button type="button" data-k="vlag" aria-pressed="false"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button><button type="button" data-k="gladiool" aria-pressed="false"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button></div></div>
     <div class="w-stage">
       <svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
         <!-- 1 favicon -->
@@ -855,18 +858,20 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 <style>
 .maak{background:#E8E6D6}
 .maak .lead{margin-top:var(--s3)}
-.mk-grid{margin-top:var(--s5);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
-.mk-form{display:grid;gap:var(--s3)}
+.mk-grid{margin-top:var(--s4);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:clamp(20px,3vw,40px);align-items:start}
+.mk-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px}
+.mk-form{display:grid;gap:var(--s2)}
 .mk-form label.f{display:grid;gap:6px}
 .mk-form input{font:inherit;font-size:17px;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--lijn);background:#fff;color:var(--wal)}
 .mk-form input:focus-visible{outline:3px solid var(--waal);outline-offset:1px}
 .mk-form fieldset{border:0;margin:0;padding:0;min-width:0}
 .mk-form legend{padding:0;margin-bottom:8px}
-.opt{display:flex;flex-wrap:wrap;gap:8px}
-.opt button{display:grid;justify-items:center;gap:4px;min-width:84px;min-height:48px;padding:8px 10px;border-radius:14px;border:1.5px solid var(--lijn);background:var(--papier);font-size:13px;line-height:1.2;transition:border-color .2s,transform .3s cubic-bezier(.3,1.5,.5,1)}
+.opt{display:flex;flex-wrap:wrap;gap:6px}
+#mk-fig{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scroll-snap-type:x proximity}#mk-fig button{flex:none;scroll-snap-align:start}
+.opt button{display:grid;justify-items:center;gap:2px;min-width:72px;min-height:44px;padding:6px 8px;border-radius:14px;border:1.5px solid var(--lijn);background:var(--papier);font-size:13px;line-height:1.2;transition:border-color .2s,transform .3s cubic-bezier(.3,1.5,.5,1)}
 .opt button[aria-checked=true]{border-color:var(--wal);background:#fff;transform:translateY(-2px)}
-.opt svg{width:52px;height:68px}
-.kaartjes{margin-top:var(--s4)}
+.opt svg{width:40px;height:52px}
+.kaartjes{margin-top:var(--s2)}
 .kaartjes h3{font-size:16px;margin-bottom:10px}
 .kj{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:12px;align-items:start}
 .kj figure{margin:0}
@@ -880,62 +885,34 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 .k1{aspect-ratio:10/14;padding:10px 8px;align-content:start}.k1 svg{width:70%}
 .k2{aspect-ratio:14/10;grid-template-columns:42% 1fr;align-items:center;text-align:left;padding:10px;gap:6px;justify-items:start}.k2 svg{width:100%}
 .k3{aspect-ratio:1;padding:0;align-content:start;background:#fff}.k3 .ig2{display:flex;align-items:center;gap:6px;padding:6px 8px;font-size:10px;width:100%;text-align:left}.k3 .ig2 img{width:16px;height:16px;margin:0}.k3 svg{width:100%}
-@media (max-width:520px){.kj{grid-template-columns:1fr 1fr}.kj figure:nth-child(2){grid-column:1/-1;order:3}}
-.opt img{width:36px;height:36px;object-fit:contain}
-.opt.txt button{min-width:0;padding:10px 16px;font-size:15px}
+@media (max-width:520px){.kj{grid-template-columns:1fr 1fr}.kj figure:nth-child(2){grid-column:1/-1;order:3}.mk-row{grid-template-columns:minmax(0,1fr)}}
+.opt img{width:28px;height:28px;object-fit:contain}
+.opt.txt button{min-width:0;padding:8px 14px;font-size:14px}
 .go{justify-self:start;min-height:52px;padding:12px 24px;border-radius:999px;border:0;background:var(--kor);color:#fff;font-family:"Playpen Sans",sans-serif;font-weight:700;font-size:17px;box-shadow:0 10px 20px -12px rgba(168,67,42,.8);transition:transform .3s cubic-bezier(.3,1.5,.5,1)}
 .go:hover{transform:translateY(-2px) rotate(-1deg)}
 .go:disabled{opacity:.6}
 .mk-stage{position:sticky;top:96px;margin:0}
-.mscene{display:block;width:100%;height:auto;border-radius:var(--r)}
+.mscene{display:block;width:100%;height:auto;max-height:62vh;border-radius:var(--r)}
 .mk-stage figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 @media (max-width:899px){.mk-grid{grid-template-columns:minmax(0,1fr)}.mk-stage{position:static}}
 </style>
 <section id="maak" class="full-only band maak" aria-labelledby="t-maak">
   <div class="wrap">
     <h2 id="t-maak" class="sec-h">Maak je eigen bord</h2>
-    <p class="lead">Het logo staat nooit alleen: het hoort bij een bord in de tuin. Vul een naam in, kies een figuur en een vorm, hang een van de nieuwe logo's aan het labeltje en zie je bord geschilderd worden.</p>
+    <p class="lead">Vul een naam in, kies een figuur en een vorm, hang een van de nieuwe logo's aan het labeltje en zie je bord geschilderd worden.</p>
     <div class="mk-grid">
       <form class="mk-form" id="mk" novalidate>
-        <label class="f"><span class="lab">Naam</span><input id="mk-naam" maxlength="18" autocomplete="off" value="Mila"></label>
-        <label class="f"><span class="lab">Geboortedatum</span><input id="mk-datum" type="date"></label>
+        <div class="mk-row"><label class="f"><span class="lab">Naam</span><input id="mk-naam" maxlength="18" autocomplete="off" value="Mila"></label><label class="f"><span class="lab">Geboortedatum</span><input id="mk-datum" type="date"></label></div>
         <fieldset><legend class="lab">Figuur</legend><div class="opt" id="mk-fig" role="radiogroup" aria-label="Figuur"><button type="button" role="radio" aria-checked="true" data-k="giraffe"><svg viewBox="0 0 400 560" aria-hidden="true" data-thumb="giraffe"></svg>Giraf</button><button type="button" role="radio" aria-checked="false" data-k="olifant"><svg viewBox="0 0 400 560" aria-hidden="true" data-thumb="olifant"></svg>Olifant</button><button type="button" role="radio" aria-checked="false" data-k="beer"><svg viewBox="0 0 400 560" aria-hidden="true" data-thumb="beer"></svg>Beer in streepjesshirt</button><button type="button" role="radio" aria-checked="false" data-k="uil"><svg viewBox="0 0 400 560" aria-hidden="true" data-thumb="uil"></svg>Uil</button><button type="button" role="radio" aria-checked="false" data-k="leeuw"><svg viewBox="0 0 400 560" aria-hidden="true" data-thumb="leeuw"></svg>Leeuw</button><button type="button" role="radio" aria-checked="false" data-k="vos"><svg viewBox="0 0 400 560" aria-hidden="true" data-thumb="vos"></svg>Vos</button><button type="button" role="radio" aria-checked="false" data-k="walvis"><svg viewBox="0 0 400 560" aria-hidden="true" data-thumb="walvis"></svg>Walvis</button><button type="button" role="radio" aria-checked="false" data-k="ooievaar"><svg viewBox="0 0 400 560" aria-hidden="true" data-thumb="ooievaar"></svg>Ooievaar</button><button type="button" role="radio" aria-checked="false" data-k="eend"><svg viewBox="0 0 400 560" aria-hidden="true" data-thumb="eend"></svg>Eendje</button><button type="button" role="radio" aria-checked="false" data-k="bord"><svg viewBox="0 0 400 560" aria-hidden="true" data-thumb="bord"></svg>Klassiek bord</button></div></fieldset>
         <fieldset id="mk-basewrap"><legend class="lab">Vorm</legend><div class="opt txt" id="mk-base" role="radiogroup" aria-label="Vorm"><button type="button" role="radio" aria-checked="true" data-k="wolk">Wolk</button><button type="button" role="radio" aria-checked="false" data-k="hart">Hart</button><button type="button" role="radio" aria-checked="false" data-k="ovaal">Ovaal</button><button type="button" role="radio" aria-checked="false" data-k="ster">Ster</button><button type="button" role="radio" aria-checked="false" data-k="regenboog">Regenboog</button><button type="button" role="radio" aria-checked="false" data-k="huisje">Huisje</button></div></fieldset>
-        <fieldset><legend class="lab">Logo op het labeltje</legend><div class="opt" id="mk-logo" role="radiogroup" aria-label="Logo op het labeltje"><button type="button" role="radio" aria-checked="true" data-k="penseel"><img data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button><button type="button" role="radio" aria-checked="false" data-k="bord"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button><button type="button" role="radio" aria-checked="false" data-k="vlag"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button><button type="button" role="radio" aria-checked="false" data-k="gladiool"><img data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button></div></fieldset>
-        <button class="go" type="submit">Maak mijn bord</button><p class="muted" style="font-size:14px">Je bord verschijnt hiernaast, of op je telefoon hieronder.</p>
+        <fieldset><legend class="lab">Logo op het labeltje</legend><div class="opt" id="mk-logo" role="radiogroup" aria-label="Logo op het labeltje"><button type="button" role="radio" aria-checked="true" data-k="penseel"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button><button type="button" role="radio" aria-checked="false" data-k="bord"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button><button type="button" role="radio" aria-checked="false" data-k="vlag"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button><button type="button" role="radio" aria-checked="false" data-k="gladiool"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button></div></fieldset>
+        <button class="go" type="submit">Maak mijn bord</button>
       </form>
       <figure class="mk-stage"><svg class="mscene" viewBox="0 0 600 680" role="img" aria-label="Voorbeeld van je eigen geboortebord in een voortuin."><defs><pattern id="st-m" width="120" height="44" patternUnits="userSpaceOnUse"><rect width="120" height="44" fill="#9A938B"/><rect x="2" y="2" width="116" height="19" rx="2" fill="#7B4B3D"/><rect x="-58" y="24" width="116" height="18" rx="2" fill="#86533F"/><rect x="62" y="24" width="116" height="18" rx="2" fill="#734536"/></pattern></defs><rect width="600" height="560" fill="url(#st-m)"/><rect y="550" width="600" height="130" fill="#7FA06A"/><rect y="550" width="600" height="10" fill="#6B8F5E"/><circle cx="0" cy="556" r="14" fill="#6B8F5E"/><circle cx="40" cy="557" r="15" fill="#6B8F5E"/><circle cx="80" cy="558" r="16" fill="#6B8F5E"/><circle cx="120" cy="559" r="17" fill="#6B8F5E"/><circle cx="160" cy="560" r="18" fill="#6B8F5E"/><circle cx="200" cy="561" r="19" fill="#6B8F5E"/><circle cx="240" cy="562" r="20" fill="#6B8F5E"/><circle cx="280" cy="563" r="14" fill="#6B8F5E"/><circle cx="320" cy="564" r="15" fill="#6B8F5E"/><circle cx="360" cy="556" r="16" fill="#6B8F5E"/><circle cx="400" cy="557" r="17" fill="#6B8F5E"/><circle cx="440" cy="558" r="18" fill="#6B8F5E"/><circle cx="480" cy="559" r="19" fill="#6B8F5E"/><circle cx="520" cy="560" r="20" fill="#6B8F5E"/><circle cx="560" cy="561" r="14" fill="#6B8F5E"/><circle cx="600" cy="562" r="15" fill="#6B8F5E"/><g transform="translate(100 70)"><g class="pl" id="mk-bd"></g></g></svg><div class="kaartjes"><h3>Meteen op het drukwerk</h3><div class="kj" id="kj"></div></div><figcaption>Mila is een voorbeeldnaam. De figuren zijn eigen ontwerpen in de uitgezaagde stijl van Geboortebord Nijmegen.</figcaption></figure>
     </div>
   </div>
 </section>
-<style>
-.vgl{background:#F5EDE0}
-.vgl .lead{margin-top:var(--s3)}
-.vscroll{margin-top:var(--s5);overflow-x:auto;padding-bottom:6px}
-.vm{display:grid;grid-template-columns:150px repeat(4,minmax(130px,1fr));min-width:680px;background:var(--papier);border:1px solid var(--lijn);border-radius:var(--r);overflow:hidden}
-.vm>div{padding:16px;border-top:1px solid var(--lijn);display:grid;justify-items:center;align-content:center;gap:8px;text-align:center}
-.vm .vh{border-top:0;background:#EFE3D0}
-.vm .vh img{width:64px;height:64px;object-fit:contain}
-.vm .vh b{font-family:"Playpen Sans",sans-serif;font-weight:500;font-size:15px}
-.vm .vr{justify-items:start;text-align:left;font-family:"Caveat Brush",cursive;font-size:26px;line-height:1;background:#FBF3E8;position:sticky;left:0;z-index:1}
-.vm .vh:first-child{position:sticky;left:0;z-index:1}
-.chp{font-size:14px;line-height:1.25;color:var(--wal)}
-.chp.big{font-family:"Caveat Brush",cursive;font-size:24px;line-height:1}
-.dts{display:flex}.dts i{width:26px;height:26px;border-radius:50%;margin-left:-6px;box-shadow:0 0 0 3px var(--papier)}.dts i:first-child{margin-left:0}
-.zm{width:72px;height:72px;border-radius:50%;overflow:hidden;background:#fff;box-shadow:inset 0 0 0 2px var(--lijn)}
-.zm img{width:100%;height:100%;object-fit:cover;transform:scale(2.4)}
-.tg2{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;padding:5px 10px;border-radius:999px;background:#E8DCC8;color:var(--wal)}
-.tg2 svg{width:22px;height:14px}.tg2.or{background:#F6D7BD}
-.no{font-size:13px;color:var(--wal2)}
-.vm canvas{width:48px;height:48px;image-rendering:pixelated;border-radius:6px;outline:1px solid var(--lijn);background:#fff}
-</style>
-<section id="naast" class="band vgl" aria-labelledby="t-naast">
-  <div class="wrap">
-    <h2 id="t-naast" class="sec-h">Naast elkaar op de vijf eisen</h2>
-    <p class="lead">Geen punten en geen winnaar: per eis zie je wat elk logo doet. Zo kun je de vier zelf afwegen.</p>
-    <div class="vscroll"><div class="vm" role="table" aria-label="Vier logo's naast elkaar op vijf eisen"><div class="vh"></div><div class="vh"><img data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><b>Penseelstreek</b></div><div class="vh"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><b>Geschilderd bord</b></div><div class="vh"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><b>Vlag uit</b></div><div class="vh"><img data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><b>Gladiool</b></div><div class="vr">Warm</div><div class="vc"><div class="dts"><i style="background:#E1623F"></i><i style="background:#3A2A23"></i></div><span class="chp">terracotta, los</span></div><div class="vc"><div class="dts"><i style="background:var(--b1)"></i><i style="background:var(--b2)"></i><i style="background:var(--bl)"></i></div><span class="chp">huiselijk</span></div><div class="vc"><div class="dts"><i style="background:var(--f1)"></i><i style="background:var(--f2)"></i><i style="background:var(--vl)"></i></div><span class="chp">vrolijk</span></div><div class="vc"><div class="dts"><i style="background:#E1623F"></i><i style="background:#E9A93A"></i><i style="background:#56784F"></i></div><span class="chp">zacht</span></div><div class="vr">Met de hand</div><div class="vc"><div class="zm"><img data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="" style="object-position:20% 30%"></div><span class="chp">kwaststreek</span></div><div class="vc"><div class="zm"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="" style="object-position:50% 55%"></div><span class="chp">geschilderde rand</span></div><div class="vc"><div class="zm"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="" style="object-position:50% 52%"></div><span class="chp">getekende boog</span></div><div class="vc"><div class="zm"><img data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="" style="object-position:52% 45%"></div><span class="chp">getekende bloemen</span></div><div class="vr">Feestelijk</div><div class="vc"><span class="chp big">ingetogen</span></div><div class="vc"><span class="chp big">rustig</span></div><div class="vc"><span class="chp big">de vlag uit</span></div><div class="vc"><span class="chp big">een bos bloemen</span></div><div class="vr">Van Nijmegen</div><div class="vc"><span class="no">niet in beeld</span></div><div class="vc"><span class="tg2"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 20Q20 -6 37 20" stroke="currentColor" stroke-width="3" fill="none"/><path d="M1 20h38" stroke="currentColor" stroke-width="3"/></svg>Waalbrug</span></div><div class="vc"><span class="tg2"><svg viewBox="0 0 40 24" aria-hidden="true"><path d="M3 20Q20 -6 37 20" stroke="currentColor" stroke-width="3" fill="none"/><path d="M1 20h38" stroke="currentColor" stroke-width="3"/></svg>Waalbrug</span><span class="tg2 or">Vierdaagse</span></div><div class="vc"><span class="tg2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 23V8" stroke="#56784F" stroke-width="2"/><circle cx="12" cy="7" r="3" fill="#E1623F"/><circle cx="10" cy="12" r="3" fill="#E1623F"/><circle cx="14" cy="16" r="3" fill="#E1623F"/></svg>Vierdaagse</span></div><div class="vr">Ook klein</div><div class="vc"><canvas width="16" height="16" data-logo="penseel-icoon" aria-hidden="true"></canvas><span class="chp">blijft een bord</span></div><div class="vc"><canvas width="16" height="16" data-logo="bord-icoon" aria-hidden="true"></canvas><span class="chp">bord blijft</span></div><div class="vc"><canvas width="16" height="16" data-logo="vlag-icoon" aria-hidden="true"></canvas><span class="chp">te breed</span></div><div class="vc"><canvas width="16" height="16" data-logo="gladiool-icoon" aria-hidden="true"></canvas><span class="chp">oranje streep</span></div></div></div>
-  </div>
-</section>
+
 <style>
 .adv{background:var(--wal);color:var(--zand);position:relative;overflow:hidden}
 .adv .lead{margin-top:var(--s3);max-width:38em;color:#E8DCC8}
@@ -961,15 +938,15 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 @media (max-width:899px){.next{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:520px){.vbtns{grid-template-columns:minmax(0,1fr)}.vbtns button{grid-template-columns:64px minmax(0,1fr);column-gap:var(--s2);align-items:center}.vbtns img{width:64px;height:64px;grid-row:span 3}}
 </style>
-<section id="kiezen" class="band adv" aria-labelledby="t-kies">
+<section id="kiezen" class="lazy band adv" aria-labelledby="t-kies">
   <div class="wrap">
     <h2 id="t-kies" class="sec-h">Welk logo wordt het?</h2>
     <p class="lead">Vier richtingen, elk met een eigen idee. Leg ze naast de vijf eisen en kies de richting die het best past bij hoe Geboortebord Nijmegen wil voelen. Voor het geschilderde bord en de vlag gaan je gekozen kleuren mee. Tik op je keuze en kopieer hem, dan kun je hem direct doorsturen.</p>
     <div class="vbtns" role="group" aria-label="Jouw keuze">
-      <button type="button" data-k="penseel" aria-pressed="false"><img data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><b>Penseelstreek</b><span>Het bord is één streek verf.</span></button>
-      <button type="button" data-k="bord" aria-pressed="false"><img data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><b>Geschilderd bord</b><span>Een bord met de Waalbrug erop geschilderd.</span><em class="pn" data-pn="bord">in Terracotta &amp; oker</em></button>
-      <button type="button" data-k="vlag" aria-pressed="false"><img data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><b>Vlag uit</b><span>De Waalbrug hangt vol vlaggetjes.</span><em class="pn" data-pn="vlag">in Vierdaagse</em></button>
-      <button type="button" data-k="gladiool" aria-pressed="false"><img data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><b>Gladiool</b><span>Een gladiool, zoals bij de finish van de Vierdaagse.</span></button>
+      <button type="button" data-k="penseel" aria-pressed="false"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><b>Penseelstreek</b><span>Het bord is één streek verf.</span></button>
+      <button type="button" data-k="bord" aria-pressed="false"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><b>Geschilderd bord</b><span>Een bord met de Waalbrug erop geschilderd.</span><em class="pn" data-pn="bord">in Terracotta &amp; oker</em></button>
+      <button type="button" data-k="vlag" aria-pressed="false"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><b>Vlag uit</b><span>De Waalbrug hangt vol vlaggetjes.</span><em class="pn" data-pn="vlag">in Vierdaagse</em></button>
+      <button type="button" data-k="gladiool" aria-pressed="false"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><b>Gladiool</b><span>Een gladiool, zoals bij de finish van de Vierdaagse.</span></button>
     </div>
     <div class="msg"><output id="vote-out" aria-live="polite">Nog geen keuze gemaakt.</output><button class="cp" id="vote-cp" type="button" disabled>Kopieer keuze</button></div>
     <div class="next">
@@ -1169,7 +1146,7 @@ function boards(){
   const mk={fig:'giraffe',base:'wolk',logo:'penseel'}, g=$('#mk-bd'), nm=$('#mk-naam'), dt=$('#mk-datum');
   const opts=()=>({...mk,name:nm.value.trim()||'Naam',date:DATUM(dt.value),welkom:false});
   const kj=$('#kj');
-  const cards=o=>{const sv=(x,vb='0 0 400 560')=>'<svg viewBox="'+vb+'" aria-hidden="true">'+x+'</svg>', b0=FIG.board({...o,name:'',logo:null,date:''}), ic='<img data-logo="'+o.logo+'-icoon" src="'+urlFor(o.logo+'-icoon')+'" alt="">', nmE=esc2(o.name);
+  const cards=o=>{const sv=(x,vb='0 0 400 560')=>'<svg viewBox="'+vb+'" aria-hidden="true">'+x+'</svg>', b0=FIG.board({...o,name:'',logo:null,date:''}), ic='<img decoding="async" data-logo="'+o.logo+'-icoon" src="'+urlFor(o.logo+'-icoon')+'" alt="">', nmE=esc2(o.name);
     kj.innerHTML='<figure><div class="kc k1">'+sv(b0)+'<span class="w">Welkom</span><span class="n">'+nmE+'</span><span class="d">'+esc2(o.date||'')+'</span>'+ic+'</div><figcaption>Geboortekaartje</figcaption></figure>'
      +'<figure><div class="kc k2">'+sv(b0)+'<div><span class="w">Bedankt</span><br><span class="n" style="font-size:24px">voor alle felicitaties</span><br><span class="d">Liefs, '+nmE+'</span><br>'+ic+'</div></div><figcaption>Bedankkaartje</figcaption></figure>'
      +'<figure><div class="kc k3"><div class="ig2">'+ic+'<b>geboortebordnijmegen</b></div>'+sv('<rect width="400" height="400" fill="#86533F"/><rect y="330" width="400" height="70" fill="#7FA06A"/><g transform="translate(70 -38) scale(.66)">'+FIG.board(o)+'</g>','0 0 400 400')+'</div><figcaption>Instagram-post</figcaption></figure>'};
@@ -1250,7 +1227,7 @@ let wIdx=-1;
 function wDraw(p){
   const f=p*6, i=Math.min(5,Math.floor(f)), k=RM.matches?1:f-i;
   if(i!==wIdx){wIdx=i;wsc.forEach((g,j)=>g.classList.toggle('on',j===i));rul.forEach((r,j)=>r.classList.toggle('on',j===i));$('#w-t').textContent=WC[i][0];$('#w-s').textContent=WC[i][1]}
-  const set=(sel,v)=>{const e=$(sel,wr);if(e)e.setAttribute('transform',v)};
+  const set=(sel,v)=>{const e=$(sel,wr);if(e&&e._t!==v){e._t=v;e.setAttribute('transform',v)}};
   if(i===0){const sc=5-4*ez(k*1.6);set('.zoomer','translate(250 145) scale('+sc.toFixed(3)+') translate(-250 -145)');set('.phone','translate('+(420-420*ez(sub(k,.55,.95))).toFixed(0)+' 0)')}
   if(i===1){const e=ez(sub(k,0,.6));set('.stk','translate(460 380) rotate('+(-30+24*e).toFixed(1)+') scale('+(1.8-.8*e).toFixed(3)+') translate(-460 -380)');$('.stk',wr).style.opacity=e.toFixed(2)}
   if(i===2){const a=ez(sub(k,0,.3)),b=ez(sub(k,.25,.6)),c=ez(sub(k,.55,.95));set('.lint','translate(0 '+(-420*a).toFixed(0)+')');$('.lint',wr).style.opacity=(1-a).toFixed(2);set('.deksel','translate('+(190*b).toFixed(0)+' '+(-120*b).toFixed(0)+') rotate('+(18*b).toFixed(1)+' 600 312)');set('.kaart','translate(0 '+(90-300*c).toFixed(0)+')')}
@@ -1260,7 +1237,7 @@ function wDraw(p){
   if(i===5){const e=ez(sub(k,0,.6));set('.gevel','translate(600 350) scale('+(1.6-.6*e).toFixed(3)+') translate(-600 -350)')}
 }
 function wTick(){if(!wr||document.body.dataset.route==='kort')return;if(RM.matches){wr.classList.add('rm');return}const r=wr.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;wDraw(clamp(-r.top/(r.height-innerHeight)))}
-addEventListener('scroll',()=>requestAnimationFrame(wTick),{passive:true});
+
 rul.forEach(r=>{const go=()=>{const i=+r.dataset.i;if(RM.matches){wDraw((i+.99)/6);return}const top=wr.offsetTop+(wr.offsetHeight-innerHeight)*((i+.6)/6);scrollTo({top,behavior:'smooth'})};r.addEventListener('click',go);r.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
 let wLogo='penseel';
 $$('.w-tabs button',wr).forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.k;wLogo=k;$$('.w-tabs button',wr).forEach(x=>x.setAttribute('aria-pressed',x===b));$$('image[data-logo]',wr).forEach(im=>im.dataset.logo=k+(im.dataset.logo.endsWith('-logo')?'-logo':'-icoon'));refresh()}));
@@ -1268,46 +1245,53 @@ const wsv=$('.w-stage svg',wr);const wfit=()=>wsv.setAttribute('preserveAspectRa
 wDraw(0);wTick();
 
 
+
+/* ---------- prestaties: oneindige animaties alleen draaien als ze in beeld zijn ---------- */
+const offIO=new IntersectionObserver(es=>{for(const e of es)e.target.classList.toggle('off',!e.isIntersecting)},{rootMargin:'100px'});
+$$('.hero,#verhaal,#werkplaats,#wereld,#dank').forEach(el=>{el.classList.add('off');offIO.observe(el)});
+
 /* ---------- scroll: voortgang, straat, scènes ---------- */
 const top=$('.top'), stages=$$('.stage');
 const street=$('#verhaal'), track=$('.track',street), beats=$$('.beat',street), signs=$$('.sg',street);
 if(RM.matches)street.classList.add('rm');
 function setP(s,p){
-  s.style.setProperty('--p',p.toFixed(3));const on=p>.5;
+  const v=p.toFixed(3);if(s._p===v)return;s._p=v;s.style.setProperty('--p',v);const on=p>.5;
   if(s._on!==on){s._on=on;$('.state',s).textContent=on?'Met logo':'Zonder logo';$('.tg',s).textContent=on?'Toon zonder logo':'Toon met logo'}
 }
 let lastBeat=-1;
+let SW=0;const far=$('.far',street),pin=$('.pin',street),svgS=track.firstElementChild;
+const measure=()=>{SW=svgS.getBoundingClientRect().width};
+const W8=new WeakMap();const put=(el,prop,v)=>{let m=W8.get(el);if(!m){m={};W8.set(el,m)}if(m[prop]!==v){m[prop]=v;prop[0]==='-'?el.style.setProperty(prop,v):(el.style[prop]=v)}};
+const mixc=(a,b,t)=>a.map((v,i)=>Math.round(v+(b[i]-v)*t)), DAY=[245,237,224], DUSK=[240,176,122], NIGHT=[40,48,72];
 function tick(){
-  const vh=innerHeight, max=root.scrollHeight-vh;
-  top.style.setProperty('--sp',(max>0?scrollY/max:0).toFixed(4));
-  if(!RM.matches){
-    const r=street.getBoundingClientRect();
-    street.classList.toggle('vis',r.bottom>0&&r.top<vh);
-    if(r.bottom>0&&r.top<vh){
-      const p=clamp(-r.top/(r.height-vh)), svg=track.firstElementChild, W=svg.getBoundingClientRect().width;
-      track.style.transform='translateX('+(-p*Math.max(0,W-innerWidth)).toFixed(1)+'px)';
-      const b=Math.min(4,Math.floor(p*5.2));
-      if(b!==lastBeat){lastBeat=b;beats.forEach((e,i)=>e.classList.toggle('on',i===b))}
-      signs.forEach((g,i)=>g.classList.toggle('up',p>.05+i*.16));
-      const far=$('.far',street);far.style.transform='translateX('+(-p*Math.max(0,W-innerWidth)*.3).toFixed(1)+'px)';
-      const n=clamp((p-.5)/.35), pin=$('.pin',street);pin.style.setProperty('--night',n.toFixed(3));pin.style.setProperty('--sun',clamp(p/.75).toFixed(3));
-      const mix=(a,b,t)=>a.map((v,i)=>Math.round(v+(b[i]-v)*t)), day=[245,237,224], dusk=[240,176,122], night=[40,48,72];
-      const col=p<.62?mix(day,dusk,clamp((p-.35)/.27)):mix(dusk,night,clamp((p-.62)/.25));pin.style.setProperty('--sky','rgb('+col.join(',')+')');pin.classList.toggle('night',p>.66);
-    }
+  /* eerst alles lezen, dan alles schrijven: geen geforceerde layout per frame */
+  const vh=innerHeight, max=root.scrollHeight-vh, sy=scrollY, r=street.getBoundingClientRect(), vis=r.bottom>0&&r.top<vh;
+  const sr=stages.map(s=>{const a=s.getBoundingClientRect();return{a,c:WIDE.matches?s.closest('.ch').getBoundingClientRect():null}});
+  const wrr=typeof wr!=='undefined'&&wr&&document.body.dataset.route!=='kort'?wr.getBoundingClientRect():null;
+  put(top,'--sp',(max>0?sy/max:0).toFixed(4));
+  street.classList.toggle('vis',vis);
+  if(!RM.matches&&vis){
+    if(!SW)measure();
+    const p=clamp(-r.top/(r.height-vh)), span=Math.max(0,SW-innerWidth);
+    put(track,'transform','translateX('+(-p*span).toFixed(1)+'px)');
+    const b=Math.min(4,Math.floor(p*5.2));
+    if(b!==lastBeat){lastBeat=b;beats.forEach((e,i)=>e.classList.toggle('on',i===b))}
+    signs.forEach((g,i)=>g.classList.toggle('up',p>.05+i*.16));
+    put(far,'transform','translateX('+(-p*span*.3).toFixed(1)+'px)');
+    put(pin,'--night',clamp((p-.5)/.35).toFixed(2));put(pin,'--sun',clamp(p/.75).toFixed(2));
+    const col=p<.62?mixc(DAY,DUSK,clamp((p-.35)/.27)):mixc(DUSK,NIGHT,clamp((p-.62)/.25));put(pin,'--sky','rgb('+col.join(',')+')');pin.classList.toggle('night',p>.66);
   }
-  for(const s of stages){
-    const r=s.getBoundingClientRect();
-    if(r.bottom<-vh*.5||r.top>vh*1.5){delete s.dataset.man;continue}
-    if(s.dataset.man)continue;
-    if(RM.matches){setP(s,1);continue}
-    let p;
-    if(WIDE.matches){const c=s.closest('.ch').getBoundingClientRect();p=(vh*.3-c.top)/Math.max(1,c.height-vh*1.2)}
-    else p=(vh*.8-r.top)/(vh*.5);
-    setP(s,clamp(p));
-  }
+  stages.forEach((s,k)=>{
+    const {a,c}=sr[k];
+    if(a.bottom<-vh*.5||a.top>vh*1.5){delete s.dataset.man;return}
+    if(s.dataset.man)return;
+    if(RM.matches){setP(s,1);return}
+    setP(s,clamp(c?(vh*.3-c.top)/Math.max(1,c.height-vh*1.2):(vh*.8-a.top)/(vh*.5)));
+  });
+  if(wrr){if(RM.matches)wr.classList.add('rm');else if(wrr.bottom>0&&wrr.top<vh)wDraw(clamp(-wrr.top/(wrr.height-vh)))}
 }
 let raf=0;const onScroll=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;tick()})};
-addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',()=>{SW=0;onScroll()});
 stages.forEach(s=>{setP(s,RM.matches?1:0);$('.tg',s).addEventListener('click',()=>{s.dataset.man='1';setP(s,s._on?0:1)})});
 tick();
 
