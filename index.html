@@ -170,7 +170,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <h1 id="t-hero"><span class="w" style="--i:0">Een</span> <span class="w" style="--i:1">logo</span> <span class="w" style="--i:2">dat</span> <span class="w" style="--i:3">voelt</span> <span class="w" style="--i:4">als</span> <span class="uline"><span class="w" style="--i:5">het</span> <span class="w" style="--i:6">bord</span> <span class="w" style="--i:7">in</span> <span class="w" style="--i:8">de</span> <span class="w" style="--i:9">tuin</span><svg viewBox="0 0 1000 30" preserveAspectRatio="none" aria-hidden="true"><path d="M8 18C180 6 380 26 560 14S860 8 992 16"/></svg></span></h1>
       <p class="lead">Geboortebord Nijmegen krijgt een nieuw logo. Hier zijn de vier finalisten, naast het huidige logo gezet. Scroll door het verhaal, maak twee ervan in je eigen kleuren en kies jullie favoriet.</p>
     </div>
-    <div class="route" role="group" aria-label="Hoe wil je kijken?"><span class="scr">hoe wil je kijken?</span><button type="button" data-r="kort" aria-pressed="false"><b>In 3 minuten</b><span>Verhaal, de vier logo's, oud naast nieuw en kiezen</span></button><button type="button" data-r="vol" aria-pressed="true"><b>Alles zien</b><span>Met werkplaats, huisstijl, beweging en je eigen bord</span></button></div>
+    <div class="route" role="group" aria-label="Hoe wil je kijken?"><span class="scr">hoe wil je kijken?</span><button type="button" data-r="kort" aria-pressed="false"><b>In 3 minuten</b><span>Het verhaal, de vier logo's en kiezen</span></button><button type="button" data-r="vol" aria-pressed="true"><b>Alles zien</b><span>Met werkplaats, huisstijl, beweging en je eigen bord</span></button></div>
     <div class="picks">
       <p class="scr">de vier finalisten</p>
       <ul>
@@ -212,7 +212,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 .beat h2{font-size:clamp(40px,5.4vw,76px);max-width:16em}
 .beat p{margin-top:var(--s2);font-size:clamp(17px,1.5vw,20px);max-width:34em}
 .track{will-change:transform}
-.streetsvg{display:block;height:min(58vh,560px);width:auto;aspect-ratio:5/1}
+.streetsvg{display:block;height:min(64vh,max(min(58vh,560px),44vw));width:auto;aspect-ratio:5/1}
 .sg{transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform .9s cubic-bezier(.34,1.56,.64,1)}
 .sg.up{transform:none}
 .sv-w{font-family:"Caveat Brush",cursive;font-size:52px;fill:#E1623F}
@@ -445,7 +445,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 .risk b{font-weight:500}
 .stage{position:sticky;top:96px;align-self:start;margin:0}
 .frame{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/2;background:#d8c9b8;box-shadow:0 1px 0 var(--lijn),0 28px 50px -30px rgba(58,42,35,.55);transform:rotate(var(--tilt,-.6deg))}
-.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frame img,.frame>svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .frame .met{clip-path:inset(0 calc(100% - var(--p) * 100%) 0 0)}
 .seam{position:absolute;top:0;bottom:0;left:calc(var(--p) * 100%);width:4px;margin-left:-2px;background:var(--papier);box-shadow:0 0 14px rgba(58,42,35,.4);opacity:calc(min(var(--p),1 - var(--p)) * 12)}
 .stage[data-man] .frame{transition:--p .8s cubic-bezier(.3,.7,.2,1)}
@@ -522,8 +522,8 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="risk"><b>Let op:</b> Nijmegen zit niet in het beeld; dat moet de naam doen.</p>
     </div>
     <figure class="stage">
-      <div class="frame"><img decoding="async" class="leeg" src="assets/penseel-leeg.webp?v=4" srcset="assets/penseel-leeg-sm.webp?v=4 800w, assets/penseel-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img decoding="async" class="met" src="assets/penseel-logo.webp?v=4" srcset="assets/penseel-logo-sm.webp?v=4 800w, assets/penseel-logo.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Visitekaartje met het Penseelstreek-logo op een werkbank, naast een blik terracotta verf en een kwast." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
-      <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">Getekende scène</span></figcaption>
+      <div class="frame" data-scene="penseel" role="img" aria-label="Een uitgezaagd geboortebord met een giraf voor een bakstenen muur, met een tuinbordje met het Penseelstreek-logo ernaast."><span class="seam"></span></div>
+      <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">In de stijl van de borden</span></figcaption>
     </figure>
   </div>
 </article>
@@ -549,8 +549,8 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="risk"><b>Let op:</b> in warme tinten leest de boog ook als regenboog. Dat kan charmant zijn, maar het is een tweede betekenis.</p>
     </div>
     <figure class="stage">
-      <div class="frame"><img decoding="async" class="leeg" src="assets/bord-leeg.webp?v=4" srcset="assets/bord-leeg-sm.webp?v=4 800w, assets/bord-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img decoding="async" class="met" data-fam="bord" src="assets/bord-logo-origineel.webp?v=4" srcset="assets/bord-logo-origineel-sm.webp?v=4 800w, assets/bord-logo-origineel.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Geboortebord met Welkom Sem in een voortuin, met aan de paal een houten label met het logo Geschilderd bord." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
-      <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">Getekende scène</span></figcaption>
+      <div class="frame" data-scene="bord" role="img" aria-label="Een klassiek geboortebord met Welkom Sem, met aan de paal een houten label met het logo Geschilderd bord."><span class="seam"></span></div>
+      <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">In de stijl van de borden</span></figcaption>
     </figure>
   </div>
 </article>
@@ -576,8 +576,8 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="risk"><b>Let op:</b> het beeldmerk is breed. Voor favicon en avatar is daarom een eigen, kleine versie gemaakt; die zie je bij Het logo in gebruik.</p>
     </div>
     <figure class="stage">
-      <div class="frame"><img decoding="async" class="leeg" src="assets/vlag-leeg.webp?v=4" srcset="assets/vlag-leeg-sm.webp?v=4 800w, assets/vlag-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img decoding="async" class="met" data-fam="vlag" src="assets/vlag-logo-vierdaagse.webp?v=4" srcset="assets/vlag-logo-vierdaagse-sm.webp?v=4 800w, assets/vlag-logo-vierdaagse.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Canvas tas met het logo Vlag uit, aan een haakje onder een slinger vlaggetjes." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
-      <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">Getekende scène</span></figcaption>
+      <div class="frame" data-scene="vlag" role="img" aria-label="Een olifant op een wolk voor een muur met een vlaggenslinger, en een canvas tas met het logo Vlag uit aan een haakje."><span class="seam"></span></div>
+      <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">In de stijl van de borden</span></figcaption>
     </figure>
   </div>
 </article>
@@ -603,85 +603,26 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
       <p class="risk"><b>Let op:</b> het bord zelf zit niet in het beeld. Voor heel klein gebruik is er een vereenvoudigde tak met grotere bloemen.</p>
     </div>
     <figure class="stage">
-      <div class="frame"><img decoding="async" class="leeg" src="assets/gladiool-leeg.webp?v=4" srcset="assets/gladiool-leeg-sm.webp?v=4 800w, assets/gladiool-leeg.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="" loading="lazy" width="1600" height="1200"><img decoding="async" class="met" src="assets/gladiool-logo.webp?v=4" srcset="assets/gladiool-logo-sm.webp?v=4 800w, assets/gladiool-logo.webp?v=4 1600w" sizes="(max-width: 899px) 100vw, 720px" alt="Kraftkartonnen doos met een ronde sticker met het Gladiool-logo en een oranje-groen lint, naast een felicitatiekaartje." loading="lazy" width="1600" height="1200"><span class="seam"></span></div>
-      <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">Getekende scène</span></figcaption>
+      <div class="frame" data-scene="gladiool" role="img" aria-label="Een uil op een wolk in de tuin, met een cadeaudoos met een Gladiool-sticker en een vaas gladiolen."><span class="seam"></span></div>
+      <figcaption><span class="state">Zonder logo</span><button class="tg" type="button">Toon met logo</button><span class="muted">In de stijl van de borden</span></figcaption>
     </figure>
   </div>
 </article>
 
 <style>
-.cmp-sec{background:#F5EDE0}
-.cmp-sec .lead{margin-top:var(--s3)}
-.tabs{display:flex;gap:var(--s1);overflow-x:auto;margin:var(--s4) 0 var(--s3);padding-bottom:4px;scroll-snap-type:x mandatory}
-.tabs button{flex:none;scroll-snap-align:start;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 16px 8px 8px;border-radius:999px;border:1px solid var(--lijn);background:var(--papier);font-size:15px}
-.tabs button img{width:32px;height:32px;object-fit:contain}
-.tabs button[aria-pressed=true]{background:var(--wal);color:var(--zand);border-color:var(--wal)}
-.cmp{--x:92%;position:relative;display:grid;border-radius:var(--r);overflow:hidden;border:1px solid var(--lijn);touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize}
-.lay{grid-area:1/1;background:var(--zand);padding:clamp(16px,3vw,32px);display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(16px,2.5vw,28px);align-items:start}
-.lay.new{clip-path:inset(0 0 0 var(--x))}
-.mk{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -28px rgba(58,42,35,.5);border:1px solid var(--lijn)}
-.br{background:#E9E4DC;padding:10px 12px 0;display:flex;align-items:flex-end;gap:12px}
-.br .tab{display:flex;align-items:center;gap:8px;background:#fff;border-radius:10px 10px 0 0;padding:8px 14px;font-size:13px;white-space:nowrap;overflow:hidden;max-width:240px}
-.br .tab img{width:16px;height:16px;object-fit:contain;flex:none}
-.br .url{font-size:13px;color:var(--wal2);padding-bottom:9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.site header{display:flex;align-items:center;gap:var(--s3);padding:14px 20px;border-bottom:1px solid var(--lijn)}
-.site header img{height:40px;width:auto;max-width:42%;object-fit:contain;object-position:left}
-.site nav{display:flex;gap:16px;font-size:14px;margin-left:auto;white-space:nowrap}
-.site header b{font-weight:500;font-size:14px;background:var(--wal);color:var(--zand);padding:8px 14px;border-radius:999px;white-space:nowrap}
-@media (max-width:1100px){.site nav{display:none}.site header b{margin-left:auto}}
-.site .sh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}
-.site .sh div{padding:20px}
-.site .sh p{font-size:clamp(20px,2.2vw,28px);font-weight:500;line-height:1.1}
-.site .sh small{display:block;margin-top:8px;font-size:14px;color:var(--wal2)}
-.site .sh img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%}
-.ig{background:#fff;border-radius:14px;padding:var(--s3);border:1px solid var(--lijn);box-shadow:0 18px 40px -28px rgba(58,42,35,.5);display:grid;gap:var(--s2);justify-items:start}
-.ava{width:96px;height:96px;border-radius:50%;background:var(--papier);display:grid;place-items:center;outline:3px solid #fff;box-shadow:0 0 0 5px var(--kor),0 0 0 7px var(--oker)}
-.ava img{width:68%;height:68%;object-fit:contain}
-.ig b{font-weight:500;font-size:16px;display:block}
-.ig span,.ig small{display:block;font-size:14px;color:var(--wal2)}
-.ig small{margin-top:6px;color:var(--wal)}
-.ig .dm{display:flex;gap:8px}.ig .dm i{font-style:normal;font-size:13px;padding:6px 12px;border-radius:8px;background:#EFE3D0}
-.cseam{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--wal);pointer-events:none}
-.cseam::after{content:"";position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:var(--wal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F5EDE0' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M9 6l-6 6 6 6M15 6l6 6-6 6'/%3E%3C/svg%3E") center/22px no-repeat}
-.ctag{position:absolute;top:12px;font-size:13px;font-weight:500;padding:4px 12px;border-radius:999px;background:var(--wal);color:var(--zand);pointer-events:none}
-.ctag.l{left:12px}.ctag.r{right:12px}
-.rng{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;margin-top:var(--s2);font-size:15px;align-items:end}
-.rng input{grid-column:1/-1;width:100%;height:44px;accent-color:var(--kort);margin:0}
-.rng .scr{font-size:18px}
-@media (max-width:760px){.lay{grid-template-columns:minmax(0,1fr)}.site .sh{grid-template-columns:minmax(0,1fr)}.site .sh img{display:none}.br .url{display:none}}
-@media (max-width:420px){.site header b{display:none}.site header img{max-width:100%}}
+.rij{background:var(--wal);color:var(--zand);padding-block:clamp(48px,7vw,88px)}
+.rij h2{font-size:clamp(40px,5vw,64px)}
+.rij ul{list-style:none;margin:var(--s4) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s2)}
+.rij a{display:grid;justify-items:center;text-align:center;gap:8px;text-decoration:none;padding:var(--s3) var(--s2);border-radius:var(--r);background:#4A3830;border:1px solid rgba(245,237,224,.15);height:100%;transition:transform .35s cubic-bezier(.3,1.5,.5,1),background .3s}
+.rij a:hover{transform:translateY(-4px) rotate(-1deg);background:#544034}
+.rij img{width:96px;height:96px;object-fit:contain;background:var(--zand);border-radius:20px;padding:12px}
+.rij b{font-family:"Caveat Brush",cursive;font-weight:400;font-size:32px;line-height:1}
+.rij b.r-dm{font-family:"DM Sans",sans-serif;font-weight:500;font-size:24px}.rij b.r-mans{font-family:Mansalva,cursive;font-size:30px}.rij b.r-play{font-family:"Playpen Sans",sans-serif;font-weight:700;font-size:24px}
+.rij span{font-size:15px;color:#D9CBB8}
+@media (max-width:899px){.rij ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section id="vergelijk" class="band cmp-sec" aria-labelledby="t-cmp">
-  <div class="wrap">
-    <h2 id="t-cmp" class="sec-h">Oud naast nieuw, waar het logo echt leeft</h2>
-    <p class="lead">Kies een richting en schuif. Links van de lijn staat het huidige logo, rechts het nieuwe, op de plekken waar klanten het als eerste zien: de browsertab, de website en Instagram. Gekozen kleuren gaan mee.</p>
-    <div class="tabs" role="group" aria-label="Kies een richting om te vergelijken">
-      <button type="button" data-k="penseel" aria-pressed="true"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button>
-      <button type="button" data-k="bord" aria-pressed="false"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button>
-      <button type="button" data-k="vlag" aria-pressed="false"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button>
-      <button type="button" data-k="gladiool" aria-pressed="false"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button>
-    </div>
-    <div class="cmp" id="cmp">
-      <div class="lay old">
-        <div class="mk">
-          <div class="br"><div class="tab"><img decoding="async" class="c-ic" src="assets/logos/oud-icoon.png?v=4" alt="">Geboortebord Nijmegen</div><div class="url">geboortebordnijmegen.nl</div></div>
-          <div class="site">
-            <header><img decoding="async" class="c-lg" src="assets/logos/oud-logo.png?v=4" alt="Huidig logo"><nav><span>Borden</span><span>Zo werkt het</span><span>Over ons</span></nav><b>Bestel je bord</b></header>
-            <div class="sh"><div><p>Een bord in de tuin</p><small>Elk bord maken we met de hand, met de naam en geboortedatum erop.</small></div><img decoding="async" src="assets/hero-sm.webp?v=4" alt="" loading="lazy"></div>
-          </div>
-        </div>
-        <div class="ig">
-          <div class="ava"><img decoding="async" class="c-ic" src="assets/logos/oud-icoon.png?v=4" alt=""></div>
-          <div><b>geboortebordnijmegen</b><span>Geboortebord Nijmegen</span><small>Binnen twee dagen bij je in de tuin.</small></div>
-          <div class="dm"><i>Volgen</i><i>Bericht</i></div>
-        </div>
-      </div>
-      <span class="cseam"></span>
-      <span class="ctag l">Nu</span><span class="ctag r">Nieuw: <span id="cmp-n">Penseelstreek</span></span>
-    </div>
-    <label class="rng"><span>Schuif tussen het huidige en het nieuwe logo</span><span class="scr" aria-hidden="true">of sleep over het beeld</span><input id="cmpx" type="range" min="0" max="100" value="92"></label>
-  </div>
-</section>
+<section class="rij" aria-labelledby="t-rij"><div class="wrap"><h2 id="t-rij">De vier op een rij</h2><ul><li><a href="#penseel"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt=""><b class="r-dm">Penseelstreek</b><span>Het bord is één streek verf.</span></a></li><li><a href="#bord"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt=""><b class="">Geschilderd bord</b><span>De Waalbrug op het bord.</span></a></li><li><a href="#vlag"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt=""><b class="r-mans">Vlag uit</b><span>De brug hangt vol vlaggetjes.</span></a></li><li><a href="#gladiool"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt=""><b class="r-play">Gladiool</b><span>De bloem van de Vierdaagse.</span></a></li></ul></div></section>
+
 
 <style>
 .gebruik{background:#EFE3D0}
@@ -1150,7 +1091,7 @@ Promise.all(['penseel-icoon','gladiool-icoon','bord-icoon','bord-logo','vlag-ico
     if(!RM.matches){const r=a.getBoundingClientRect();if(r.top>innerHeight*.9)a.classList.add('pre');aio.observe(a)}
     a.addEventListener('click',()=>replay(a));
   }
-  setPal('bord',state.bord);setPal('vlag',state.vlag);refresh();boards();merkApply();
+  setPal('bord',state.bord);setPal('vlag',state.vlag);refresh();boards();merkApply();scenes();
 });
 $$('canvas[data-src]').forEach(drawCanvas);
 /* ---------- borden: hero, straat, maker ---------- */
@@ -1257,6 +1198,36 @@ $('#mk-dl').addEventListener('click',async()=>{
   catch(e){st.textContent=e&&e.name==='AbortError'?'':'Downloaden lukt hier niet; maak een screenshot van je bord.'}
 });
 
+
+/* ---------- hoofdstukscènes in de stijl van de borden ---------- */
+function brickDefs(id){return '<pattern id="'+id+'" width="120" height="44" patternUnits="userSpaceOnUse"><rect width="120" height="44" fill="#9A938B"/><rect x="2" y="2" width="116" height="19" rx="2" fill="#7B4B3D"/><rect x="-58" y="24" width="116" height="18" rx="2" fill="#86533F"/><rect x="62" y="24" width="116" height="18" rx="2" fill="#734536"/></pattern>'}
+const IMG=(n,x,y,w,h)=>'<image data-logo="'+n+'" href="'+urlFor(n)+'" x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" preserveAspectRatio="xMidYMid meet"/>';
+function scene(k,met){
+  const id='sb'+k+(met?1:0);
+  let o='<svg viewBox="0 0 600 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs>'+brickDefs(id)+'</defs><rect width="600" height="330" fill="url(#'+id+')"/><rect width="600" height="330" fill="#fff" opacity=".05"/><rect y="322" width="600" height="78" fill="#8E8579"/><rect y="322" width="600" height="6" fill="#6F665C"/>';
+  const bd=(o2,x,y,sc)=>'<g transform="translate('+x+' '+y+') scale('+sc+')" style="filter:drop-shadow(14px -2px 5px rgba(30,20,15,.3))">'+FIG.board(o2)+'</g>';
+  if(k==='penseel'){
+    o+=bd({fig:'giraffe',base:'wolk',name:'Sem'},40,30,.56);
+    o+='<rect x="452" y="230" width="10" height="100" fill="#8B6A4E"/><g style="filter:drop-shadow(10px -2px 4px rgba(30,20,15,.3))"><rect x="356" y="160" width="200" height="90" rx="8" fill="#FBF7F0" stroke="#3B2A22" stroke-width="5"/>'+(met?IMG('penseel-logo',370,170,172,70):'')+'</g>';
+    o+='<ellipse cx="300" cy="350" rx="38" ry="10" fill="#000" opacity=".15"/><rect x="266" y="300" width="68" height="50" rx="6" fill="#B9B4A8"/><ellipse cx="300" cy="300" rx="34" ry="9" fill="#E1623F"/><rect x="306" y="250" width="7" height="56" rx="3" fill="#3D6B79" transform="rotate(18 310 280)"/>';
+  }
+  if(k==='bord'){
+    o+=bd({fig:'bord',top:'Welkom',name:'Sem',date:'12 november 2026',logo:met?'bord':null},110,30,.62);
+  }
+  if(k==='vlag'){
+    o+='<path d="M-10 18Q300 90 610 18" stroke="#3A2A23" stroke-width="3" fill="none"/>';for(let i=0;i<12;i++){const t=(i+.5)/12,x=-10+620*t,y=18+144*t*(1-t);o+='<polygon points="'+(x-14)+','+y+' '+(x+14)+','+y+' '+x+','+(y+28)+'" style="fill:var(--f'+(i%6+1)+')"/>'}
+    o+=bd({fig:'olifant',base:'wolk',name:'Noor'},30,60,.5);
+    o+='<circle cx="460" cy="110" r="7" fill="#5A4030"/><g style="filter:drop-shadow(10px 4px 6px rgba(30,20,15,.3))"><path d="M460 110L420 170M460 110L500 170" stroke="#D9C8A6" stroke-width="8" stroke-linecap="round"/><path d="M400 165H520L532 300H388Z" fill="#E8DDC7"/><path d="M400 165H520L521 176H399Z" fill="#000" opacity=".06"/>'+(met?IMG('vlag-logo',404,205,112,58):'')+'</g>';
+  }
+  if(k==='gladiool'){
+    o+=bd({fig:'uil',base:'wolk',name:'Daan'},20,40,.52);
+    o+='<g transform="translate(300 222)"><rect x="18" y="38" width="44" height="72" rx="10" fill="#BFD3D9" opacity=".9"/>';for(const [x,h] of [[30,-30],[40,-50],[52,-36]]){o+='<path d="M'+x+' 50V'+h+'" stroke="#56784F" stroke-width="4"/>';for(let j=0;j<4;j++)o+='<circle cx="'+(x+(j%2?5:-5))+'" cy="'+(h+8+j*13)+'" r="7" fill="#E1623F"/>'}o+='</g>';
+    o+='<g style="filter:drop-shadow(10px -2px 5px rgba(30,20,15,.3))"><rect x="400" y="250" width="150" height="90" fill="#C9A27A"/><rect x="392" y="236" width="166" height="22" rx="3" fill="#D3AE86"/><rect x="466" y="236" width="18" height="104" fill="#EF7D2D"/><rect x="484" y="236" width="6" height="104" fill="#2E8550"/><circle cx="436" cy="295" r="26" fill="#FBF7F0"/>'+(met?IMG('gladiool-icoon',420,276,32,38):'')+'</g>';
+  }
+  return o+'</svg>';
+}
+function scenes(){$$('.frame[data-scene]').forEach(f=>{const k=f.dataset.scene;f.innerHTML=scene(k,false).replace('<svg ','<svg class="leeg" ')+scene(k,true).replace('<svg ','<svg class="met" ')+'<span class="seam"></span>'})}
+
 /* ---------- bedankt ---------- */
 const dk=$('#dank');
 new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();FIG.make($('#dank-bd'),{fig:'bord',top:'Bedankt',name:'Hester & Nikki'},true)}},{threshold:.4}).observe(dk);
@@ -1301,7 +1272,7 @@ $$('.hero,#verhaal,#werkplaats,#wereld,#dank').forEach(el=>{el.classList.add('of
 /* ---------- scroll: voortgang, straat, scènes ---------- */
 const top=$('.top'), stages=$$('.stage');
 const street=$('#verhaal'), track=$('.track',street), beats=$$('.beat',street), signs=$$('.sg',street);
-if(RM.matches)street.classList.add('rm');
+
 function setP(s,p){
   const v=p.toFixed(3);if(s._p===v)return;s._p=v;s.style.setProperty('--p',v);const on=p>.5;
   if(s._on!==on){s._on=on;$('.state',s).textContent=on?'Met logo':'Zonder logo';$('.tg',s).textContent=on?'Toon zonder logo':'Toon met logo'}
@@ -1318,7 +1289,7 @@ function tick(){
   const wrr=typeof wr!=='undefined'&&wr&&document.body.dataset.route!=='kort'?wr.getBoundingClientRect():null;
   put(top,'--sp',(max>0?sy/max:0).toFixed(4));
   street.classList.toggle('vis',vis);
-  if(!RM.matches&&vis){
+  if(vis){
     if(!SW)measure();
     const p=clamp(-r.top/(r.height-vh)), span=Math.max(0,SW-innerWidth);
     put(track,'transform','translateX('+(-p*span).toFixed(1)+'px)');
@@ -1370,28 +1341,6 @@ morph(0);
 const nst=$('.nu-stage'), steps=$$('.steps li');
 const sio=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){steps.forEach(l=>l.classList.toggle('on',l===e.target));nst.dataset.step=e.target.dataset.s}},{rootMargin:WIDE.matches?'-45% 0px -45% 0px':'-58% 0px -38% 0px'});
 steps.forEach(l=>sio.observe(l));
-
-/* ---------- vergelijken ---------- */
-const cmp=$('#cmp'), oldL=$('.lay.old',cmp), newL=oldL.cloneNode(true), rng=$('#cmpx');
-newL.className='lay new';newL.setAttribute('aria-hidden','true');oldL.after(newL);
-function pick(k){
-  const sm=(k==='vlag'||k==='gladiool')?k+'-klein':k+'-icoon';$$('.c-ic',newL).forEach(i=>{i.dataset.logo=sm;i.src=urlFor(sm)});
-  const lg=$('.c-lg',newL);lg.dataset.logo=k+'-logo';lg.src=urlFor(k+'-logo');lg.alt='';
-  $('#cmp-n').textContent=N[k];
-  $$('.tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
-}
-$$('.tabs button').forEach(b=>b.addEventListener('click',()=>pick(b.dataset.k)));
-pick('penseel');
-const setX=v=>{v=Math.max(0,Math.min(100,v));cmp.style.setProperty('--x',v+'%');rng.value=Math.round(v)};
-let swept=false, drag=0, sx=0, sy=0;
-rng.addEventListener('input',()=>{swept=true;setX(+rng.value)});
-const sweep=()=>{if(swept)return;swept=true;if(RM.matches){setX(3);return}const t0=performance.now(),D=1700;const f=t=>{const k=Math.min(1,(t-t0)/D),e=1-Math.pow(1-k,3);setX(92-89*e);if(k<1&&!drag)requestAnimationFrame(f)};requestAnimationFrame(f)};
-new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){o.disconnect();setTimeout(sweep,250)}},{threshold:.45}).observe(cmp);
-const fromEv=e=>{const r=cmp.getBoundingClientRect();setX((e.clientX-r.left)/r.width*100)};
-cmp.addEventListener('pointerdown',e=>{swept=true;sx=e.clientX;sy=e.clientY;if(e.pointerType==='mouse'){drag=2;fromEv(e)}else drag=1});
-addEventListener('pointermove',e=>{if(drag===1&&Math.abs(e.clientX-sx)>8&&Math.abs(e.clientX-sx)>Math.abs(e.clientY-sy))drag=2;if(drag===2)fromEv(e)});
-cmp.addEventListener('click',e=>{if(drag!==2)fromEv(e)});
-addEventListener('pointerup',()=>setTimeout(()=>drag=0));addEventListener('pointercancel',()=>drag=0);
 
 /* ---------- kiezen + confetti ---------- */
 const out=$('#vote-out'), cp=$('#vote-cp');
