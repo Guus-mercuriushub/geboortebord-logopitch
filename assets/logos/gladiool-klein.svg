@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img"><title>Gladiool, kleine versie</title>
+<path d="M50 96C49 78 51 50 50 14" stroke="#56784F" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M50 92C34 80 28 66 30 52C40 62 46 74 50 92Z" fill="#56784F"/>
+<g fill="#E1623F"><circle cx="40" cy="70" r="13"/><circle cx="61" cy="55" r="13"/><circle cx="40" cy="40" r="12"/><circle cx="58" cy="26" r="10"/><ellipse cx="49" cy="11" rx="6" ry="8"/></g>
+<g fill="#E9A93A"><circle cx="40" cy="70" r="4.5"/><circle cx="61" cy="55" r="4.5"/><circle cx="40" cy="40" r="4"/><circle cx="58" cy="26" r="3.5"/></g>
+</svg>
