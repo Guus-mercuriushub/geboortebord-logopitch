@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merkhandboek · Geboortebord Nijmegen</title>
+<meta name="description" content="Het merkhandboek van Geboortebord Nijmegen: wie we zijn, hoe we praten en hoe we eruitzien.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F5EDE0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Merkhandboek · Geboortebord Nijmegen">
+<meta property="og:description" content="Wie we zijn, hoe we praten en hoe we eruitzien. Met logo's om te downloaden.">
+<meta property="og:image" content="https://geboortebord-logopitch.vercel.app/og-v2.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Mansalva&display=swap" rel="stylesheet">
+<style>
+/* MERKHANDBOEK. Kleuren: zand, kalk, walnoot, Vierdaagse-oranje, Vierdaagse-groen. Letters: Mansalva (koppen), DM Sans (tekst). */
+:root{--zand:#F5EDE0;--kalk:#FBF7F0;--wal:#3A2A23;--wal2:#5E5047;--or:#EF7D2D;--gr:#2E8550;--lijn:rgba(58,42,35,.14);--r:18px;
+--kop:"Mansalva","Caveat Brush",cursive;--tekst:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--zand);color:var(--wal);font:400 17px/1.6 var(--tekst);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--kop);font-weight:400;line-height:1.05;margin:0}
+h3.h4{font:700 17px/1.3 var(--tekst);margin:0 0 6px}
+p{margin:0}
+p+p{margin-top:.8em}
+a{color:var(--wal);text-underline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gr);outline-offset:3px;border-radius:6px}
+ul.ls{margin:0;padding-left:1.1em;display:grid;gap:6px}
+.muted{color:var(--wal2)}
+.tag{display:inline-block;font:500 12px/1 var(--tekst);letter-spacing:.03em;padding:5px 9px;border-radius:999px;background:#EADFCC;color:var(--wal2);vertical-align:middle;white-space:nowrap}
+.tag.nu{background:#D7EADC;color:#1F5C37}
+.tag.later{background:#F7DCC8;color:#7A3A12}
+.bn{font-family:"Mansalva",cursive;fill:#3B2A22}.bw{font-family:"Mansalva",cursive;font-size:40px;fill:#EF7D2D}.bdt{font-family:"DM Sans",sans-serif;font-size:20px;fill:#5E5047}
+.brush,.dust{display:none}
+
+/* kop */
+.top{position:sticky;top:0;z-index:20;background:rgba(245,237,224,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--lijn)}
+.top .in{display:flex;align-items:center;gap:16px;min-height:64px;width:min(1240px,100% - 48px);margin:0 auto}
+.top img{height:34px;width:auto}
+.top .tt{font-size:15px;color:var(--wal2);border-left:1px solid var(--lijn);padding-left:14px}
+.top .sp{margin-left:auto;display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--wal);background:transparent;font-size:15px;font-weight:500;text-decoration:none;color:var(--wal)}
+.btn:hover{background:var(--wal);color:var(--zand)}
+.btn.or{background:var(--or);border-color:var(--or);color:var(--wal)}
+.btn.or:hover{background:#E06E1F;border-color:#E06E1F;color:var(--wal)}
+@media (max-width:620px){.top .tt{display:none}.top .btn.pr{display:none}.top .lg{display:none}.top img{height:28px}}
+.btn{white-space:nowrap}
+
+/* opbouw */
+.lay{display:grid;grid-template-columns:220px minmax(0,1fr);gap:48px;width:min(1240px,100% - 48px);margin:0 auto}
+.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 100px);overflow:auto;padding:28px 0 40px;font-size:14px}
+.toc b{display:block;font:500 12px/1 var(--tekst);letter-spacing:.08em;text-transform:uppercase;color:var(--wal2);margin:0 0 10px}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;gap:2px;counter-reset:t}
+.toc a{display:flex;gap:10px;padding:6px 10px;border-radius:10px;text-decoration:none;color:var(--wal2)}
+.toc a::before{counter-increment:t;content:counter(t,decimal-leading-zero);font-variant-numeric:tabular-nums;color:#A8998A;min-width:20px}
+.toc a:hover{background:#EDE3D3;color:var(--wal)}
+.toc a[aria-current=true]{background:var(--wal);color:var(--zand)}
+.toc a[aria-current=true]::before{color:#C9BBA9}
+@media (max-width:1080px){.lay{grid-template-columns:minmax(0,1fr)}.toc{display:none}}
+main{min-width:0}
+
+/* omslag */
+.cover{padding:56px 0 64px;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:center}
+.cover .k{font:500 14px/1 var(--tekst);letter-spacing:.08em;text-transform:uppercase;color:var(--wal2)}
+.cover h1{font-size:clamp(56px,8vw,112px);margin:14px 0 18px}
+.cover h1 em{font-style:normal;color:var(--or)}
+.cover .lead{font-size:clamp(18px,1.7vw,21px);max-width:34em}
+.cover .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.cover .art svg{width:100%;height:auto;max-height:520px;overflow:visible}
+@media (max-width:860px){.cover{grid-template-columns:minmax(0,1fr)}.cover .art svg{max-height:380px}}
+.how{border-radius:var(--r);background:var(--kalk);border:1px solid var(--lijn);padding:22px 24px;margin-top:28px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;font-size:15px}
+.how .h4{font-size:15px}
+@media (max-width:760px){.how{grid-template-columns:minmax(0,1fr)}}
+
+/* hoofdstukken */
+.ch{padding:72px 0;border-top:1px solid var(--lijn)}
+.ch>header{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:end;margin-bottom:36px}
+.ch h2{font-size:clamp(44px,5.4vw,72px)}
+.ch h2 small{display:block;font:500 14px/1 var(--tekst);letter-spacing:.06em;color:#256B40;margin-bottom:10px}
+.ch>header p{color:var(--wal2);font-size:18px;max-width:38em}
+@media (max-width:760px){.ch>header{grid-template-columns:minmax(0,1fr);gap:12px}.ch{padding:56px 0}}
+.sub{margin-top:48px}
+.sub>h3,.sub>div>h3:not(.h4){font-size:clamp(30px,3.2vw,40px);margin-bottom:14px}
+.sub>p.in{color:var(--wal2);max-width:42em;margin-bottom:20px}
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:1000px){.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.g2,.g3,.g4{grid-template-columns:minmax(0,1fr)}}
+.card{border-radius:var(--r);border:1px solid var(--lijn);background:#fff;padding:22px 24px;min-width:0}
+.card.k{background:var(--kalk)}
+.card p,.card li{font-size:15.5px}
+.card .ls{margin-top:8px}
+.big{font-family:var(--kop);font-size:clamp(40px,5vw,68px);line-height:1.05}
+.quote{border-radius:24px;background:var(--wal);color:var(--zand);padding:clamp(28px,5vw,56px)}
+.quote .big{color:var(--zand)}
+.quote .big em{font-style:normal;color:var(--or)}
+.quote p{color:#E8DCCB;max-width:40em;margin-top:16px}
+.wn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:12px}
+.wn div{border-radius:12px;padding:12px 14px;font-size:14.5px}
+.wn .w{background:#E4F1E7}.wn .n{background:#FBE6DA}
+.wn b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.wn .w b{color:#1F5C37}.wn .n b{color:#8A3A10}
+@media (max-width:520px){.wn{grid-template-columns:minmax(0,1fr)}}
+.val{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px}
+.val .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--zand)}
+.val .ic svg{width:32px;height:32px}
+.val .h4{font-family:var(--kop);font-weight:400;font-size:28px;margin-bottom:4px}
+.sl{display:grid;gap:14px}
+.sl .r{display:grid;grid-template-columns:110px minmax(0,1fr) 110px;gap:12px;align-items:center;font-size:14px}
+.sl .r span:last-child{text-align:right}
+@media (max-width:520px){.sl .r{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.sl .r .bar{grid-column:1/-1;grid-row:2}.sl .r span:last-child{grid-row:1;grid-column:2}}
+.sl .bar{position:relative;height:10px;border-radius:999px;background:#EADFCC}
+.sl .bar i{position:absolute;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--or);border:3px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.who{display:grid;gap:10px}
+.who .card .h4{font-family:var(--kop);font-weight:400;font-size:26px}
+.who dl{margin:8px 0 0;display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 12px;font-size:14.5px}
+.who dt{color:var(--wal2)}.who dd{margin:0}
+
+/* verhaal */
+.story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
+.st{border-radius:var(--r);background:#fff;border:1px solid var(--lijn);overflow:hidden;display:grid;grid-template-rows:auto 1fr}
+.st .pic{aspect-ratio:4/3;display:grid;place-items:center;background:var(--kalk);position:relative}
+.st .pic svg{width:100%;height:100%}
+.st .tx{padding:16px 18px 18px}
+.st .h4{font-family:var(--kop);font-weight:400;font-size:26px;display:flex;gap:10px;align-items:baseline}
+.st .h4::before{counter-increment:s;content:counter(s);font:700 13px/1 var(--tekst);width:24px;height:24px;border-radius:50%;background:var(--or);color:var(--wal);display:inline-grid;place-items:center;flex:none;transform:translateY(-3px)}
+.st p{font-size:15px;color:var(--wal2)}
+.st .use{margin-top:10px;font-size:13px;color:#1F5C37}
+@media (max-width:900px){.story{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.story{grid-template-columns:minmax(0,1fr)}}
+
+/* aanbod */
+.off .card .h4{font-family:var(--kop);font-weight:400;font-size:30px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.ease{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ease .card{text-align:left}
+.ease svg{width:44px;height:44px;margin-bottom:10px}
+@media (max-width:1000px){.ease{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.ease{grid-template-columns:minmax(0,1fr)}}
+.nm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.nm figure{margin:0;border-radius:var(--r);background:linear-gradient(#DCE7EA 0 64%,#A9BC97 64%);border:1px solid var(--lijn);overflow:hidden}
+.nm figure svg{display:block;width:100%;height:auto;padding:14px 18px 0}
+.nm figcaption{background:#fff;padding:12px 14px;font-size:14.5px;border-top:1px solid var(--lijn)}
+.nm figcaption b{display:block;font-weight:500}
+@media (max-width:1000px){.nm{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* prijzen */
+.tbl{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--lijn);vertical-align:top}
+.tbl th{font-weight:500;color:var(--wal2);font-size:13px;letter-spacing:.04em;text-transform:uppercase}
+.scroll{overflow-x:auto;border-radius:var(--r);border:1px solid var(--lijn);background:#fff}
+.src{font-size:13px;color:var(--wal2);margin-top:10px}
+
+/* toon */
+.say{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.bubble{border-radius:18px 18px 18px 6px;background:#fff;border:1px solid var(--lijn);padding:16px 18px;font-size:15.5px}
+.bubble.me{border-radius:18px 18px 6px 18px;background:#DCF3D9}
+.ex{display:grid;gap:10px}
+.ex .lbl{font:500 12px/1 var(--tekst);letter-spacing:.06em;text-transform:uppercase;color:var(--wal2)}
+.words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.words ul{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.words li{padding:6px 12px;border-radius:999px;font-size:14.5px}
+.words .w li{background:#E4F1E7}.words .n li{background:#FBE6DA;text-decoration:line-through;text-decoration-color:rgba(138,58,16,.5)}
+@media (max-width:620px){.say,.words{grid-template-columns:minmax(0,1fr)}}
+
+/* logo */
+.ver{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.vt{min-width:0;border-radius:var(--r);border:1px solid var(--lijn);background:#fff;overflow:hidden;display:grid;grid-template-rows:1fr auto}
+.vt .vis{min-height:220px;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:28px;background:var(--kalk);min-width:0}
+.vt .vis img{max-width:100%;max-height:170px;width:auto;height:auto;object-fit:contain}
+.vt.wide{grid-column:span 2}
+.vt.dk .vis{background:var(--wal)}
+.vt.gr .vis{background:var(--gr)}
+.vt .meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:14px 16px;border-top:1px solid var(--lijn)}
+.vt .meta b{font-weight:500;flex:1 1 100%}
+.vt.wide .meta b{flex:1 1 auto}
+.vt .meta span{display:block;font-size:14px;color:var(--wal2);font-weight:400}
+.dl{min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--lijn);background:transparent;font-size:14px;font-weight:500}
+.dl:hover{border-color:var(--wal)}
+@media (max-width:900px){.ver{grid-template-columns:repeat(2,minmax(0,1fr))}.vt.wide{grid-column:1/-1}}
+@media (max-width:560px){.ver{grid-template-columns:minmax(0,1fr)}}
+.cs{display:grid;place-items:center;background:var(--kalk);border-radius:12px;padding:28px}
+.cs .frame{max-width:100%;position:relative;padding:var(--x,40px);outline:2px dashed var(--or);outline-offset:-2px;background:repeating-linear-gradient(45deg,transparent 0 8px,rgba(58,42,35,.05) 8px 9px)}
+.cs .frame img{display:block;width:380px;max-width:100%;height:auto;background:var(--kalk)}
+.cs .frame em{position:absolute;font-style:normal;font-size:13px;font-weight:700;color:#B4531A}
+.cs .frame em.t{top:calc(var(--x,40px)/2 - 10px);left:50%;transform:translateX(-50%)}
+.cs .frame em.l{left:calc(var(--x,40px)/2 - 5px);top:50%;transform:translateY(-50%)}
+@media (max-width:620px){.cs{padding:14px}.cs .frame{--x:22px}}
+.mins{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.mins li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:14px;align-items:center}
+.mins .s{display:grid;place-items:center;height:64px;border-radius:10px;background:var(--kalk)}
+.mins b{display:block;font-weight:500}
+.mins span{font-size:14px;color:var(--wal2)}
+.dd{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.wt{border-radius:var(--r);border:1px solid var(--lijn);background:#fff;overflow:hidden;margin:0}
+.wt .vis{aspect-ratio:16/10;display:grid;place-items:center;padding:24px;background:var(--kalk);overflow:hidden}
+.wt .vis img{max-width:80%;max-height:70%;object-fit:contain}
+.wt.dk .vis{background:var(--wal)}
+.wt .lb{display:flex;align-items:center;gap:10px;padding:12px 16px;font-size:15px;font-weight:500;border-top:1px solid var(--lijn)}
+.wt .lb i{flex:none;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:14px;color:#fff;background:var(--gr)}
+.wt.no .lb i{background:#B3402A}
+.wt .lb span{font-weight:400;color:var(--wal2);font-size:14px;display:block}
+.x-str img{transform:scaleX(1.45)}.x-rot img{transform:rotate(-14deg)}.x-kl img{filter:hue-rotate(170deg) saturate(1.4)}
+.x-bg .vis{background:#B5654A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='28'%3E%3Cpath d='M0 27.5H60M30 0V14M0 14H60M0 14V28M60 14V28' stroke='%23000' stroke-opacity='.2' stroke-width='2' fill='none'/%3E%3C/svg%3E")}
+.x-fx img{filter:drop-shadow(6px 8px 0 #E9A93A) drop-shadow(0 0 10px rgba(0,0,0,.4))}
+.x-pho .vis{background:linear-gradient(135deg,#8FA57E,#CFDDE3 60%,#E7C9A9)}
+@media (max-width:900px){.dd{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.dd{grid-template-columns:minmax(0,1fr)}}
+
+/* kleur */
+.kl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.sw{border-radius:var(--r);border:1px solid var(--lijn);background:#fff;overflow:hidden;text-align:left;padding:0;display:grid;grid-template-rows:130px auto}
+.sw .c{background:var(--c);box-shadow:inset 0 -1px 0 var(--lijn)}
+.sw .i{padding:12px 14px}
+.sw b{display:block;font-weight:500}
+.sw code{display:block;font:500 14px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace}
+.sw small{display:block;font-size:12.5px;color:var(--wal2);line-height:1.4}
+.sw .cp{display:block;margin-top:6px;font-size:12.5px;color:var(--wal2)}
+.sw:hover .cp{color:var(--wal)}
+@media (max-width:1000px){.kl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:560px){.kl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ill{display:flex;flex-wrap:wrap;gap:10px;margin-top:4px}
+.ill span{display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;background:#fff;border:1px solid var(--lijn);font-size:14px}
+.ill i{width:22px;height:22px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.verh{display:flex;height:26px;border-radius:999px;overflow:hidden;box-shadow:inset 0 0 0 1px var(--lijn)}
+.verh span{background:var(--c)}
+.vlab{display:flex;justify-content:space-between;font-size:13px;color:var(--wal2);margin-top:6px}
+.pairs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.pair{border-radius:14px;padding:16px;font-size:15px;border:1px solid var(--lijn)}
+.pair b{font-weight:700}
+.pair small{display:block;margin-top:6px;font-size:12.5px;opacity:.85}
+@media (max-width:760px){.pairs{grid-template-columns:minmax(0,1fr)}}
+
+/* letters */
+.spec{display:grid;gap:12px;align-content:start}
+.spec .nm2{font-size:14px;color:var(--wal2)}
+.spec .aa{font-size:clamp(56px,7vw,84px);line-height:1}
+.spec .aa.m{font-family:var(--kop)}
+.spec .abc{font-size:20px;color:var(--wal2);word-break:break-word}
+.spec .abc.m{font-family:var(--kop)}
+.scale{display:grid;gap:14px}
+.scale .r{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;align-items:baseline;border-bottom:1px solid var(--lijn);padding-bottom:12px}
+.scale .r span{font-size:13px;color:var(--wal2)}
+@media (max-width:620px){.scale .r{grid-template-columns:minmax(0,1fr);gap:2px}}
+
+/* illustratie */
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.figs figure{margin:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--lijn);background:linear-gradient(#DCE7EA 0 64%,#A9BC97 64%)}
+.figs svg{display:block;width:100%;height:auto;padding:12px 16px 0}
+.figs figcaption{background:#fff;padding:10px 14px;font-size:14px;border-top:1px solid var(--lijn)}
+@media (max-width:1000px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.anat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:center}
+.anat svg{width:100%;height:auto;max-height:460px}
+.anat ol{margin:0;padding-left:1.3em;display:grid;gap:10px}
+.anat li::marker{font-weight:700;color:#B4531A}
+@media (max-width:760px){.anat{grid-template-columns:minmax(0,1fr)}}
+
+/* foto */
+.ph{border-radius:var(--r);overflow:hidden;border:1px solid var(--lijn);background:#fff;margin:0}
+.ph .p{aspect-ratio:4/5;position:relative;display:grid;place-items:end start;padding:14px;background:var(--bg);overflow:hidden}
+.ph .p svg{position:absolute;inset:0;width:100%;height:100%}
+.ph .p .ph-l{position:relative;font:500 12px/1 var(--tekst);letter-spacing:.04em;background:rgba(255,255,255,.85);padding:6px 10px;border-radius:999px}
+.ph figcaption{padding:12px 14px;font-size:14.5px}
+.ph figcaption b{display:block;font-weight:500}
+.scrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,6fr);gap:24px;align-items:center}
+@media (max-width:760px){.scrap{grid-template-columns:minmax(0,1fr)}}
+.pola{position:relative;width:min(380px,100%);margin:0 auto;background:#fff;padding:14px 14px 56px;box-shadow:0 18px 30px -16px rgba(58,42,35,.45);transform:rotate(-3deg)}
+.pola .p{aspect-ratio:1;background:linear-gradient(#BFD3DB 0 58%,#8FA57E 58%);position:relative;overflow:hidden}
+.pola .p svg{position:absolute;left:50%;bottom:4%;width:56%;transform:translateX(-50%)}
+.pola .cap{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-family:var(--kop);font-size:26px}
+.pola .tape{position:absolute;top:-12px;left:50%;width:110px;height:28px;margin-left:-55px;background:rgba(233,169,58,.55);transform:rotate(4deg)}
+.pola .stk{position:absolute;right:-26px;top:38%;width:92px;height:92px;border-radius:50%;background:var(--zand);display:grid;place-items:center;box-shadow:0 8px 16px -6px rgba(0,0,0,.35);transform:rotate(10deg)}
+.pola .stk img{width:74%}
+.pola .gar{position:absolute;left:-6%;right:-6%;top:6px;height:40px}
+
+/* instagram */
+.ig{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px;align-items:start}
+@media (max-width:860px){.ig{grid-template-columns:minmax(0,1fr)}}
+.phone{width:min(360px,100%);margin:0 auto;border-radius:36px;background:#fff;box-shadow:0 24px 40px -22px rgba(58,42,35,.55);border:8px solid #1F1A17;padding:16px 14px 18px;font-size:13px}
+.phone .hd{display:flex;align-items:center;gap:14px}
+.phone .av{width:72px;height:72px;border-radius:50%;background:var(--zand);display:grid;place-items:center;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--or);flex:none}
+.phone .av img{width:76%}
+.phone .nums{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;flex:1}
+.phone .nums b{display:block;font-size:15px}
+.phone .bio{margin:10px 0 12px;line-height:1.45}
+.phone .bio b{display:block}
+.phone .hl{display:flex;gap:10px;margin-bottom:12px;overflow:hidden}
+.phone .hl div{text-align:center;font-size:11px;width:56px;flex:none}
+.phone .hl i{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 4px;border-radius:50%;border:2px solid #E5DED4;background:var(--c)}
+.phone .hl i svg{width:26px;height:26px}
+.phone .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin:0 -14px}
+.phone .grid div{aspect-ratio:4/5;position:relative;overflow:hidden;background:var(--c)}
+.phone .grid svg{position:absolute;inset:0;width:100%;height:100%}
+.pil{display:grid;gap:12px}
+.pil .card{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px}
+.pil .card .n{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--c);font:700 15px/1 var(--tekst);color:var(--wal)}
+.pil .h4{font-family:var(--kop);font-weight:400;font-size:24px}
+.pil p{font-size:15px;color:var(--wal2)}
+.pil .x{font-size:13.5px;margin-top:6px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.week div{border-radius:12px;background:#fff;border:1px solid var(--lijn);padding:10px;font-size:13px;min-height:96px}
+.week b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--wal2);margin-bottom:6px}
+.week .on{background:#FFF1E6;border-color:#F3C9A6}
+.week .st2{background:#EAF4EC;border-color:#BFDDC7}
+@media (max-width:760px){.week{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* toepassingen */
+.app{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.app figure{margin:0;border-radius:var(--r);border:1px solid var(--lijn);background:#fff;overflow:hidden}
+.app .vis{aspect-ratio:1;display:grid;place-items:center;padding:22px;position:relative;overflow:hidden;background:var(--bg,#EFE6D8)}
+.app figcaption{padding:12px 16px;border-top:1px solid var(--lijn);font-size:15px;font-weight:500}
+.app figcaption span{display:block;font-weight:400;font-size:14px;color:var(--wal2)}
+@media (max-width:900px){.app{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.app{grid-template-columns:minmax(0,1fr)}}
+.label{width:62%;aspect-ratio:1/1.05;border-radius:14px;background:#D8B387;border:3px solid #B08655;display:grid;place-items:center;transform:rotate(7deg);position:relative;box-shadow:0 14px 24px -14px rgba(58,42,35,.6)}
+.label::before{content:"";position:absolute;top:10px;left:50%;width:12px;height:12px;margin-left:-6px;border-radius:50%;background:#8B6A4E}
+.label img{width:66%;margin-top:14px}
+.label small{position:absolute;bottom:10px;left:0;right:0;text-align:center;font-size:11px;color:#5A4030}
+.pk{width:84%;aspect-ratio:148/105;background:var(--kalk);box-shadow:0 18px 30px -16px rgba(58,42,35,.5);transform:rotate(-3deg);padding:6%;display:grid;grid-template-columns:1.25fr 1fr;gap:6%}
+.pk .l{display:grid;align-content:space-between}
+.pk .l b{font-family:var(--kop);font-weight:400;font-size:clamp(17px,1.7vw,21px);line-height:1.1}
+.pk .l small{font-size:10px;color:var(--wal2)}
+.pk .l img{width:70%}
+.pk .r{border:2px dashed #C9B79C;border-radius:6px;display:grid;place-items:center;font-size:11px;line-height:1.3;color:var(--wal2);text-align:center;padding:4px;min-width:0}
+.vk{width:76%;aspect-ratio:85/55;border-radius:10px;background:var(--kalk);box-shadow:0 18px 30px -16px rgba(58,42,35,.5);padding:8%;display:grid;align-content:space-between;transform:rotate(-4deg) translate(-6%,-8%);position:relative;z-index:1;border-left:8px solid var(--or)}
+.vk img{width:66%}
+.vk b{font-family:var(--kop);font-weight:400;font-size:clamp(18px,2vw,22px);display:block;line-height:1.1}
+.vk small{font-size:11px;color:var(--wal2)}
+.vk.bk{position:absolute;transform:rotate(6deg) translate(10%,14%);background:var(--gr);border:0;place-items:center;z-index:0}
+.vk.bk img{width:36%}
+.bag{width:56%;aspect-ratio:3/4;background:#B88A5E;border-radius:6px 6px 10px 10px;position:relative;display:grid;place-items:center;box-shadow:0 18px 30px -16px rgba(58,42,35,.5)}
+.bag::before{content:"";position:absolute;top:-16%;left:30%;right:30%;height:24%;border:6px solid #8C6440;border-bottom:0;border-radius:40px 40px 0 0}
+.bag .lbl{width:70%;aspect-ratio:1;border-radius:50%;background:var(--kalk);display:grid;place-items:center}
+.bag .lbl img{width:72%}
+.bag .tool{position:absolute;right:-22%;bottom:6%;width:46%}
+.story9{width:52%;aspect-ratio:9/16;border-radius:14px;background:var(--wal);box-shadow:0 18px 30px -16px rgba(58,42,35,.6);overflow:hidden;position:relative;color:var(--zand);display:grid;align-content:end;padding:10% 8% 9%}
+.story9 .g{position:absolute;left:-10%;right:-10%;top:8%;height:16%}
+.story9 b{font-family:var(--kop);font-weight:400;font-size:clamp(17px,1.7vw,21px);line-height:1.05}
+.story9 small{font-size:11px;opacity:.8;margin-top:6px;display:block}
+.story9 .sk{position:absolute;left:50%;top:15%;width:40%;transform:translateX(-50%)}
+.story9 b,.story9 small{position:relative}
+.fly{width:62%;aspect-ratio:148/210;background:var(--kalk);box-shadow:0 18px 30px -16px rgba(58,42,35,.5);padding:8% 8% 6%;display:grid;grid-template-rows:auto 1fr auto;gap:6%;transform:rotate(3deg);overflow:hidden}
+.fly img.l{width:70%}
+.fly b{font-family:var(--kop);font-weight:400;font-size:clamp(17px,1.8vw,22px);line-height:1.05;align-self:end}
+.fly small{font-size:9px;color:var(--wal2)}
+.fly .btm{display:flex;justify-content:space-between;align-items:end}
+.wa{width:80%;border-radius:18px;background:#ECE5DD;padding:12px;display:grid;gap:8px;font-size:12.5px;box-shadow:0 18px 30px -16px rgba(58,42,35,.45)}
+.wa div{background:#fff;border-radius:10px 10px 10px 2px;padding:8px 10px;max-width:88%}
+.wa div.me{background:#D9FDD3;justify-self:end;border-radius:10px 10px 2px 10px}
+
+/* checklist */
+.chk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px;list-style:none;margin:0;padding:0}
+.chk li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;font-size:15.5px;padding:10px 0;border-bottom:1px solid var(--lijn)}
+.chk li::before{content:"";flex:none;width:22px;height:22px;border-radius:7px;border:2px solid var(--gr);margin-top:2px}
+@media (max-width:760px){.chk{grid-template-columns:minmax(0,1fr)}}
+
+.foot{border-top:1px solid var(--lijn);padding:40px 0 64px;font-size:15px;color:var(--wal2)}
+.foot .in{width:min(1240px,100% - 48px);margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+.skip{position:absolute;left:12px;top:-60px;z-index:40;background:var(--wal);color:var(--zand);padding:10px 16px;border-radius:999px;text-decoration:none}
+.skip:focus{top:12px}
+.mtoc{position:relative;display:none}
+.mtoc summary{list-style:none}.mtoc summary::-webkit-details-marker{display:none}
+.mtoc ol{position:absolute;right:0;top:52px;width:250px;max-height:70vh;overflow:auto;margin:0;padding:8px;list-style:none;background:#fff;border:1px solid var(--lijn);border-radius:16px;box-shadow:0 18px 40px -18px rgba(58,42,35,.5)}
+.mtoc a{display:block;padding:9px 12px;border-radius:10px;text-decoration:none;font-size:15px}
+.mtoc a:hover{background:var(--zand)}
+@media (max-width:1080px){.mtoc{display:block}}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);opacity:0;background:var(--wal);color:var(--zand);padding:10px 18px;border-radius:999px;font-size:15px;transition:opacity .2s,transform .2s;pointer-events:none;z-index:30}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+@media print{
+  @page{size:A4;margin:14mm}
+  body{background:#fff;font-size:11pt}
+  .top,.toc,.dl,.foot a,.toast{display:none!important}
+  .lay{display:block;width:auto}
+  .ch{break-before:page;padding:0;border:0}
+  .card,.vt,.wt,.st,figure,.sw,.pair{break-inside:avoid}
+  .cover{min-height:auto}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#start">Naar de inhoud</a>
+<header class="top"><div class="in">
+  <img src="assets/logos/vlag-logo.svg?v=4" alt="Geboortebord Nijmegen">
+  <span class="tt">Merkhandboek</span>
+  <span class="sp"><details class="mtoc"><summary class="btn">Inhoud</summary><ol></ol></details><button class="btn pr" type="button" onclick="print()">Bewaar als PDF</button><a class="btn or" href="#logo">Logo's<span class="lg"> downloaden</span></a></span>
+</div></header>
+
+<div class="lay">
+<nav class="toc" aria-label="Inhoud"><b>Inhoud</b><ol>
+  <li><a href="#waarom">Waarom we bestaan</a></li>
+  <li><a href="#kern">Merkkern</a></li>
+  <li><a href="#verhaal">Het verhaal</a></li>
+  <li><a href="#aanbod">Aanbod en gemak</a></li>
+  <li><a href="#prijzen">Prijzen</a></li>
+  <li><a href="#toon">Zo praten we</a></li>
+  <li><a href="#logo">Logo</a></li>
+  <li><a href="#kleur">Kleur</a></li>
+  <li><a href="#letters">Letters</a></li>
+  <li><a href="#illustratie">Illustratie</a></li>
+  <li><a href="#foto">Fotografie</a></li>
+  <li><a href="#instagram">Instagram</a></li>
+  <li><a href="#toepassingen">Toepassingen</a></li>
+  <li><a href="#klantreis">Klantreis en voorwaarden</a></li>
+  <li><a href="#beheer">Beheer en praktisch</a></li>
+  <li><a href="#check">Checklist</a></li>
+</ol></nav>
+
+<main id="start">
+<section class="cover" aria-labelledby="t-cover">
+  <div>
+    <p class="k">Merkhandboek · versie 1 · december 2026</p>
+    <h1 id="t-cover">Vier het <em>nieuwe leven</em>.</h1>
+    <p class="lead">Dit is het merkhandboek van Geboortebord Nijmegen. Het vertelt wie we zijn, waarom we doen wat we doen, hoe we praten en hoe we eruitzien. Zodat alles wat we maken, van een bord in de tuin tot een berichtje op Instagram, voelt als ons.</p>
+    <div class="meta"><span class="tag">Voor Hester en Nikki</span><span class="tag">En iedereen die met ons merk werkt</span></div>
+  </div>
+  <div class="art"><svg viewBox="-30 0 460 600" role="img" aria-label="Een uitgezaagde giraf op een wolk met de naam Luna, met een houten label met het logo"><g id="cov-bd"></g></svg></div>
+</section>
+<div class="how" style="margin-top:-24px;margin-bottom:64px">
+  <div><h3 class="h4">Hoe gebruik je dit?</h3><p class="muted">Lees hoofdstuk 1 tot 6 één keer helemaal: dat is het gevoel. Hoofdstuk 7 tot 16 zijn naslag. Pak ze erbij als je iets maakt, regelt of verstuurt.</p></div>
+  <div><h3 class="h4">Vast of voorstel?</h3><p class="muted">Wat vastligt staat er gewoon. Waar <span class="tag">voorstel</span> staat, hebben we iets bedacht dat jullie nog moeten goedkeuren.</p></div>
+  <div><h3 class="h4">Nu of later?</h3><p class="muted"><span class="tag nu">nu</span> is wat jullie vandaag al doen. <span class="tag later">later</span> is waar jullie naartoe groeien.</p></div>
+</div>
+
+<!-- 1 WAAROM -->
+<section class="ch" id="waarom" aria-labelledby="t1">
+  <header><h2 id="t1"><small>01</small>Waarom we bestaan</h2><p>We zijn niet begonnen vanuit een spreadsheet, maar vanuit een gevoel. Dat gevoel is het belangrijkste wat we hebben. Alles in dit boek is bedoeld om het te bewaren.</p></header>
+  <div class="quote"><p class="big">Een baby wordt geboren en <em>de hele buurt viert mee</em>.</p><p>Hester en Nikki maken geboorteborden met de hand, in Nijmegen. Omdat het zo mooi is als een straat weet dat er iemand nieuw is. Omdat een bord in de tuin een moment is waar mensen voor stilstaan, op de foto gaan en later nog over praten. En omdat het gewoon heel leuk werk is.</p></div>
+  <div class="g2 sub" style="margin-top:16px">
+    <div class="card k"><h3 class="h4">Wat we willen</h3><p>Dat ouders en hun vrienden zich geen zorgen hoeven te maken over het regelen, en alle aandacht kunnen geven aan het vieren. Wij maken het bord met de hand, zetten het op de paal en denken mee. Zij genieten.</p></div>
+    <div class="card k"><h3 class="h4">Wat we nu het belangrijkst vinden</h3><p>Dat mensen ons leren kennen. Dat ze zien dat we bestaan, dat ze onze borden in de stad tegenkomen en ons gaan volgen. Van daaruit breiden we ons aanbod stap voor stap uit. Bekendheid eerst, de rest volgt.</p></div>
+  </div>
+</section>
+
+<!-- 2 MERKKERN -->
+<section class="ch" id="kern" aria-labelledby="t2">
+  <header><h2 id="t2"><small>02</small>Merkkern</h2><p>Het fundament onder alles: wat we beloven, waar we voor staan en voor wie we het doen. Twijfel je ooit hoe iets moet? Begin hier.</p></header>
+  <div class="g3">
+    <div class="card"><span class="tag">Merkbelofte</span><p style="margin-top:12px;font-size:19px;line-height:1.45">Een handgemaakt bord in de tuin, zonder dat jullie iets hoeven te regelen.</p><p class="muted" style="margin-top:14px;font-size:14.5px">Pay-off, die bij het logo hoort:</p><p class="big" style="font-size:clamp(30px,3vw,38px)">Vier het nieuwe leven.</p></div>
+    <div class="card"><span class="tag">Missie</span><p style="margin-top:12px">Wij maken met de hand geboorteborden waar de hele buurt van meegeniet, en we maken het regelen zo makkelijk dat er tijd overblijft voor wat telt: de baby, het bezoek en het feest.</p></div>
+    <div class="card"><span class="tag">Stip op de horizon</span> <span class="tag">voorstel</span><p style="margin-top:12px">Over een paar jaar kent heel Nijmegen onze borden. Staat er ergens in de stad een geboortebord met vlaggetjes, dan weet iedereen van wie het is. En in honderden plakboeken zit een foto bij een bord van ons.</p><p class="muted" style="font-size:14px">Dit is voor intern gebruik; naar buiten vertellen we het verhaal.</p></div>
+  </div>
+
+  <div class="sub"><h3>Vijf kernwaarden</h3><p class="in">Deze vijf woorden zijn de toets voor elke beslissing: een nieuw bord, een post, een antwoord in de DM. Past het bij alle vijf? Dan is het goed.</p>
+  <div class="g2" id="waarden"></div></div>
+
+  <div class="sub g2">
+    <div><h3>Als ons merk een mens was</h3><p class="in" style="margin-bottom:16px">…dan was het de buurvrouw die als eerste aanbelt met beschuit met muisjes en een slinger. Hartelijk, een beetje uitbundig, handig, en altijd in voor een grapje over de Vierdaagse.</p>
+      <div class="card sl" aria-label="Merkpersoonlijkheid op vier schalen">
+        <div class="r"><span>Warm</span><span class="bar"><i style="left:10%"></i></span><span>Zakelijk</span></div>
+        <div class="r"><span>Speels</span><span class="bar"><i style="left:28%"></i></span><span>Serieus</span></div>
+        <div class="r"><span>Ambachtelijk</span><span class="bar"><i style="left:14%"></i></span><span>Strak</span></div>
+        <div class="r"><span>Nijmeegs</span><span class="bar"><i style="left:30%"></i></span><span>Algemeen</span></div>
+      </div></div>
+    <div><h3>Waarin we anders zijn</h3><p class="in" style="margin-bottom:16px">Geboorteborden huren kan op veel plekken. Dit is waarom mensen voor ons kiezen.</p>
+      <div class="card"><ul class="ls"><li><b>Eigen hand.</b> Onze borden maken we zelf, met de hand. Geen bekende tekenfiguren van een ander.</li><li><b>Een Nijmeegs hart.</b> Waalbrug, Stevenstoren, Vierdaagse-vlaggetjes: borden die alleen hier kunnen staan.</li><li><b>Persoonlijk contact.</b> Je appt met Hester of Nikki, niet met een klantenservice.</li><li><b>Alles al geregeld.</b> Bord op de paal, grondboor en hamer erbij. Ook als de vriendengroep het regelt.</li></ul></div></div>
+  </div>
+
+  <div class="sub"><h3>Positionering</h3>
+    <div class="card k"><p style="font-size:clamp(18px,1.8vw,21px);line-height:1.5">Voor <b>vrienden en families in Nijmegen en omgeving</b> die een geboorte groots en persoonlijk willen vieren, is Geboortebord Nijmegen <b>het handgemaakte geboortebord met een Nijmeegs hart</b>. Het staat al op de paal en is in een paar berichtjes geregeld. Anders dan standaard verhuurborden is elk bord met de hand door ons gemaakt, en denken we mee zoals een vriend dat doet.</p></div></div>
+
+  <div class="sub"><h3>Voor wie we het doen</h3><p class="in">Let op: wie het bord bestelt, is vaak niet wie het bord krijgt. Vriendengroepen en familie regelen het voor de ouders. Daarom praten we tegen allebei.</p>
+  <div class="g2 who">
+    <div class="card"><h3 class="h4">De vriendengroep</h3><dl><dt>Wie</dt><dd>Vrienden of collega's met een appgroep, die iets leuks willen regelen.</dd><dt>Wil</dt><dd>Snel, makkelijk, persoonlijk. Iets wat de ouders echt raakt.</dd><dt>Zorg</dt><dd>Wie regelt het, wie betaalt, wie zet het neer, en wanneer?</dd><dt>Wij doen</dt><dd>Eén aanspreekpunt, alles geregeld, makkelijk samen betalen.</dd></dl></div>
+    <div class="card"><h3 class="h4">De (aanstaande) ouders</h3><dl><dt>Wie</dt><dd>Stellen in Nijmegen en omgeving, net bevallen of bijna.</dd><dt>Wil</dt><dd>Het moment vieren zonder er werk aan te hebben.</dd><dt>Zorg</dt><dd>Weinig slaap, weinig tijd, past het bij onze stijl?</dd><dt>Wij doen</dt><dd>Een mooi bord dat bij ze past, op tijd in de tuin.</dd></dl></div>
+    <div class="card"><h3 class="h4">Opa's, oma's en familie</h3><dl><dt>Wie</dt><dd>Trotse familie die iets bijzonders wil geven.</dd><dt>Wil</dt><dd>Iets persoonlijks met een verhaal.</dd><dt>Zorg</dt><dd>Hoe werkt dat met online bestellen?</dd><dt>Wij doen</dt><dd>Gewoon even bellen of appen mag altijd.</dd></dl></div>
+    <div class="card"><h3 class="h4">Later: eigen bord <span class="tag later">later</span></h3><dl><dt>Wie</dt><dd>Mensen die een bord willen kopen of samen met ons een ontwerp maken.</dd><dt>Wil</dt><dd>Een uniek bord om te houden.</dd><dt>Zorg</dt><dd>Wat kost het en hoe lang duurt het?</dd><dt>Wij doen</dt><dd>Samen schetsen, maken en afleveren.</dd></dl></div>
+  </div></div>
+</section>
+
+<!-- 3 VERHAAL -->
+<section class="ch" id="verhaal" aria-labelledby="t3">
+  <header><h2 id="t3"><small>03</small>Het verhaal van een bord</h2><p>Ons sterkste verhaal is dat van het bord zelf. Het begint bij een geboorte en eindigt in een plakboek. Dit verhaal is de ruggengraat van onze website, onze Instagram en de kaartjes bij het bord.</p></header>
+  <div class="story" id="story"></div>
+  <div class="card k sub" style="margin-top:20px"><h3 class="h4">Zo gebruik je het verhaal</h3><ul class="ls"><li>Elke scène is een Instagram-post of -reel op zich, en samen een vaste reeks. Plaats ze in een highlight "Het verhaal".</li><li>Vertel het altijd vanuit de mensen, niet vanuit het bord: "de buurt weet het al" in plaats van "ons bord is goed zichtbaar".</li><li>Voor scène 3 tot 6 leveren klanten de foto's. Vraag erom bij elk bord (zie hoofdstuk 11).</li></ul></div>
+</section>
+
+<!-- 4 AANBOD -->
+<section class="ch off" id="aanbod" aria-labelledby="t4">
+  <header><h2 id="t4"><small>04</small>Aanbod en gemak</h2><p>Wat we doen, en vooral hoe makkelijk we het maken. Gemak is geen bijzaak: het is een van onze vijf kernwaarden.</p></header>
+  <div class="g3">
+    <div class="card"><h3 class="h4">Huren <span class="tag nu">nu</span></h3><p>Onze belangrijkste dienst. Een handgemaakt bord met naam en datum, een paar weken in de tuin. Voordelig en zonder zorgen.</p><p class="muted" style="font-size:14px">Zeg: "Huur een bord", niet "verhuurartikel".</p></div>
+    <div class="card"><h3 class="h4">Op maat <span class="tag later">op verzoek</span></h3><p>Een eigen ontwerp? We denken mee, schetsen samen en maken het. Het bord kan daarna ook gekocht worden.</p><p class="muted" style="font-size:14px">Zeg: "Samen een bord bedenken." Zie de stappen hieronder.</p></div>
+    <div class="card"><h3 class="h4">Nijmeegse borden <span class="tag nu">nu</span></h3><p>Borden met een Nijmeegs tintje, zoals de Waalbrug, de Stevenstoren of een beer in rood-groen-zwart streepjesshirt. Op verzoek bedenken we er meer.</p><p class="muted" style="font-size:14px">Behalve Vitesse. Tenzij er heel veel geld tegenover staat.</p></div>
+  </div>
+
+  <div class="sub"><h3>Samen een bord bedenken <span class="tag">voorstel</span></h3><p class="in">Zo verloopt maatwerk. Vul de puntjes in zodra jullie het weten, en noem ze altijd vooraf.</p>
+  <div class="g3">
+    <div class="card"><h3 class="h4" style="font-family:var(--kop);font-weight:400;font-size:24px">1. Kennismaken</h3><p>Een appje of belletje: voor wie, welk figuur, welke sfeer, wanneer moet het staan.</p></div>
+    <div class="card"><h3 class="h4" style="font-family:var(--kop);font-weight:400;font-size:24px">2. Schets ter goedkeuring</h3><p>Wij sturen een schets met prijs en levertijd. Pas na een akkoord en een aanbetaling van € … beginnen we.</p></div>
+    <div class="card"><h3 class="h4" style="font-family:var(--kop);font-weight:400;font-size:24px">3. Maken en leveren</h3><p>Doorlooptijd ongeveer … weken. Het ontwerp blijft van ons; het bord is van jullie.</p></div>
+  </div></div>
+  <div class="sub"><h3>Nijmeegse borden</h3><p class="in">Lokale trots met een knipoog. We gebruiken de <b>kleuren en vormen</b> van de stad, nooit de officiële logo's van een ander.</p>
+  <div class="nm" id="nijmeegs"></div>
+  <div class="wn" style="margin-top:14px"><div class="w"><b>Wel</b>Rood-groen-zwarte strepen, de boog van de Waalbrug, de toren van de Stevenskerk, vlaggetjes en gladiolen.</div><div class="n"><b>Niet</b>Het NEC-clublogo, het Vierdaagse-logo of -kruis, of andere beeldmerken zonder schriftelijke toestemming. Ook niet het woord "Vierdaagse" in productnamen of advertenties. En geen Vitesse.</div></div></div>
+
+  <div class="sub"><h3>Wij regelen het, jullie vieren het</h3><p class="in">Dit zijn onze gemakbeloftes. Noem ze vaak: op de website, in de DM en op Instagram.</p>
+  <div class="ease" id="ease"></div>
+  <div class="card k" style="margin-top:16px"><h3 class="h4">Tip voor de praktijk</h3><p>Minstens één andere verhuurder verbiedt slaan met een hamer, omdat de paal daarvan kapotgaat. Test met jullie eigen palen hoeveel ze kunnen hebben. Een rubberen hamer, een beschermkapje op de paal en eerst voorboren helpen. Leg op het kaartje bij het bord in drie stappen uit hoe je het plaatst.</p><p class="src">Bron: advertentie van De Leukste Feestborden op Marktplaats, geraadpleegd december 2026.</p></div></div>
+
+  <div class="sub"><h3>De vriendengroep-service</h3><p class="in">Geboorteborden worden vaak door vrienden geregeld, in de drukte van alledag. Dit maken we voor hen zo makkelijk mogelijk.</p>
+  <div class="g3">
+    <div class="card"><h3 class="h4" style="font-family:var(--kop);font-weight:400;font-size:24px">1. Eén appje</h3><p>Eén iemand uit de groep stuurt ons de naam, de datum en het adres. Meer hoeft niet.</p></div>
+    <div class="card"><h3 class="h4" style="font-family:var(--kop);font-weight:400;font-size:24px">2. Wij maken het</h3><p>Wij schilderen de naam. We sturen een foto van het bord ter goedkeuring, die je meteen in de groep kunt delen.</p></div>
+    <div class="card"><h3 class="h4" style="font-family:var(--kop);font-weight:400;font-size:24px">3. Samen betalen</h3><p>Eén betaalverzoek dat je makkelijk in de groep kunt doorsturen. Daarna staat het bord bij de ouders in de tuin.</p></div>
+  </div></div>
+</section>
+
+<!-- 5 PRIJZEN -->
+<section class="ch" id="prijzen" aria-labelledby="t5">
+  <header><h2 id="t5"><small>05</small>Prijzen: wel of niet noemen?</h2><p>Jullie vroegen of je al prijzen moet noemen. Kort antwoord: op Instagram nog niet. Op de website wel, zodra je een vaste huurprijs hebt. Hieronder staat waarom, en hoe.</p></header>
+  <div class="g2">
+    <div class="card"><h3 class="h4">Nu: zonder prijs, met een uitnodiging <span class="tag nu">nu</span></h3><p>In deze fase draait alles om bekendheid. Een prijs in een post leidt de aandacht af van het gevoel. Sluit posts af met een uitnodiging: "Benieuwd wat het kost? Stuur ons een berichtje."</p><p>Krijg je een vraag in de DM, noem dan wel meteen een duidelijke prijs. Mensen haken af als ze moeten wachten. Hebben jullie nog geen vaste prijs? Kies dan een introductieprijs (zie de rekenhulp hieronder) en gebruik die voor iedereen.</p></div>
+    <div class="card"><h3 class="h4">Straks: een vanaf-prijs op de website <span class="tag later">later</span></h3><p>Zodra jullie een vaste huurprijs hebben, zet die op de website als "vanaf € … voor … weken". Dat geeft vertrouwen en scheelt vragen. Maatwerk mag "op aanvraag" blijven.</p><p>Een prijs voor consumenten is altijd de eindprijs: inclusief eventuele btw en inclusief kosten die altijd gelden. Een optie, zoals bezorgen, mag apart, maar noem dan wel wat het kost. Borg noem je los. Vraag de boekhouder of jullie btw rekenen of de kleineondernemersregeling gebruiken.</p></div>
+  </div>
+  <div class="sub"><h3>Rekenhulp voor een introductieprijs <span class="tag">voorstel</span></h3><p class="in">Een eerste prijs hoeft niet perfect te zijn. Reken hem zo uit, gebruik hem drie maanden en kijk dan opnieuw.</p>
+  <div class="card k"><ol class="ls" style="padding-left:1.3em"><li><b>Wat kost één bord?</b> Hout, verf, paal en label, plus jullie uren maal een uurloon. Deel dat door het aantal keer dat je het bord verwacht te verhuren.</li><li><b>Wat kost één verhuur?</b> Naam schilderen en weer verwijderen, brengen en ophalen, schoonmaken.</li><li><b>Tel die twee op</b> en rond af naar een vriendelijk bedrag voor een vaste periode, bijvoorbeeld twee weken.</li><li><b>Zo noem je hem:</b> "Introductieprijs € … voor 2 weken, inclusief grondboor en hamer. Borg € …"</li></ol></div></div>
+  <div class="sub"><h3>Wat anderen vragen</h3><p class="in">Ter oriëntatie: dit vroegen enkele aanbieders van huurborden op Marktplaats (geraadpleegd 14 december 2026). Dat zijn meestal standaardborden en vaak particulieren. Handgemaakt, persoonlijk en met service mag meer kosten. Kies jullie prijs op basis van jullie eigen kosten en tijd.</p>
+  <div class="scroll"><table class="tbl">
+    <thead><tr><th>Wat</th><th>Gezien</th><th>Wat het zegt</th></tr></thead>
+    <tbody>
+      <tr><td>Huur per week</td><td>ongeveer € 6 tot € 15</td><td>Standaardborden zijn goedkoop. Concurreer niet op prijs, maar op hand, verhaal en gemak.</td></tr>
+      <tr><td>Pakketprijs</td><td>bijvoorbeeld € 20 voor twee weken, € 36,50 voor drie weken</td><td>Een vaste periode (2 tot 3 weken) is overzichtelijker dan per dag.</td></tr>
+      <tr><td>Borg</td><td>€ 10 tot € 50</td><td>Gebruikelijk. Noem het meteen, dan voelt het niet als een verrassing.</td></tr>
+      <tr><td>Bezorgen</td><td>vanaf ongeveer € 6</td><td>Past bij jullie plan: eerst bezorgen als investering, later tegen betaling.</td></tr>
+      <tr><td>Grondboor</td><td>soms € 5 extra</td><td>Bij jullie zitten grondboor en hamer erbij. Noem dat als voordeel.</td></tr>
+    </tbody></table></div>
+  <p class="src">Bronnen: <a href="https://www.marktplaats.nl/l/kinderen-en-baby-s/kraamcadeaus-en-geboorteborden/">Marktplaats, categorie geboorteborden</a> (losse advertenties, prijzen veranderen); <a href="https://www.acm.nl/nl/verkoop-aan-consumenten/consumenten-informeren/prijzen-vermelden">ACM over prijzen vermelden</a>; <a href="https://ondernemersplein.overheid.nl/wetten-en-regels/prijs-vermelden-op-een-product/">Ondernemersplein</a>. Dit is een momentopname, geen juridisch of financieel advies. Doe zelf ook een check: zoek op "geboortebord huren Nijmegen" en noteer vijf prijzen met datum.</p></div>
+</section>
+
+<!-- 6 TOON -->
+<section class="ch" id="toon" aria-labelledby="t6">
+  <header><h2 id="t6"><small>06</small>Zo praten we</h2><p>We schrijven zoals we praten: als Hester en Nikki, tegen mensen die we graag mogen. Warm, vrolijk, kort en duidelijk.</p></header>
+  <div class="g2" id="toonregels"></div>
+  <div class="sub"><h3>Woorden</h3>
+  <div class="words"><div class="card w"><h3 class="h4">Zeg wel</h3><ul><li>wij en jullie</li><li>je</li><li>bord, geboortebord</li><li>met de hand gemaakt</li><li>hier in Nijmegen</li><li>vieren</li><li>regelen</li><li>de buurt</li><li>welkom!</li><li>gefeliciteerd</li></ul></div>
+  <div class="card n"><h3 class="h4">Zeg niet</h3><ul><li>u</li><li>geachte klant</li><li>product</li><li>artikel</li><li>bestelling plaatsen</li><li>goedkoop</li><li>actie!!!</li><li>massaal</li><li>uiteraard</li><li>niet mogelijk</li></ul></div></div>
+  <p class="muted" style="margin-top:14px;font-size:15px">Emoji: hooguit twee per bericht, en het liefst die van onze kleuren: 🎉 🧡 💚. Uitroeptekens: één is feestelijk, drie is schreeuwen.</p></div>
+  <div class="sub"><h3>Voorbeelden</h3>
+  <div class="say">
+    <div class="ex"><span class="lbl">Instagram-bio</span><div class="bubble">Handgemaakte geboorteborden uit Nijmegen 🎉<br>Huren · op de paal · grondboor erbij<br>Vier het nieuwe leven! Stuur ons een berichtje 👇</div></div>
+    <div class="ex"><span class="lbl">Post: op locatie</span><div class="bubble">Welkom, Luna! 🧡 Sinds vrijdag staat dit bord in Nijmegen-Oost en volgens de buren weet de hele straat het al. Gefeliciteerd, papa en mama!<br><span class="muted">#geboortebordnijmegen #nijmegen</span></div></div>
+    <div class="ex"><span class="lbl">Antwoord in de DM</span><div class="bubble">Hoi Sanne! Wat leuk dat jullie iets regelen voor Femke en Tom 🎉 Stuur ons de naam, de geboortedatum en wanneer het bord er moet staan, dan spreken we samen af hoe het bij jullie komt. Grondboor en hamer zitten erbij.</div><div class="bubble me">Top, dank jullie wel!! Ze gaan dit zo leuk vinden</div></div>
+    <div class="ex"><span class="lbl">Kaartje bij het bord</span><div class="bubble">Gefeliciteerd! Dit bord is met de hand gemaakt in Nijmegen. Maak een foto, plak hem in het plakboek en tag ons: we vinden het prachtig om te zien waar onze borden staan. Liefs, Hester &amp; Nikki</div></div>
+    <div class="ex"><span class="lbl">Als iets niet kan</span><div class="bubble">Wat balen, die week zijn al onze giraffen de deur uit. Zullen we een olifant schilderen? Of we zetten jullie bovenaan de lijst voor de week erna.</div></div>
+    <div class="ex"><span class="lbl">Bedankje na afloop</span><div class="bubble">Het bord is weer veilig terug bij ons. Dank jullie wel dat we erbij mochten zijn! Nog een foto voor het plakboek gemaakt? Stuur hem gerust, dan bewaren wij hem ook.</div></div>
+  </div></div>
+</section>
+
+<!-- 7 LOGO -->
+<section class="ch" id="logo" aria-labelledby="t7">
+  <header><h2 id="t7"><small>07</small>Logo</h2><p>Ons logo is "Vlag uit": de Waalbrug vol vlaggetjes in de kleuren van de Vierdaagse. Feest, Nijmegen en trots in één beeld. Download hier alle versies.</p></header>
+  <div class="ver">
+    <article class="vt wide"><div class="vis"><img class="L" data-v="logo" alt="Het logo, liggend"></div><div class="meta"><b>Liggend<span>De standaard. Gebruik deze waar het kan.</span></b><button class="dl" data-dl="logo" data-f="svg" aria-label="Liggend logo als SVG downloaden">SVG</button><button class="dl" data-dl="logo" data-f="png" aria-label="Liggend logo als PNG downloaden">PNG</button></div></article>
+    <article class="vt"><div class="vis"><img class="L" data-v="icoon" alt="Het beeldmerk"></div><div class="meta"><b>Beeldmerk<span>Voor vierkante plekken.</span></b><button class="dl" data-dl="icoon" data-f="svg" aria-label="Beeldmerk als SVG downloaden">SVG</button><button class="dl" data-dl="icoon" data-f="png" aria-label="Beeldmerk als PNG downloaden">PNG</button></div></article>
+    <article class="vt dk"><div class="vis"><img class="L" data-v="neg" alt="Het logo in negatief"></div><div class="meta"><b>Negatief<span>Op walnoot en donkere foto's.</span></b><button class="dl" data-dl="neg" data-f="svg" aria-label="Negatief logo als SVG downloaden">SVG</button><button class="dl" data-dl="neg" data-f="png" aria-label="Negatief logo als PNG downloaden">PNG</button></div></article>
+    <article class="vt"><div class="vis"><img class="L" data-v="mono" alt="Het logo in één kleur"></div><div class="meta"><b>Eén kleur<span>Stempel, gravure, brandmerk in hout.</span></b><button class="dl" data-dl="mono" data-f="svg" aria-label="Logo in één kleur als SVG downloaden">SVG</button><button class="dl" data-dl="mono" data-f="png" aria-label="Logo in één kleur als PNG downloaden">PNG</button></div></article>
+    <article class="vt"><div class="vis"><img class="L" data-v="klein" alt="Het logo op klein formaat"></div><div class="meta"><b>Klein formaat<span>Profielfoto, favicon, sticker.</span></b><button class="dl" data-dl="klein" data-f="svg" aria-label="Klein logo als SVG downloaden">SVG</button><button class="dl" data-dl="klein" data-f="png" aria-label="Klein logo als PNG downloaden">PNG</button></div></article>
+  </div>
+  <div class="sub g2">
+    <div class="card"><div class="cs"><div class="frame"><em class="t">x</em><em class="l">x</em><img class="L" data-v="logo" alt="Het logo met vrije ruimte eromheen"></div></div><h3 class="h4" style="margin-top:16px">Vrije ruimte <span class="tag">voorstel</span></h3><p class="muted">Rondom het logo blijft minstens <b>x</b> vrij: een kwart van de hoogte van het logo. Daarbinnen geen tekst, randen of andere beelden.</p></div>
+    <div class="card"><ul class="mins">
+      <li><div class="s"><img class="L" data-v="logo" alt="" style="width:80px"></div><div><b>Logo liggend</b><span>Vanaf 120 px breed op een scherm, 30 mm in druk.</span></div></li>
+      <li><div class="s"><img class="L" data-v="icoon" alt="" style="width:40px"></div><div><b>Beeldmerk</b><span>Vanaf 40 px, 12 mm in druk.</span></div></li>
+      <li><div class="s"><img class="L" data-v="klein" alt="" style="width:24px"></div><div><b>Klein formaat</b><span>Daaronder: favicon, sticker of stempel, vanaf 16 px.</span></div></li>
+    </ul><h3 class="h4" style="margin-top:16px">Minimale grootte <span class="tag">voorstel</span></h3><p class="muted">Kleiner dan dit? Pak de volgende versie in het rijtje. Laat de drukker de maten voor drukwerk bevestigen.</p></div>
+  </div>
+  <div class="sub"><h3>Zo wel, zo niet</h3>
+  <div class="dd">
+    <figure class="wt"><div class="vis"><img class="L" data-v="logo" alt=""></div><figcaption class="lb"><i aria-hidden="true">✓</i><div>Op zand, kalk of wit<span>De eerste keus.</span></div></figcaption></figure>
+    <figure class="wt dk"><div class="vis"><img class="L" data-v="neg" alt=""></div><figcaption class="lb"><i aria-hidden="true">✓</i><div>Negatief op walnoot<span>Of op een rustige, donkere foto.</span></div></figcaption></figure>
+    <figure class="wt no x-str"><div class="vis"><img class="L" data-v="logo" alt=""></div><figcaption class="lb"><i aria-hidden="true">✕</i><div>Niet uitrekken<span>Altijd in de eigen verhouding.</span></div></figcaption></figure>
+    <figure class="wt no x-rot"><div class="vis"><img class="L" data-v="logo" alt=""></div><figcaption class="lb"><i aria-hidden="true">✕</i><div>Niet draaien<span>Recht is herkenbaar.</span></div></figcaption></figure>
+    <figure class="wt no x-kl"><div class="vis"><img class="L" data-v="logo" alt=""></div><figcaption class="lb"><i aria-hidden="true">✕</i><div>Geen andere vlaggetjeskleuren<span>Het logo blijft oranje en groen.</span></div></figcaption></figure>
+    <figure class="wt no x-pho"><div class="vis"><img class="L" data-v="logo" alt=""></div><figcaption class="lb"><i aria-hidden="true">✕</i><div>Niet los op een drukke foto<span>Zet het op een vlak of gebruik de sticker.</span></div></figcaption></figure>
+  </div></div>
+</section>
+
+<!-- 8 KLEUR -->
+<section class="ch" id="kleur" aria-labelledby="t8">
+  <header><h2 id="t8"><small>08</small>Kleur</h2><p>Warme basis, feestelijke accenten. Zand en walnoot zijn het hout; oranje en groen zijn de vlaggetjes, geïnspireerd op de kleuren van de Vierdaagse. Klik of tik op een kleur om de code te kopiëren.</p></header>
+  <div class="kl" id="kleuren"></div>
+  <div class="sub"><h3>Verhouding</h3><p class="in">Veel rust, een beetje feest. Gebruik de accenten zuinig, dan vallen ze op.</p>
+  <div class="verh" aria-hidden="true"><span style="--c:#F5EDE0;flex:50"></span><span style="--c:#FBF7F0;flex:15"></span><span style="--c:#3A2A23;flex:20"></span><span style="--c:#EF7D2D;flex:9"></span><span style="--c:#2E8550;flex:6"></span></div>
+  <div class="vlab"><span>Zand en kalk: ongeveer 65%</span><span>Walnoot 20%</span><span>Oranje en groen samen 15%</span></div></div>
+  <div class="sub"><h3>Leesbaarheid</h3><p class="in">Oranje is een feestkleur, geen tekstkleur. Kleine tekst is altijd walnoot of wit.</p>
+  <div class="pairs">
+    <div class="pair" style="background:#F5EDE0;color:#3A2A23"><b>Walnoot op zand</b><small>Contrast 11,8 : 1. Voor alle tekst.</small></div>
+    <div class="pair" style="background:#EF7D2D;color:#3A2A23"><b>Walnoot op oranje</b><small>Contrast 5,0 : 1. Voor knoppen en stickers.</small></div>
+    <div class="pair" style="background:#2E8550;color:#FFFFFF"><b>Wit op groen</b><small>Contrast 4,6 : 1. Voor labels en banners.</small></div>
+    <div class="pair" style="background:#3A2A23;color:#F5EDE0"><b>Zand op walnoot</b><small>Contrast 11,8 : 1. Voor donkere vlakken.</small></div>
+    <div class="pair" style="background:#F5EDE0;color:#EF7D2D;font-size:15px"><b>✕ Oranje tekst op zand</b><small style="color:#3A2A23">Contrast 2,4 : 1. Alleen voor grote koppen of versiering.</small></div>
+    <div class="pair" style="background:#EF7D2D;color:#fff"><b>✕ Wit op oranje</b><small>Contrast 2,8 : 1. Te zwak voor tekst.</small></div>
+  </div></div>
+  <div class="sub"><h3>Drukwerk en verf</h3><p class="in">Op papier en op hout zien kleuren er anders uit dan op een scherm. Leg daarom één keer vast welke kleur "echt" is.</p>
+  <div class="g2">
+    <div class="card"><h3 class="h4">Drukwerk aanleveren</h3><ul class="ls"><li>PDF, 300 dpi, 3 mm afloop rondom, snijtekens aan</li><li>Lettertypes ingesloten of omgezet naar lettercontouren</li><li>CMYK-waarden hierboven zijn een omrekening. Vraag de drukker om een proefdruk en noteer de definitieve waarden</li><li>Ongecoat papier past bij het handgemaakte gevoel</li></ul></div>
+    <div class="card"><h3 class="h4">Verfkleuren op de borden <span class="tag">in te vullen</span></h3><div class="scroll" style="border:0"><table class="tbl"><thead><tr><th>Merkkleur</th><th>Verf (merk en code)</th></tr></thead><tbody><tr><td>Walnoot</td><td>…</td></tr><tr><td>Vlaggetjesoranje</td><td>…</td></tr><tr><td>Vlaggetjesgroen</td><td>…</td></tr><tr><td>Kalk</td><td>…</td></tr></tbody></table></div><p class="muted" style="font-size:14px;margin-top:8px">Schilder een proefplankje per kleur en bewaar het in de werkplaats.</p></div>
+  </div></div>
+  <div class="sub"><h3>Extra kleuren voor illustraties</h3><p class="in">Alleen in tekeningen en op borden, nooit voor tekst of knoppen. Zo blijven de figuren levendig zonder dat het merk uit elkaar valt.</p>
+  <div class="ill"><span><i style="--c:#C9A27A"></i>Hout #C9A27A</span><span><i style="--c:#CFDDE3"></i>Lucht #CFDDE3</span><span><i style="--c:#8FA57E"></i>Gras #8FA57E</span><span><i style="--c:#F2B8C2"></i>Blos #F2B8C2</span><span><i style="--c:#E9A93A"></i>Oker #E9A93A</span><span><i style="--c:#C0392B"></i>NEC-rood #C0392B</span></div></div>
+</section>
+
+<!-- 9 LETTERS -->
+<section class="ch" id="letters" aria-labelledby="t9">
+  <header><h2 id="t9"><small>09</small>Letters</h2><p>Twee letters, meer niet. Mansalva voelt als met de kwast geschreven en hoort bij het logo. DM Sans is rustig en goed leesbaar. Beide zijn gratis via Google Fonts.</p></header>
+  <div class="g2">
+    <div class="card spec"><span class="nm2">Kopletter · Mansalva</span><span class="aa m">Aa</span><span class="abc m">ABCDEFGHIJKLM abcdefghijklm 0123456789</span><ul class="ls"><li>Koppen, korte uitroepen, namen in illustraties</li><li>Hooguit acht woorden; nooit lopende tekst</li><li>Nooit in hoofdletters of vet</li></ul></div>
+    <div class="card spec"><span class="nm2">Tekstletter · DM Sans</span><span class="aa">Aa</span><span class="abc">ABCDEFGHIJKLM abcdefghijklm 0123456789</span><ul class="ls"><li>Lopende tekst, prijzen, uitleg, knoppen</li><li>Regular voor tekst, Medium voor nadruk, Bold voor kleine kopjes</li><li>Valt terug op de systeemletter als hij niet laadt</li></ul></div>
+  </div>
+  <div class="sub"><h3>Opbouw</h3>
+  <div class="card scale">
+    <div class="r"><span>Kop · Mansalva 56 px</span><p style="font-family:var(--kop);font-size:clamp(36px,4.6vw,56px);line-height:1.05">Welkom Luna!</p></div>
+    <div class="r"><span>Tussenkop · Mansalva 32 px</span><p style="font-family:var(--kop);font-size:32px;line-height:1.1">De buurt weet het al</p></div>
+    <div class="r"><span>Inleiding · DM Sans 20 px</span><p style="font-size:20px">Kies een figuur, een naam en een datum. Wij doen de rest.</p></div>
+    <div class="r"><span>Tekst · DM Sans 17 px</span><p>Elk bord maken we met de hand, hier in Nijmegen. Het staat al op de paal, en een grondboor en hamer krijg je erbij.</p></div>
+    <div class="r"><span>Klein · DM Sans 14 px</span><p style="font-size:14px;color:var(--wal2)">Prijzen zijn eindprijzen. Borg wordt apart vermeld.</p></div>
+  </div></div>
+  <div class="card k sub" style="margin-top:16px"><h3 class="h4">En op de echte borden?</h3><p>Namen op de borden schilderen we met de hand. Dat is geen lettertype, en dat hoort ook zo: elk bord is net een beetje anders. Gebruik Mansalva alleen als voorbeeld of in illustraties.</p></div>
+</section>
+
+<!-- 10 ILLUSTRATIE -->
+<section class="ch" id="illustratie" aria-labelledby="t10">
+  <header><h2 id="t10"><small>10</small>Illustratie</h2><p>Onze tekeningen zien eruit als uitgezaagde houten borden: platte kleuren, ronde vormen, een naambord en een paal in de grond. Zo horen tekening en echt bord bij elkaar.</p></header>
+  <div class="anat card"><svg viewBox="-60 -10 520 590" role="img" aria-label="Een uitgezaagde olifant op een hart met uitleg"><g id="anat-bd"></g>
+    <g font-family="DM Sans,sans-serif" font-size="15" font-weight="700" fill="#B4531A"><circle cx="70" cy="90" r="14" fill="#EF7D2D"/><text x="70" y="95" text-anchor="middle" fill="#3A2A23">1</text><circle cx="370" cy="150" r="14" fill="#EF7D2D"/><text x="370" y="155" text-anchor="middle" fill="#3A2A23">2</text><circle cx="20" cy="400" r="14" fill="#EF7D2D"/><text x="20" y="405" text-anchor="middle" fill="#3A2A23">3</text><circle cx="400" cy="470" r="14" fill="#EF7D2D"/><text x="400" y="475" text-anchor="middle" fill="#3A2A23">4</text><circle cx="140" cy="520" r="14" fill="#EF7D2D"/><text x="140" y="525" text-anchor="middle" fill="#3A2A23">5</text></g></svg>
+    <ol><li><b>Ronde, vriendelijke vormen.</b> Een dier met grote ogen dat de kijker aankijkt en lacht. Geen scherpe hoeken.</li><li><b>Platte kleuren.</b> Geen omlijning, geen verloop, geen schaduw op het figuur. Alleen kleuren uit hoofdstuk 8.</li><li><b>Een naambord.</b> Een wolk, hart, ster, ovaal, huisje of regenboog in kalk, met de naam erop. Zoals op het echte bord.</li><li><b>Een label met het logo.</b> Elk bord heeft het houten label met ons beeldmerk.</li><li><b>Op de paal.</b> Elk figuur staat op een paal in de grond, met een zachte schaduw. Nooit zwevend.</li></ol>
+  </div>
+  <div class="card k" style="margin-top:16px;border-color:#F3C9A6;background:#FFF4EA"><h3 class="h4">Eerst de echte borden <span class="tag">voorwaarde</span></h3><p>Deze tekenstijl is een eerste aanzet. Leg hem naast foto's van drie tot vijf echte borden van Hester en Nikki, en pas de tekeningen aan waar ze afwijken: de vormen, de kleuren, de verfstreek. De regel is: een tekening is altijd een vereenvoudiging van een bestaand bord. Dan vormen tekening en foto vanzelf één geheel.</p></div>
+  <div class="sub"><h3>Onze figuren</h3><p class="in">Vriendelijke dieren met grote ogen en ronde vormen. Ze kijken de kijker aan en lachen. Nieuwe figuren tekenen we in dezelfde stijl.</p>
+  <div class="figs" id="figs"></div></div>
+  <div class="sub g2">
+    <div class="card"><h3 class="h4">Zo wel</h3><ul class="ls"><li>Eigen figuren, afgeleid van onze echte borden</li><li>Nijmeegse vormen en kleuren met een knipoog</li><li>Een naam en datum zoals op het echte bord</li><li>Dezelfde figuren als op de echte borden, zodat tekening en foto samen één verhaal vertellen</li></ul></div>
+    <div class="card"><h3 class="h4">Zo niet</h3><ul class="ls"><li>Bekende tekenfiguren van een ander, zoals konijntjes, beertjes of hondjes uit boeken en tv. Die zijn niet van ons en juridisch riskant.</li><li>Clip-art, stockillustraties of AI-plaatjes in een andere stijl</li><li>3D, glans of verlopen</li><li>Enge of sarcastische figuren</li></ul></div>
+  </div>
+</section>
+
+<!-- 11 FOTO -->
+<section class="ch" id="foto" aria-labelledby="t11">
+  <header><h2 id="t11"><small>11</small>Fotografie</h2><p>Straks willen jullie laten zien waar de borden hebben gestaan. Echte foto's en onze tekeningen moeten dan één geheel vormen. Dat lukt met vaste regels en een vast kader: het plakboek. De vakjes hieronder zijn opnamevoorbeelden, geen echte foto's.</p></header>
+  <div class="g4">
+    <figure class="ph"><div class="p" style="--bg:#EFE6D8"><svg viewBox="0 0 400 500" aria-hidden="true"><use href="#guide"/><rect x="40" y="300" width="320" height="200" fill="#A9BC97" opacity=".5"/><rect x="230" y="120" width="140" height="180" fill="#C9A27A" opacity=".45"/><g transform="translate(70 150) scale(.42)"><use href="#mini-bord"/></g></svg><span class="ph-l">Opname 1 · Op locatie</span></div><figcaption><b>Het bord in de tuin</b>Bord op een derde van het beeld, op ooghoogte. Een stukje tuin of heg; geen gevel met huisnummer.</figcaption></figure>
+    <figure class="ph"><div class="p" style="--bg:#EFE6D8"><svg viewBox="0 0 400 500" aria-hidden="true"><use href="#guide"/><rect x="0" y="330" width="400" height="170" fill="#C9A27A" opacity=".55"/><rect x="70" y="200" width="260" height="140" rx="8" fill="#FBF7F0" stroke="#3A2A23" stroke-width="6"/><g transform="translate(250 150) rotate(30)"><rect x="-8" y="0" width="16" height="110" rx="5" fill="#C9A27A"/><rect x="-11" y="-28" width="22" height="32" rx="5" fill="#EF7D2D"/></g><path d="M300 330c20-30 60-30 80 0" fill="#F2B8C2" opacity=".8"/></svg><span class="ph-l">Opname 2 · Maken</span></div><figcaption><b>Met de hand</b>Van dichtbij: een hand met kwast die de naam schildert. Zaagsel en verfpotjes mogen in beeld.</figcaption></figure>
+    <figure class="ph"><div class="p" style="--bg:#EFE6D8"><svg viewBox="0 0 400 500" aria-hidden="true"><use href="#guide"/><rect x="0" y="330" width="400" height="170" fill="#A9BC97" opacity=".5"/><g transform="translate(150 140) scale(.38)"><use href="#mini-bord"/></g><path d="M40 500V360c0-40 30-60 60-60s60 20 60 60v140" fill="#3A2A23" opacity=".55"/></svg><span class="ph-l">Opname 3 · Bezoek</span></div><figcaption><b>Mensen bij het bord</b>Van achteren of van opzij, of alleen een hand die naar het bord wijst. Herkenbaar alleen met toestemming.</figcaption></figure>
+    <figure class="ph"><div class="p" style="--bg:#EFE6D8"><svg viewBox="0 0 400 500" aria-hidden="true"><use href="#guide"/><rect x="0" y="330" width="400" height="170" fill="#8FB1BD" opacity=".5"/><path d="M-10 330Q200 120 410 330" stroke="#3A2A23" stroke-width="12" fill="none" opacity=".6"/><path d="M40 300Q200 200 360 300" stroke="#3A2A23" stroke-width="3" fill="none" opacity=".5"/></svg><span class="ph-l">Opname 4 · De stad</span></div><figcaption><b>Nijmegen</b>De Waalbrug of de Stevenstoren als achtergrond voor een Nijmeegs bord, of als sfeerbeeld.</figcaption></figure>
+  </div>
+  <div class="sub g2">
+    <div class="card"><h3 class="h4">Zo maak je een goede foto</h3><ul class="ls"><li>Telefoon op ooghoogte van het bord, niet van bovenaf; zet het raster van je camera aan</li><li>Het bord staat op een van de stippellijnen (een derde van het beeld)</li><li>Daglicht, geen flits; zon in de rug van de fotograaf</li><li>Rechtop voor Instagram (4:5), ruimte boven het bord voor tekst</li><li>Eén lichte, warme bewerking voor alle foto's; geen filters die oranje en groen veranderen</li></ul></div>
+    <div class="card"><h3 class="h4">Privacy: altijd checken</h3><ul class="ls"><li>Vraag de ouders toestemming om de foto met de naam van hun kind te delen, en voor welke kanalen</li><li>Een herkenbaar persoon delen mag alleen met toestemming; voor kinderen beslissen de ouders</li><li>Naam, geboortedatum, wijk en gevel samen maken een baby vindbaar. Kies dus: geen gevel als de naam leesbaar is, en tag alleen "Nijmegen" of de wijk, nooit de straat</li><li>Geen huisnummers, straatnaambordjes of kentekens in beeld</li><li>Deel een foto pas als het bord weer weg is</li><li>Foto van een klant? Die is van de maker. Vraag: "Mogen we jouw foto delen, met jouw naam erbij?"</li><li>Tip: zet een vinkje "mag op jullie Instagram" in het boekingsbericht</li></ul></div>
+  </div>
+  <div class="sub"><h3>Het plakboek: waar foto en tekening samenkomen</h3><p class="in">Elke echte foto krijgt hetzelfde kader: een polaroid met een stukje plakband, een naam in Mansalva en ons beeldmerk als sticker. Zo voelt elke foto als een bladzijde uit een plakboek, precies het verhaal dat we vertellen.</p>
+  <div class="scrap card k"><div class="pola"><span class="tape"></span><div class="p"><svg viewBox="0 0 400 560" aria-hidden="true"><use href="#mini-bord2"/></svg></div><span class="cap">Welkom Luna!</span><span class="stk"><img class="L" data-v="icoon" alt=""></span></div>
+  <div><h3 class="h4">De regels van het kader</h3><ul class="ls"><li><b>Foto</b> vierkant of 4:5, witte rand, onderin extra ruimte. Het voorbeeld links gebruikt een tekening; vervang die door jullie eerste echte foto</li><li><b>Plakband</b> in oker, schuin, bovenaan</li><li><b>Naam</b> in Mansalva, walnoot, onder de foto</li><li><b>Sticker</b> met ons beeldmerk op de rand, licht gedraaid</li><li><b>Achtergrond</b> zand of kalk, nooit een foto achter de foto</li><li>Tekeningen mogen als sticker óp een foto; nooit andersom</li></ul></div></div></div>
+</section>
+
+<!-- 12 INSTAGRAM -->
+<section class="ch" id="instagram" aria-labelledby="t12">
+  <header><h2 id="t12"><small>12</small>Instagram</h2><p>Het doel voor nu: bekend worden. Dat mensen ons zien, volgen en onthouden. Instagram is daarvoor ons belangrijkste kanaal.</p></header>
+  <div class="ig">
+    <div class="phone" aria-label="Voorbeeld van het Instagramprofiel">
+      <div class="hd"><span class="av"><img class="L" data-v="klein" alt=""></span><div class="nums"><div><b>48</b>berichten</div><div><b>1.204</b>volgers</div><div><b>210</b>volgend</div></div></div>
+      <div class="bio"><b>Geboortebord Nijmegen</b>Handgemaakte geboorteborden uit Nijmegen 🎉<br>Huren · op de paal · grondboor erbij<br>Vier het nieuwe leven! Stuur ons een berichtje 👇</div>
+      <div class="hl" id="hl"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+    <div>
+      <p class="muted" style="font-size:14px;margin-bottom:12px">De aantallen in het voorbeeld zijn verzonnen.</p>
+      <h3 style="font-size:32px;margin-bottom:12px">Vijf vaste onderwerpen</h3>
+      <div class="pil" id="pijlers"></div>
+    </div>
+  </div>
+  <div class="sub"><h3>Doelen voor de eerste drie maanden <span class="tag">voorstel</span></h3><p class="in">Bekendheid kun je meten. Kies samen een doel, kijk elke maand even in de statistieken van Instagram en schrijf drie getallen op.</p>
+  <div class="g3"><div class="card"><p class="big" style="font-size:44px">300</p><p>volgers uit Nijmegen en omgeving</p></div><div class="card"><p class="big" style="font-size:44px">10</p><p>borden verhuurd</p></div><div class="card"><p class="big" style="font-size:44px">20</p><p>foto's van klanten bij het bord</p></div></div></div>
+  <div class="sub"><h3>Een week op Instagram <span class="tag">voorstel</span></h3><p class="in">Begin klein en houd het vol: drie posts per week en een paar stories. Liever drie goede posts dan zeven haastige.</p>
+  <div class="week"><div class="on"><b>Ma</b>Post: op locatie</div><div class="st2"><b>Di</b>Story: werkplaats</div><div class="on"><b>Wo</b>Reel: het verhaal of een timelapse</div><div class="st2"><b>Do</b>Story: vraag of poll</div><div class="on"><b>Vr</b>Post: Nijmegen of zo werkt het</div><div class="st2"><b>Za</b>Story: repost van klanten</div><div><b>Zo</b>Rust</div></div></div>
+  <div class="sub g2">
+    <div class="card"><h3 class="h4">Zo word je bekend in Nijmegen</h3><ul class="ls"><li>Tag de locatie: Nijmegen of de wijk, nooit de straat</li><li>Repost foto's van klanten, met toestemming, en bedank ze bij naam</li><li>Werk samen met lokale ondernemers: verloskundigen, kraamzorg, babywinkels, fotografen</li><li>Reageer op lokale accounts en Nijmeegse pagina's, als jezelf</li><li>Af en toe een winactie, bijvoorbeeld "win een bord voor je vriendin". Altijd met korte actievoorwaarden: looptijd, hoe je wint, minimaal 18 jaar, en dat Instagram geen partner is</li></ul></div>
+    <div class="card"><h3 class="h4">Zo blijft de feed herkenbaar</h3><ul class="ls"><li>Wissel foto en tekening af, zoals in het voorbeeld</li><li>Elke tekst op een beeld in Mansalva of DM Sans, in onze kleuren</li><li>Echte foto's altijd in het plakboekkader</li><li>Highlight-icoontjes in dezelfde stijl en kleuren</li><li>Vaste hashtags: #geboortebordnijmegen #nijmegen #geborenin­nijmegen</li></ul></div>
+  </div>
+</section>
+
+<!-- 13 TOEPASSINGEN -->
+<section class="ch" id="toepassingen" aria-labelledby="t13">
+  <header><h2 id="t13"><small>13</small>Toepassingen</h2><p>Zo ziet het merk eruit op de plekken waar mensen het tegenkomen. Gebruik deze voorbeelden als startpunt.</p></header>
+  <div class="app">
+    <figure style="--bg:linear-gradient(#DCE7EA 0 62%,#A9BC97 62%)"><div class="vis"><div class="label"><img class="L" data-v="icoon" alt=""><small>met de hand gemaakt</small></div></div><figcaption>Houten label<span>Aan elk bord: ons beeldmerk, ingebrand of geschilderd.</span></figcaption></figure>
+    <figure><div class="vis"><div class="pk"><div class="l"><b>Plak mij in het plakboek!</b><small>Gefeliciteerd. Tag ons: @geboortebordnijmegen</small><img class="L" data-v="logo" alt=""></div><div class="r">foto bij het bord</div></div></div><figcaption>Plakboekkaartje<span>A6, gaat mee met elk bord. Achterkant: zo plaats je het bord.</span></figcaption></figure>
+    <figure style="--bg:#D9CDBB"><div class="vis"><div class="vk bk"><img class="L" data-v="neg-icoon" alt=""></div><div class="vk"><img class="L" data-v="logo" alt=""><div><b>Hester</b><small>Geboortebord Nijmegen</small></div></div></div><figcaption>Visitekaartje<span>Voorkant kalk, achterkant groen.</span></figcaption></figure>
+    <figure><div class="vis"><div class="bag"><div class="lbl"><img class="L" data-v="icoon" alt=""></div><svg class="tool" viewBox="0 0 100 160" aria-hidden="true"><rect x="44" y="0" width="12" height="100" rx="3" fill="#8B6A4E"/><path d="M50 100l-14 24 14 36 14-36z" fill="#7C8B8E"/><rect x="18" y="0" width="64" height="12" rx="6" fill="#3A2A23"/></svg></div></div><figcaption>Draagtas met grondboor<span>Grondboor en hamer gaan mee in een tas met ons logo.</span></figcaption></figure>
+    <figure style="--bg:#E9DDCB"><div class="vis"><div class="story9"><svg class="g" viewBox="0 0 300 50" aria-hidden="true"><path d="M0 5Q150 50 300 5" stroke="#F5EDE0" stroke-width="2" fill="none"/><g fill="#EF7D2D"><path d="M30 12l16 2-6 16z"/><path d="M110 26l16 1-7 16z"/><path d="M190 26l16-1-7 16z"/><path d="M262 14l16-2-8 16z"/></g><g fill="#2E8550"><path d="M70 21l16 1-7 16z"/><path d="M150 28l16 0-8 16z"/><path d="M228 21l16-1-8 16z"/></g></svg><svg class="sk" viewBox="0 0 400 560" aria-hidden="true"><use href="#mini-bord"/></svg><b>Er staat een nieuw bord!</b><small>Benieuwd? Stuur ons een berichtje</small></div></div><figcaption>Instagram-story<span>Walnoot achtergrond, vlaggetjes boven, één zin.</span></figcaption></figure>
+    <figure><div class="vis"><div class="fly"><img class="L l" data-v="logo" alt=""><b>Een geboortebord, met de hand gemaakt in Nijmegen.</b><div class="btm"><small>Huren · op de paal · grondboor erbij<br>@geboortebordnijmegen</small><img class="L" data-v="icoon" alt="" style="width:28%"></div></div></div><figcaption>Flyer A5<span>Voor bij verloskundigen, kraamzorg en babywinkels.</span></figcaption></figure>
+  </div>
+  <div class="sub g2">
+    <div class="card"><h3 class="h4">Appberichtje voor de vriendengroep</h3><div class="wa" style="width:100%;margin-top:10px"><div>Hoi! Wij regelen het geboortebord voor Femke en Tom 🎉 Kies hier welk figuur jullie mooi vinden, dan doen wij de rest.</div><div class="me">De giraf!!</div><div>Top. Vrijdag staat hij in de tuin. Grondboor en hamer zitten erbij 💚</div></div></div>
+    <div class="card"><h3 class="h4">Website, eerste scherm</h3><p class="muted" style="margin-bottom:10px">Logo linksboven, één zin en één knop. Onder de knop het verhaal van het bord.</p><div style="border-radius:12px;overflow:hidden;border:1px solid var(--lijn)"><div style="display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:#fff;border-bottom:1px solid var(--lijn)"><img class="L" data-v="logo" alt="" style="height:28px"><span style="background:#EF7D2D;color:#3A2A23;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:500">Huur een bord</span></div><div style="background:var(--zand);padding:18px 14px"><p style="font-family:var(--kop);font-size:28px;line-height:1.05">Vier het nieuwe leven, de buurt viert mee.</p><p class="muted" style="font-size:14px;margin-top:6px">Handgemaakte geboorteborden uit Nijmegen. Al op de paal, grondboor erbij.</p></div></div></div>
+  </div>
+</section>
+
+<!-- 14 KLANTREIS -->
+<section class="ch" id="klantreis" aria-labelledby="t14">
+  <header><h2 id="t14"><small>14</small>Klantreis en voorwaarden</h2><p>Van eerste appje tot bedankje: zes stappen, elk met een standaardbericht. Pas de woorden aan, maar houd de volgorde vast.</p></header>
+  <div class="story" id="reis"></div>
+  <div class="sub"><h3>Huurvoorwaarden in het kort <span class="tag">voorstel</span></h3><p class="in">Zet dit op één A4 en op de website, en stuur het mee bij elke boeking. Laat het één keer juridisch nakijken.</p>
+  <div class="g2">
+    <div class="card"><ul class="ls"><li><b>Periode:</b> een vaste huurperiode van … weken, verlengen in overleg</li><li><b>Prijs:</b> eindprijs inclusief grondboor en hamer; borg € … apart</li><li><b>Brengen en ophalen:</b> zoals afgesproken bij de boeking</li></ul></div>
+    <div class="card"><ul class="ls"><li><b>Schade:</b> normaal gebruik is geen probleem; bij grote schade of verlies houden we (een deel van) de borg in</li><li><b>Annuleren:</b> kosteloos tot … dagen van tevoren</li><li><b>Foto's:</b> alleen delen met toestemming (zie hoofdstuk 11)</li></ul></div>
+  </div></div>
+  <div class="sub g2">
+    <div class="card"><h3 class="h4">Verpakking</h3><p>Het bord gaat de deur uit met: grondboor en hamer in de draagtas, het plakboekkaartje met de plaatsingsinstructie, en eventueel een hoes voor transport.</p></div>
+    <div class="card"><h3 class="h4">Als het bord terugkomt</h3><p>Naam verwijderen, schoonmaken, kleine schade bijwerken. Noteer per bord hoe vaak het is verhuurd, dan zie je wanneer het een opknapbeurt nodig heeft.</p></div>
+  </div>
+</section>
+
+<!-- 15 BEHEER -->
+<section class="ch" id="beheer" aria-labelledby="t15">
+  <header><h2 id="t15"><small>15</small>Beheer en praktisch</h2><p>Een merk blijft alleen herkenbaar als iemand erop let. Dit hoofdstuk regelt wie wat beslist, waar alles staat en wat er nog bevestigd moet worden.</p></header>
+  <div class="g2">
+    <div class="card"><h3 class="h4">Wie beslist wat <span class="tag">voorstel</span></h3><ul class="ls"><li><b>Logo, kleuren, letters:</b> veranderen alleen als Hester én Nikki akkoord zijn</li><li><b>Nieuwe figuren en borden:</b> één van beiden ontwerpt, de ander kijkt mee</li><li><b>Posts en berichten:</b> wie het maakt, beslist, met de checklist van hoofdstuk 16</li><li><b>Dit handboek:</b> herzien in juni 2027, of eerder als er iets groots verandert</li></ul></div>
+    <div class="card"><h3 class="h4">Waar alles staat</h3><p>Eén gedeelde map, bijvoorbeeld in Google Drive:</p><ul class="ls"><li>01 Logo's (download ze in hoofdstuk 7)</li><li>02 Sjablonen (Canva: post, story, kaartje, flyer)</li><li>03 Foto's (met toestemming, per bord een map)</li><li>04 Drukwerk (definitieve PDF's)</li><li>05 Voorwaarden en prijzen</li></ul></div>
+  </div>
+  <div class="sub g2">
+    <div class="card"><h3 class="h4">Sjablonen om te maken</h3><p>Maak deze één keer in Canva, met onze kleuren en letters vergrendeld. Daarna kost een nieuwe post maar een paar minuten.</p><ul class="ls"><li>Instagram-post: plakboekkader voor een echte foto</li><li>Instagram-post: tekst op walnoot of oranje</li><li>Story: walnoot met vlaggetjes</li><li>Vijf highlight-icoontjes</li><li>Plakboekkaartje A6 en flyer A5</li></ul></div>
+    <div class="card"><h3 class="h4">Contactblok <span class="tag">in te vullen</span></h3><p>Zet dit op de website, de flyer en de huurvoorwaarden. Het KvK-nummer is verplicht op de website.</p><div class="bubble" style="margin-top:10px;font-size:15px">Geboortebord Nijmegen<br>Instagram: @… (check of de naam vrij is)<br>WhatsApp: …<br>E-mail: …<br>Werkgebied: Nijmegen en omgeving<br>KvK: …</div></div>
+  </div>
+  <div class="sub"><h3>Nog te bevestigen</h3><p class="in">In dit handboek staan aannames. Loop ze samen na en haal deze lijst leeg.</p>
+  <ul class="chk" id="todo">
+    <li>Wie maakt de borden, en waar? (Mogen we "werkplaats" zeggen?)</li>
+    <li>Kunnen de palen tegen een hamer?</li>
+    <li>Brengen en ophalen: tot waar, en tegen welke prijs?</li>
+    <li>Introductieprijs en borg</li>
+    <li>Verfkleuren per merkkleur</li>
+    <li>CMYK-waarden na proefdruk</li>
+    <li>Instagram-naam en handelsnaam vrij? Check KvK en het Benelux-merkenregister. Een beschrijvende naam als "Geboortebord Nijmegen" is lastig te beschermen.</li>
+    <li>Tekenstijl afgestemd op de echte borden</li>
+  </ul></div>
+  <div class="sub"><h3>Wijzigingen</h3>
+  <div class="scroll"><table class="tbl"><thead><tr><th>Versie</th><th>Datum</th><th>Wat</th></tr></thead><tbody><tr><td>1.0</td><td>december 2026</td><td>Eerste versie na de keuze voor het logo "Vlag uit"</td></tr><tr><td>…</td><td>…</td><td>…</td></tr></tbody></table></div></div>
+</section>
+
+<!-- 16 CHECKLIST -->
+<section class="ch" id="check" aria-labelledby="t16">
+  <header><h2 id="t16"><small>16</small>Checklist</h2><p>Loop dit lijstje even langs voordat je iets plaatst, drukt of verstuurt.</p></header>
+  <ul class="chk">
+    <li>Voelt het warm, persoonlijk en feestelijk?</li>
+    <li>Past het bij alle vijf de kernwaarden?</li>
+    <li>Praten we met "je" en "jullie", als Hester en Nikki?</li>
+    <li>Staat het logo recht, in de eigen kleuren, met genoeg ruimte?</li>
+    <li>Alleen Mansalva en DM Sans?</li>
+    <li>Is alle kleine tekst walnoot of wit?</li>
+    <li>Is een echte foto in het plakboekkader gezet?</li>
+    <li>Toestemming voor naam en foto, geen huisnummer en geen straat getagd?</li>
+    <li>Geen logo's of figuren van een ander?</li>
+    <li>Staat er een uitnodiging in: een berichtje sturen of volgen?</li>
+  </ul>
+</section>
+</main>
+</div>
+
+<footer class="foot"><div class="in"><p>Merkhandboek Geboortebord Nijmegen · versie 1 · december 2026. Waar "voorstel" staat, beslissen Hester en Nikki. Laat het logo vóór definitief gebruik checken in een merkenregister.</p><a href="./">Naar de logopitch</a></div></footer>
+<div class="toast" role="status" aria-live="polite"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="mini-bord"></g><g id="mini-bord2"></g><g id="guide"><path d="M133 0V500M267 0V500M0 167H400M0 333H400" stroke="#3A2A23" stroke-opacity=".18" stroke-width="2" stroke-dasharray="6 6"/></g></defs></svg>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+/*SHARED*/
+state.vlag='vierdaagse';
+const V={logo:'vlag-logo',icoon:'vlag-icoon',neg:['vlag-logo','neg'],mono:['vlag-logo','mono'],klein:'vlag-klein','neg-icoon':['vlag-icoon','neg'],'mono-icoon':['vlag-icoon','mono']};
+const src=v=>{const n=V[v];return Array.isArray(n)?urlFor(n[0],n[1]):urlFor(n)};
+const toast=t=>{const e=$('.toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1800)};
+const I={ // kleine iconen, walnoot lijn
+ hand:'<path d="M9 21v-8.5a1.5 1.5 0 013 0V11a1.5 1.5 0 013 0v1a1.5 1.5 0 013 0v1.5a1.5 1.5 0 013 0V18a6 6 0 01-6 6h-1.6a6 6 0 01-4.6-2.2L6 18.6a1.6 1.6 0 012.4-2.1L9 17" transform="translate(1 -1)"/>',
+ hart:'<path d="M16 27s-10-6.2-10-13.2A5.6 5.6 0 0116 10a5.6 5.6 0 0110 3.8C26 20.8 16 27 16 27z"/>',
+ zon:'<circle cx="16" cy="16" r="5.5"/><path d="M16 4v3M16 25v3M4 16h3M25 16h3M7.5 7.5l2.1 2.1M22.4 22.4l2.1 2.1M7.5 24.5l2.1-2.1M22.4 9.6l2.1-2.1"/>',
+ vink:'<circle cx="16" cy="16" r="11"/><path d="M11 16.5l3.4 3.4L21.5 12.5"/>',
+ brug:'<path d="M3 23h26M6 23c3-9 7-13 10-13s7 4 10 13M10 23v-6M16 23v-9M22 23v-6"/>',
+ paal:'<rect x="8" y="5" width="16" height="11" rx="2"/><path d="M16 16v12M11 28h10"/>',
+ boor:'<path d="M16 3v14M11 3h10M16 17l-3 5 3 7 3-7z"/>',
+ groep:'<circle cx="11" cy="12" r="4"/><circle cx="22" cy="13" r="3.4"/><path d="M4 26c0-4 3.2-7 7-7s7 3 7 7M17 25c.4-3.2 2.6-5 5-5 3 0 5 2.4 5 5.4"/>',
+ bus:'<path d="M3 21V10h15v11M18 14h6l4 4v3H18M3 21h25"/><circle cx="9" cy="23" r="2.4"/><circle cx="23" cy="23" r="2.4"/>',
+ cam:'<rect x="4" y="9" width="24" height="16" rx="3"/><circle cx="16" cy="17" r="4.5"/><path d="M11 9l2-3h6l2 3"/>',
+ boek:'<path d="M5 6h9a3 3 0 013 3v17a2.5 2.5 0 00-2.5-2.5H5zM27 6h-9a3 3 0 00-3 3"/><path d="M27 6v17.5H17.5A2.5 2.5 0 0015 26"/>',
+ ster:'<path d="M16 4l3.5 7.4 8 1-5.8 5.5 1.5 8L16 22l-7.2 3.9 1.5-8L4.5 12.4l8-1z"/>'};
+const ic=(k,c='#3A2A23')=>'<svg viewBox="0 0 32 32" fill="none" stroke="'+c+'" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+I[k]+'</svg>';
+
+function render(){
+// borden
+FIG.make($('#cov-bd'),{fig:'giraffe',base:'wolk',name:'Luna',date:'12 nov. 2026',logo:'vlag'},!RM.matches);
+FIG.make($('#anat-bd'),{fig:'olifant',base:'hart',name:'Noor',date:'3 maart 2027',logo:'vlag'},false);
+$('#mini-bord').innerHTML=FIG.board({fig:'giraffe',base:'wolk',name:'Luna',logo:'vlag'});
+$('#mini-bord2').innerHTML=FIG.board({fig:'vos',base:'wolk',name:'Luna',logo:'vlag'});
+
+// waarden
+const W=[
+ ['hand','Met de hand gemaakt','Elk bord maken we met de hand, hier in Nijmegen. Dat zeggen we niet alleen, dat laten we zien.','Foto\'s van het maken, kwaststreken, "met de hand"','Perfecte stockfoto\'s, "productie", "assortiment"'],
+ ['hart','Persoonlijk','Je praat met Hester of Nikki. We kennen de namen, denken mee en onthouden wie je bent.','Voornamen, "wij" en "jullie", een appje terug','Standaardmails, "geachte klant", een anoniem "team"'],
+ ['zon','Warm','Gevoel gaat voor alles. Een geboorte is een feest, en zo behandelen we het ook.','Felicitaties, aandacht voor het moment, zachte kleuren','Haast, kortingsgeschreeuw, koude zakelijkheid'],
+ ['vink','Zorgeloos','Wij regelen het. Bord op de paal, grondboor en hamer erbij, en later brengen en ophalen.','Duidelijk "zo werkt het", alles inbegrepen','Kleine lettertjes, verrassingskosten, gedoe'],
+ ['brug','Nijmeegs','Trots op de stad: de Waalbrug, de Stevenstoren, de Vierdaagse. Lokaal, met een knipoog.','Nijmeegse iconen, wijken, de Vierdaagse-kleuren','Plat dialect, alleen voor insiders, Vitesse']];
+$('#waarden').innerHTML=W.map(([k,t,p,w,n],i)=>'<div class="card val"'+(i===4?' style="grid-column:1/-1"':'')+'><span class="ic">'+ic(k,i%2?'#2E8550':'#B4531A')+'</span><div><h3 class="h4">'+t+'</h3><p>'+p+'</p><div class="wn"><div class="w"><b>Dus wel</b>'+w+'</div><div class="n"><b>Dus niet</b>'+n+'</div></div></div></div>').join('');
+
+// verhaal
+const sc=(o,extra='')=>'<svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="'+(o.bg||'#DCE7EA')+'"/>'+(o.g!==false?'<rect y="210" width="400" height="90" fill="#A9BC97"/>':'')+extra+'</svg>';
+const bordAt=(x,y,s,fig,name)=>'<g transform="translate('+x+' '+y+') scale('+s+')">'+FIG.board({fig,base:'wolk',name,logo:'vlag'})+'</g>';
+const S=[
+ ['Daar is de baby!','Een baby wordt geboren. De appgroep ontploft van de felicitaties.',sc({bg:'#F7E3D3',g:false},'<rect x="130" y="40" width="140" height="230" rx="22" fill="#3A2A23"/><rect x="142" y="58" width="116" height="194" rx="10" fill="#FBF7F0"/><rect x="152" y="74" width="80" height="26" rx="10" fill="#E9E1D3"/><rect x="168" y="110" width="80" height="26" rx="10" fill="#D9F3D4"/><rect x="152" y="146" width="90" height="26" rx="10" fill="#E9E1D3"/><text x="214" y="236" font-size="34" text-anchor="middle">🎉</text>'),'Reel: de appgroep'],
+ ['Wij regelen het','De vrienden sturen ons één berichtje. Wij schilderen de naam op het bord.',sc({bg:'#E6D3BC',g:false},'<rect y="200" width="400" height="100" fill="#B88A5E"/><rect x="90" y="120" width="220" height="110" rx="8" fill="#FBF7F0" stroke="#3A2A23" stroke-width="7"/><text x="200" y="190" font-family="Mansalva,cursive" font-size="48" text-anchor="middle" fill="#3A2A23">Luna</text><g transform="translate(286 90) rotate(30)"><rect x="-6" y="0" width="12" height="80" rx="4" fill="#C9A27A"/><rect x="-9" y="-22" width="18" height="26" rx="4" fill="#EF7D2D"/></g>'),'Timelapse van het schilderen'],
+ ['Het bord gaat de grond in','Trots zetten de ouders of vrienden het bord in de tuin. Grondboor, hamer, klaar.',sc({},'<rect x="40" y="60" width="150" height="160" fill="#C9A27A" opacity=".6"/><rect x="70" y="140" width="40" height="80" fill="#8B6A4E" opacity=".6"/>'+bordAt(200,10,.36,'giraffe','Luna')),'Hoe werkt het'],
+ ['De buurt weet het al','De buren zwaaien, de fietser kijkt achterom, de bakker feliciteert.',sc({},bordAt(40,10,.36,'giraffe','Luna')+'<g transform="translate(250 150)"><circle cx="30" cy="70" r="24" fill="none" stroke="#3A2A23" stroke-width="5"/><circle cx="110" cy="70" r="24" fill="none" stroke="#3A2A23" stroke-width="5"/><path d="M30 70l30-40h40l10 40M60 30l-10-14" stroke="#3A2A23" stroke-width="5" fill="none"/><circle cx="68" cy="0" r="12" fill="#3A2A23"/><path d="M68 12l-6 26" stroke="#2E8550" stroke-width="12" stroke-linecap="round"/></g>'),'Post: op locatie'],
+ ['Op bezoek','Iedereen die langskomt, maakt een foto bij het bord. Opa en oma natuurlijk het eerst.',sc({},bordAt(150,10,.36,'giraffe','Luna')+'<g fill="#3A2A23" opacity=".75"><circle cx="70" cy="140" r="20"/><rect x="48" y="162" width="44" height="80" rx="20"/><circle cx="330" cy="146" r="18"/><rect x="310" y="166" width="40" height="76" rx="18"/></g><rect x="88" y="160" width="26" height="18" rx="4" fill="#EF7D2D"/>'),'Repost van klanten'],
+ ['In het plakboek','De foto gaat in het plakboek. Het bord komt terug naar de werkplaats, klaar voor het volgende verhaal.',sc({bg:'#EFE6D8',g:false},'<g transform="rotate(-4 200 150)"><rect x="70" y="40" width="260" height="210" rx="6" fill="#FBF7F0" stroke="#C9B79C" stroke-width="3"/><line x1="200" y1="40" x2="200" y2="250" stroke="#C9B79C" stroke-width="3"/><rect x="88" y="66" width="96" height="110" fill="#fff" stroke="#E2D7C6"/><rect x="94" y="72" width="84" height="80" fill="#BFD3DB"/><rect x="94" y="130" width="84" height="22" fill="#8FA57E"/><rect x="110" y="58" width="50" height="14" fill="#E9A93A" opacity=".7" transform="rotate(5 135 65)"/><text x="136" y="196" font-family="Mansalva,cursive" font-size="20" text-anchor="middle" fill="#3A2A23">Luna</text><circle cx="276" cy="120" r="40" fill="#F5EDE0"/><image href="'+src('icoon')+'" x="248" y="92" width="56" height="56"/></g>'),'Highlight: plakboek']];
+$('#story').innerHTML=S.map(([t,p,svg,u])=>'<article class="st"><div class="pic">'+svg+'</div><div class="tx"><h3 class="h4">'+t+'</h3><p>'+p+'</p><p class="use">Wordt: '+u+'</p></div></article>').join('');
+
+// klantreis
+const RJ=[['Aanvraag','Iemand stuurt een appje of DM.','Hoi! Wat leuk, gefeliciteerd alvast 🎉 Voor wie is het bord, en wanneer moet het er staan?'],['Bevestiging','Figuur, naam, datum en plaats liggen vast.','Top! We schilderen "Luna" op de giraf. Hij kan vrijdag bij jullie zijn. We sturen een foto zodra hij klaar is.'],['Betaling','Eén betaalverzoek, makkelijk door te sturen.','Hier is het betaalverzoek: € … plus € … borg. Je kunt het zo doorsturen in de groep.'],['Plaatsing','Het bord komt in de tuin, met grondboor en hamer.','Het bord staat! Veel plezier ermee, en vergeet niet een foto te maken voor het plakboek 📸'],['Retour','Het bord gaat terug, de borg komt terug.','Hoi! De huurperiode loopt bijna af. Zullen we het bord … ophalen? Dan krijg je de borg meteen terug.'],['Bedankje','Een warm afscheid, en de vraag om een foto.','Dank jullie wel dat we erbij mochten zijn! Mogen we jullie foto delen op onze Instagram, met of zonder naam?']];
+$('#reis').innerHTML=RJ.map(([t,p,m])=>'<article class="st"><div class="tx"><h3 class="h4">'+t+'</h3><p>'+p+'</p><div class="bubble" style="margin-top:12px;font-size:14.5px">'+m+'</div></div></article>').join('');
+$('.mtoc ol').innerHTML=$$('.toc a').map(a=>'<li><a href="'+a.getAttribute('href')+'">'+a.textContent+'</a></li>').join('');
+$$('.mtoc a').forEach(a=>a.addEventListener('click',()=>$('.mtoc').open=false));
+// gemak
+const E=[['paal','Al op de paal','Het bord zit al vast. Uitpakken en neerzetten.','nu'],['boor','Grondboor en hamer erbij','Een gat boren, paal erin, vastslaan. Klaar in een paar minuten.','nu'],['groep','Voor vriendengroepen','Eén aanspreekpunt, een foto ter goedkeuring, samen betalen.','nu'],['bus','Brengen en ophalen','Start: wij brengen en halen op in Nijmegen, als investering. Later: brengen tegen betaling.','voorstel']];
+$('#ease').innerHTML=E.map(([k,t,p,w])=>'<div class="card">'+ic(k,w==='nu'?'#2E8550':'#B4531A')+'<h3 class="h4" style="display:block">'+t+' <span class="tag '+(w==='voorstel'?'':w)+'">'+w+'</span></h3><p>'+p+'</p></div>').join('');
+
+// Nijmeegse borden
+const D='#3B2A22',CR='#FBFAF5';
+const post='<ellipse cx="200" cy="548" rx="150" ry="14" fill="#000" opacity=".18"/><rect x="190" y="470" width="20" height="90" fill="#8B6A4E"/>';
+const lbl='<g transform="translate(304 478) rotate(9)"><path d="M0 -26V-6" stroke="#B89A6A" stroke-width="3"/><rect x="-30" y="-8" width="60" height="58" rx="9" fill="#D8B387" stroke="#B08655" stroke-width="2"/><circle cx="0" cy="0" r="3.5" fill="#8B6A4E"/><image href="'+src('icoon')+'" x="-21" y="6" width="42" height="40"/></g>';
+const nmTxt=(n,y)=>'<text x="200" y="'+y+'" text-anchor="middle" class="bn" style="font-size:62px">'+n+'</text>';
+const toren=post+'<path d="M146 470V292h108v178z" fill="'+CR+'" stroke="'+D+'" stroke-width="10" stroke-linejoin="round"/><path d="M160 292v-86h80v86" fill="'+CR+'" stroke="'+D+'" stroke-width="10" stroke-linejoin="round"/><path d="M152 210c0-38 20-62 48-74 28 12 48 36 48 74z" fill="#2E8550" stroke="'+D+'" stroke-width="10" stroke-linejoin="round"/><path d="M186 136v-26h28v26" fill="'+CR+'" stroke="'+D+'" stroke-width="8" stroke-linejoin="round"/><path d="M182 112c0-16 8-26 18-30 10 4 18 14 18 30z" fill="#2E8550" stroke="'+D+'" stroke-width="7" stroke-linejoin="round"/><path d="M200 82V46" stroke="'+D+'" stroke-width="6" stroke-linecap="round"/><circle cx="200" cy="46" r="6" fill="#E9A93A"/><path d="M176 292v-40a24 24 0 0148 0v40" fill="none" stroke="'+D+'" stroke-width="6"/><circle cx="200" cy="330" r="22" fill="#EF7D2D" stroke="'+D+'" stroke-width="7"/><path d="M200 318v13l8 5" stroke="'+D+'" stroke-width="4" fill="none" stroke-linecap="round"/>'+nmTxt('Teun',410).replace('62px','50px')+'<text x="200" y="444" text-anchor="middle" class="bdt" style="font-size:17px">8 april</text>'+lbl;
+const brug=post+'<path d="M40 470V330h320v140" fill="none"/><path d="M30 420c40-150 110-220 170-220s130 70 170 220" fill="none" stroke="'+D+'" stroke-width="16" stroke-linecap="round"/><rect x="30" y="410" width="340" height="60" rx="10" fill="'+CR+'" stroke="'+D+'" stroke-width="10"/>'+[0,1,2,3,4,5,6,7,8].map(i=>{const x=72+i*32,y=420-Math.sin((i+1)/10*Math.PI)*150;return '<path d="M'+x+' '+(y-6)+'l13 0-6 18z" fill="'+(i%2?'#2E8550':'#EF7D2D')+'"/>'}).join('')+'<path d="M60 330Q200 240 340 330" stroke="'+D+'" stroke-width="3" fill="none"/>'+nmTxt('Daan',455).replace('62px','46px')+lbl;
+const nec=FIG.board({fig:'beer',base:'ovaal',name:'Mila',date:'15 november',logo:'vlag'});
+const vier=FIG.board({fig:'ooievaar',base:'regenboog',name:'Bram',date:'17 juli',logo:'vlag'});
+const NM=[[brug,'Waalbrug','De boog vol vlaggetjes, net als ons logo.'],[toren,'Stevenstoren','De toren van de Stevenskerk, met de koepel en een klok op de geboortetijd.'],[nec,'Beer in streepjesshirt','In rood, groen en zwart. Zonder clublogo.'],[vier,'Zomerooievaar','Met een regenboog, voor zomerbaby\'s in juli.']];
+$('#nijmeegs').innerHTML=NM.map(([s,t,p])=>'<figure><svg viewBox="0 0 400 560" role="img" aria-label="'+t+'">'+s+'</svg><figcaption><b>'+t+'</b>'+p+'</figcaption></figure>').join('');
+
+// toonregels
+const T=[['Warm als een felicitatie','We schrijven alsof we op kraamvisite gaan. Altijd eerst: gefeliciteerd.'],['Persoonlijk: wij en jullie','Je en jullie, nooit u. We ondertekenen met onze namen.'],['Vrolijk, nooit kinderachtig','Een grapje mag, een knipoog naar Nijmegen ook. Geen babytaal, geen overdreven verkleinwoordjes.'],['Kort en duidelijk','Eén boodschap per bericht. Altijd een volgende stap: stuur een berichtje, kies een figuur.']];
+$('#toonregels').innerHTML=T.map(([t,p],i)=>'<div class="card"><h3 class="h4" style="font-family:var(--kop);font-weight:400;font-size:28px">'+(i+1)+'. '+t+'</h3><p>'+p+'</p></div>').join('');
+
+// kleuren
+const CMYK={'#F5EDE0':'0 3 9 4','#FBF7F0':'0 2 4 2','#3A2A23':'0 28 40 77','#EF7D2D':'0 48 81 6','#2E8550':'66 0 40 48'};
+const K=[['#F5EDE0','Zand','Basis','Achtergrond, rust'],['#FBF7F0','Kalk','Vlak','Kaarten, vlakken'],['#3A2A23','Walnoot','Tekst','Tekst, logo, randen'],['#EF7D2D','Vlaggetjesoranje','Accent','Vlaggetjes, knoppen'],['#2E8550','Vlaggetjesgroen','Accent','Vlaggetjes, labels']];
+const rgb=h=>{const n=parseInt(h.slice(1),16);return [n>>16,n>>8&255,n&255].join(', ')};
+$('#kleuren').innerHTML=K.map(([h,n,r,u])=>'<button class="sw" type="button" data-h="'+h+'"><span class="c" style="--c:'+h+'"></span><span class="i"><b>'+n+'</b><code>'+h+'</code><small>RGB '+rgb(h)+'<br>CMYK '+CMYK[h]+' (indicatief)<br>'+r+': '+u+'</small><span class="cp">Kopieer</span></span></button>').join('');
+$('#kleuren').addEventListener('click',async e=>{const b=e.target.closest('.sw');if(!b)return;const h=b.dataset.h;try{await navigator.clipboard.writeText(h);toast(h+' gekopieerd')}catch(x){toast(h)}});
+
+// figuren
+const FG=[['giraffe','wolk','Luna'],['olifant','hart','Noor'],['uil','regenboog','Finn'],['vos','wolk','Saar'],['eend','huisje','Jip'],['walvis','ovaal','Lou'],['leeuw','ster','Max'],['ooievaar','wolk','Ella']];
+$('#figs').innerHTML=FG.map(([f,b,n])=>'<figure><svg viewBox="0 0 400 560" role="img" aria-label="'+FIG.F[f].n+' op een '+b+'">'+FIG.board({fig:f,base:b,name:n,logo:'vlag'})+'</svg><figcaption>'+FIG.F[f].n+'</figcaption></figure>').join('');
+
+// instagram
+const HL=[['Huren','paal','#FBE6DA'],['Op locatie','cam','#E4F1E7'],['Nijmegen','brug','#FBE6DA'],['Het verhaal','boek','#E4F1E7'],['Werkplaats','hand','#FBE6DA']];
+$('#hl').innerHTML=HL.map(([t,k,c])=>'<div><i style="--c:'+c+'">'+ic(k)+'</i>'+t+'</div>').join('');
+const tile=(bg,inner)=>'<div style="--c:'+bg+'"><svg viewBox="0 0 120 150" preserveAspectRatio="xMidYMid slice" aria-hidden="true">'+inner+'</svg></div>';
+const miniB=(f,n)=>'<g transform="translate(22 18) scale(.19)">'+FIG.board({fig:f,base:'wolk',name:n})+'</g>';
+const polT='<rect x="16" y="14" width="88" height="112" fill="#fff"/><rect x="22" y="20" width="76" height="76" fill="#BFD3DB"/><rect x="22" y="72" width="76" height="24" fill="#8FA57E"/><g transform="translate(40 32) scale(.1)">'+FIG.board({fig:'olifant',base:'wolk',name:''})+'</g><rect x="44" y="8" width="32" height="10" fill="#E9A93A" opacity=".7"/><text x="60" y="116" font-family="Mansalva,cursive" font-size="11" text-anchor="middle" fill="#3A2A23">Noor</text>';
+$('#grid').innerHTML=[
+ tile('#F5EDE0',polT),
+ tile('#DCE7EA','<rect y="110" width="120" height="40" fill="#A9BC97"/>'+miniB('giraffe','Luna')),
+ tile('#3A2A23','<text x="60" y="70" font-family="Mansalva,cursive" font-size="17" text-anchor="middle" fill="#F5EDE0">Zo werkt</text><text x="60" y="92" font-family="Mansalva,cursive" font-size="17" text-anchor="middle" fill="#EF7D2D">het</text>'),
+ tile('#C9A27A','<path d="M20 90q30-20 60-4t40-6" stroke="#EF7D2D" stroke-width="9" fill="none" stroke-linecap="round"/><rect y="110" width="120" height="40" fill="#8B6A4E" opacity=".5"/>'),
+ tile('#F5EDE0',polT.replace('Noor','Teun')),
+ tile('#2E8550','<path d="M10 100c14-40 32-60 50-60s36 20 50 60" stroke="#F5EDE0" stroke-width="5" fill="none"/><text x="60" y="130" font-family="Mansalva,cursive" font-size="13" text-anchor="middle" fill="#FFFFFF">Nijmegen!</text>'),
+ tile('#DCE7EA','<rect y="110" width="120" height="40" fill="#A9BC97"/>'+miniB('uil','Finn')),
+ tile('#F5EDE0',polT.replace('Noor','Saar')),
+ tile('#EF7D2D','<text x="60" y="80" font-family="Mansalva,cursive" font-size="18" text-anchor="middle" fill="#3A2A23">Vier het</text><text x="60" y="102" font-family="Mansalva,cursive" font-size="18" text-anchor="middle" fill="#3A2A23">nieuwe leven</text>')].join('');
+const P=[['#FBE6DA','Op locatie','Echte foto\'s van borden in Nijmeegse tuinen, in het plakboekkader.','Ons belangrijkste onderwerp: het laat zien dat we bestaan en waar.'],['#E4F1E7','In de werkplaats','Zagen, schilderen, de naam erop. Korte video\'s en timelapses.','Laat zien dat het echt handwerk is.'],['#FBE6DA','Het verhaal','De zes scènes uit hoofdstuk 3 als illustraties of korte reels.','Het gevoel achter het merk.'],['#E4F1E7','Nijmegen','Waalbrug, Stevenstoren, Vierdaagse, wijken. Met onze Nijmeegse borden.','Lokale trots die mensen graag delen.'],['#FBE6DA','Zo werkt het','Huren, grondboor, de vriendengroep-service. Tips voor wie iets wil regelen.','Haalt de drempel weg om een berichtje te sturen.']];
+$('#pijlers').innerHTML=P.map(([c,t,p,x],i)=>'<div class="card"><span class="n" style="--c:'+c+'">'+(i+1)+'</span><div><h3 class="h4">'+t+'</h3><p>'+p+'</p><p class="x">'+x+'</p></div></div>').join('');
+
+}
+// logo's en downloads
+function paintLogos(){$$('img.L').forEach(i=>{i.src=src(i.dataset.v)})}
+async function svgText(v){return await (await fetch(src(v))).text()}
+function save(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+$('#logo').addEventListener('click',async e=>{
+  const b=e.target.closest('.dl');if(!b)return;const v=b.dataset.dl,f=b.dataset.f,base='geboortebord-nijmegen_'+({logo:'logo-liggend',icoon:'beeldmerk',neg:'logo-negatief',mono:'logo-een-kleur',klein:'logo-klein'}[v]||v);
+  const t=await svgText(v);
+  if(f==='svg'){save(new Blob([t],{type:'image/svg+xml'}),base+'.svg');return}
+  const img=new Image();img.src=URL.createObjectURL(new Blob([t],{type:'image/svg+xml'}));await img.decode();
+  const vb=(t.match(/viewBox="([^"]+)"/)||[])[1];const [,,vw,vh]=vb?vb.split(/[\s,]+/).map(Number):[0,0,img.width,img.height];
+  const W2=vw>=vh?2400:Math.round(2400*vw/vh),H2=Math.round(W2*vh/vw);
+  const c=document.createElement('canvas');c.width=W2;c.height=H2;c.getContext('2d').drawImage(img,0,0,W2,H2);
+  c.toBlob(bl=>save(bl,base+'.png'),'image/png');
+});
+// inhoud: actief hoofdstuk
+const links=$$('.toc a');const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+en.target.id))})},{rootMargin:'-40% 0px -55% 0px'});
+$$('main .ch').forEach(s=>io.observe(s));
+Promise.all(['vlag-logo','vlag-icoon','vlag-klein'].map(n=>fetch('assets/logos/'+n+'.svg?v=4').then(r=>r.ok?r.text():'').then(t=>{if(t)SRC[n]=t}).catch(()=>{}))).then(()=>{render();paintLogos()});
+}
+</script>
+</body>
+</html>

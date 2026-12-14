@@ -713,7 +713,7 @@ figcaption{font-size:14px;color:var(--wal2);margin-top:10px}
 <section id="merk" class="lazy full-only band merk" aria-labelledby="t-merk">
   <div class="wrap">
     <h2 id="t-merk" class="sec-h">Het merk eromheen</h2>
-    <p class="lead" style="margin-top:var(--s3)">Een logo neemt een hele huisstijl mee: kleuren, letters, knoppen, drukwerk. Kies een richting en zie hoe de website, de kleuren en het inpakpapier van Geboortebord Nijmegen er dan uitzien. Alles op een rij, met logo's om te downloaden, staat in de <a id="sg-link" href="stijlgids.html?logo=penseel">stijlgids</a>.</p>
+    <p class="lead" style="margin-top:var(--s3)">Een logo neemt een hele huisstijl mee: kleuren, letters, knoppen, drukwerk. Kies een richting en zie hoe de website, de kleuren en het inpakpapier van Geboortebord Nijmegen er dan uitzien. Hoe het gekozen logo werkt als complete huisstijl, met logo's om te downloaden, staat in het <a id="sg-link" href="merkhandboek.html">merkhandboek</a>.</p>
     <div class="mk-tabs" role="group" aria-label="Kies een richting voor de huisstijl"><button type="button" data-k="penseel" aria-pressed="true"><img decoding="async" data-logo="penseel-icoon" src="assets/logos/penseel-icoon.svg?v=4" alt="">Penseelstreek</button><button type="button" data-k="bord" aria-pressed="false"><img decoding="async" data-logo="bord-icoon" src="assets/logos/bord-icoon.svg?v=4" alt="">Geschilderd bord</button><button type="button" data-k="vlag" aria-pressed="false"><img decoding="async" data-logo="vlag-icoon" src="assets/logos/vlag-icoon.svg?v=4" alt="">Vlag uit</button><button type="button" data-k="gladiool" aria-pressed="false"><img decoding="async" data-logo="gladiool-icoon" src="assets/logos/gladiool-icoon.svg?v=4" alt="">Gladiool</button></div>
     <div class="mg">
       <div class="hpw"><span class="badge">Voorbeeld van de homepage</span><div class="hp" aria-hidden="true" inert>
@@ -986,7 +986,7 @@ const F={
   +`<g transform="rotate(-24 122 128)">${el(122,128,30,15,O)}${el(124,128,17,8,S)}</g><g transform="rotate(24 278 128)">${el(278,128,30,15,O)}${el(276,128,17,8,S)}</g>`
   +`<path d="M174 104L166 64" stroke="${O}" stroke-width="12" stroke-linecap="round"/><path d="M226 104L234 64" stroke="${O}" stroke-width="12" stroke-linecap="round"/>`+c(165,58,12,S)+c(235,58,12,S)
   +el(200,160,72,64,O)+c(150,132,10,S)+c(246,122,8,S)+c(240,186,7,S)+c(156,184,6,S)+el(200,192,50,33,'#FBF3E4')+eyes(152)+c(191,186,3,D)+c(209,186,3,D)+`<path d="M186 201Q200 212 214 201" stroke="${D}" stroke-width="4" fill="none" stroke-linecap="round"/>`},
-  front(){const O='#F4A62A',S='#6B3B22';return el(152,352,36,24,O)+c(124,354,17,S)+c(165,345,7,S)+el(248,352,36,24,O)+c(276,354,17,S)+c(236,346,7,S)}},
+  front(){const O='#F4A62A',S='#6B3B22';return el(152,352,34,22,O)+el(152,366,30,9,S)+el(248,352,34,22,O)+el(248,366,30,9,S)}},
  olifant:{n:'Olifant',back(){const G='#A9B6C4',P='#F2B8C2';return el(200,330,96,70,G)+el(116,166,54,66,G)+el(121,170,35,45,P)+el(284,166,54,66,G)+el(279,170,35,45,P)+c(200,165,70,G)
   +`<path d="M182 196Q176 250 204 276Q226 296 242 270Q232 260 222 266Q206 254 218 200Z" fill="${G}"/>`+eyes(150,22)+c(165,186,10,P,'opacity=".8"')+c(235,186,10,P,'opacity=".8"')+`<path d="M194 98q6-16 14-2" stroke="${D}" stroke-width="4" fill="none" stroke-linecap="round"/>`},
   front(){const G='#A9B6C4';return el(158,350,28,20,G)+el(242,350,28,20,G)+c(146,356,4,CR)+c(158,358,4,CR)+c(170,356,4,CR)+c(230,356,4,CR)+c(242,358,4,CR)+c(254,356,4,CR)}},
@@ -1003,7 +1003,7 @@ const F={
   front(){const Fc='#F2B84B';return c(155,352,23,Fc)+c(245,352,23,Fc)}},
  vos:{n:'Vos',back(){const O='#E0782F',W='#FBF3E4';return `<path d="M262 352Q356 352 352 262Q348 226 322 236Q336 300 252 318Z" fill="${O}"/><path d="M352 262Q348 226 322 236Q330 254 330 268Q342 262 352 262Z" fill="${W}"/>`+el(200,318,84,78,O)+el(200,300,42,50,W)+`<polygon points="122,128 136,52 182,106" fill="${O}"/><polygon points="278,128 264,52 218,106" fill="${O}"/><polygon points="136,112 143,72 168,104" fill="${D}"/><polygon points="264,112 257,72 232,104" fill="${D}"/>`
   +`<path d="M116 120Q200 76 284 120Q266 204 200 244Q134 204 116 120Z" fill="${O}"/><path d="M132 150Q176 160 200 244Q148 214 132 150Z" fill="${W}"/><path d="M268 150Q224 160 200 244Q252 214 268 150Z" fill="${W}"/>`+c(200,238,9,D)+eyes(160,30)},
-  front(){return c(152,352,22,'#4A2E22')+c(248,352,22,'#4A2E22')}},
+  front(){const O='#E0782F',S='#4A2E22';return el(152,350,26,18,O)+el(152,362,22,8,S)+el(248,350,26,18,O)+el(248,362,22,8,S)}},
  walvis:{n:'Walvis',back(){const B='#6FA3C7';return `<path d="M318 214Q352 168 348 136Q330 156 306 160Q300 136 318 112Q290 128 288 168Z" fill="${B}"/>`+el(196,262,128,86,B)+`<path d="M80 280Q196 350 318 270Q300 336 196 346Q100 340 80 280Z" fill="#CFE3EF"/>`
   +c(146,246,8,D)+c(148,243,2.5,'#fff')+`<path d="M98 282Q120 296 142 284" stroke="${D}" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M196 176q-6-40-26-52M196 176q2-44 18-58M196 176q12-34 34-40" stroke="#8FC3E0" stroke-width="8" fill="none" stroke-linecap="round"/>`+c(126,268,9,'#F2B8C2','opacity=".7"')},
   front(){return ''}},
@@ -1156,7 +1156,6 @@ function merkApply(){
   $('#hp-b1').innerHTML=FIG.board({fig:'giraffe',base:'wolk',name:'Luna',logo:k});
   $('#hp-b2').innerHTML=FIG.board({fig:'uil',base:'hart',name:'Noor',logo:k});
   $$('.mk-tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
-  const sl=$('#sg-link');if(sl)sl.href='stijlgids.html?logo='+k;
 }
 $$('.mk-tabs button').forEach(b=>b.addEventListener('click',()=>{merkK=b.dataset.k;merkApply()}));
 
