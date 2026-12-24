@@ -1,1 +1,0 @@
-import{b as n,d as r}from"./chunk-XEMEMOSJ.js";function a(t){if(r.matches)return;let i=n(".app",t);t.classList.add("speelt"),new IntersectionObserver(([o],c)=>{if(!o.isIntersecting)return;c.disconnect();let e=250;i.forEach(s=>{setTimeout(()=>s.classList.add("zie"),e),e+=620+s.textContent.length*13})},{threshold:innerWidth<900?.2:.45}).observe(t)}export{a as default};

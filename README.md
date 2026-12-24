@@ -11,6 +11,7 @@ De website van Hester en Nikki. Alles wat naar `main` gaat, staat binnen een min
 | Veelgestelde vragen | `bron/vragen.mjs` |
 | Plaatsen op de kaart | `bron/plekken.mjs` |
 | Kleuren en vormgeving | `bron/css/stijl.css` |
+| Huis, bord, kat en buren in de opening | getekend met `bron/tekenen`, plaatjes in `assets/beeld/straat` |
 
 Daarna opnieuw bouwen:
 

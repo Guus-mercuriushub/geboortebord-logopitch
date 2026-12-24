@@ -13,7 +13,7 @@ export default function verhaal(el) {
   maat(); new ResizeObserver(() => { maat(); op(); }).observe(lijst);
   const golf = (y, k) => Math.sin(y * 7 + k * 2.1) * 0.035 + Math.sin(y * 17 + k) * 0.012;
   function op() {
-    const m = innerHeight * (innerWidth < 900 ? 0.74 : 0.52); let act = 0;
+    const m = innerHeight * 0.52; let act = 0;
     st.forEach((s, i) => { if (s.getBoundingClientRect().top < m) act = i; });
     st.forEach((s, i) => s.classList.toggle('aan', i === act));
     let randP = null;

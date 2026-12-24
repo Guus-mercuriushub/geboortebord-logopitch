@@ -1,54 +1,42 @@
-// De held: 3D-straat die met je mee scrolt. Zonder WebGL of met 'minder beweging' blijft de poster staan.
-import { $, $$, klem, naam, rustig, schoonNaam, toast } from './kern.js';
+// De opening. Eén ding om naar te kijken: het bord. Typ er een naam op en de buurt reageert.
+import { $, $$, klem, naam, rustig, schoonNaam } from './kern.js';
+import { zetNaam } from './passen.js';
 
 export default async function held(el) {
-  const canvas = $('canvas', el), poster = $('.poster', el), inp = $('input', el), form = $('form', el), scenes = $$('.scene', el), geluidK = $('[data-geluid]', el);
-  let straat = null, geluid = false, ac = null, wacht;
+  const inp = $('.opbord input', el), verf = $('.opbord .verf', el), vak = $('.opbord', el), cta = $('[data-cta]', el), streep = $('.streep', el), bord = $('.s-bord', el), g = document.createElement('canvas').getContext('2d');
+  await document.fonts.load('400 40px Mansalva', 'Noor').catch(() => {});
 
-  const T = [[-1, 0.1], [0.2, 0.42], [0.6, 0.78], [0.88, 2]];
-  function toon(t) {
-    scenes.forEach((s, i) => {
-      const [a, b] = T[i], r = 0.05, o = klem((t - a) / r) * klem((b - t) / r);
-      s.style.opacity = o; s.style.transform = `translateY(${(t < a + r ? 1 - klem((t - a) / r) : -(1 - klem((b - t) / r))) * 46}px)`;
-      const uit = o < 0.02; if (s.inert !== uit) { s.inert = uit; s.style.visibility = uit ? 'hidden' : ''; }
-    });
-    el.classList.toggle('weg', t > 0.03);
+  // de naam zo groot mogelijk op de wolk, op één of twee regels
+  function pas() {
+    const w = vak.clientWidth, h = vak.clientHeight, n = inp.value.trim();
+    const z = zetNaam(g, n || 'x', w * 0.96, h * 0.94, h * 0.62); verf.style.fontSize = `${z.px}px`; verf.replaceChildren(...(n ? z.regels : []).map((r) => { const s = document.createElement('span'); s.textContent = r; return s; }));
+    g.font = '400 100px Mansalva, "Caveat Brush", cursive'; const br = g.measureText(inp.value || inp.placeholder).width;
+    const px = Math.max(17, Math.min(h * 0.62, (w * 0.9 * 100) / Math.max(br, 1))); inp.style.fontSize = `${px}px`; streep.style.left = `${Math.max(0, (w - (br * px) / 100) / 2 - 7)}px`;
   }
-  const voortgang = () => { const r = el.getBoundingClientRect(); return klem(-r.top / Math.max(1, r.height - innerHeight)); };
-  const op = () => { if (rustig.matches) return; const t = voortgang(); toon(t); straat?.scroll(t); };
-  if (rustig.matches) scenes.forEach((s, i) => { if (i) s.remove(); }); else { addEventListener('scroll', op, { passive: true }); op(); }
+  function knop() { const n = naam.get(); cta.textContent = n && n.length < 13 ? `Reserveer voor ${n}` : 'Reserveer een bord'; }
+  let blij = false, tb;
+  function juich() {
+    if (!blij) { blij = true; el.classList.add('buren'); }
+    bord.classList.remove('wiebel'); void bord.offsetWidth; bord.classList.add('wiebel');
+    el.classList.remove('vlieg'); void el.offsetWidth; el.classList.add('vlieg'); clearTimeout(tb); tb = setTimeout(() => el.classList.remove('vlieg'), 7000);
+  }
+  const klaar = () => { const n = inp.value.trim(), nieuw = n !== naam.get(); inp.value = n; if (nieuw) naam.zet(n); pas(); vak.classList.toggle('vol', !!n); vak.classList.remove('bezig'); knop(); if (n && (nieuw || !blij)) { verf.classList.remove('schilder'); void verf.offsetWidth; verf.classList.add('schilder'); juich(); } };
 
-  inp.value = naam.get();
-  const toonNaam = (dir) => straat?.naam(inp.value.trim() || 'Hier komt een naam', '', dir);
-  inp.addEventListener('input', () => { const s = schoonNaam(inp.value); if (s !== inp.value) inp.value = s; clearTimeout(wacht); wacht = setTimeout(() => { naam.zet(inp.value.trim()); toonNaam(); }, 420); });
-  form.addEventListener('submit', (e) => {
-    e.preventDefault(); clearTimeout(wacht); naam.zet(inp.value.trim()); inp.blur();
-    if (!inp.value.trim()) { toast('Typ eerst een naam, of verzin er een'); inp.focus(); return; }
-    toonNaam(true); if (straat) { straat.plof(); } else toast(`Welkom ${inp.value.trim()}`);
-  });
+  inp.value = naam.get(); pas(); knop(); if (inp.value) { vak.classList.add('vol'); el.classList.add('buren'); blij = true; }
+  inp.addEventListener('focus', () => { vak.classList.add('bezig'); });
+  inp.addEventListener('input', () => { const s = schoonNaam(inp.value); if (s !== inp.value) inp.value = s; pas(); });
+  inp.addEventListener('blur', klaar);
+  $('form', el).addEventListener('submit', (e) => { e.preventDefault(); inp.blur(); });
+  new ResizeObserver(pas).observe(vak);
+  vak.classList.add('klaar');
 
-  /* geluid staat standaard uit: er slaapt misschien iemand */
-  const tok = (t = 0, f = 190) => { if (!geluid || !ac) return; const o = ac.createOscillator(), g = ac.createGain(), n = ac.currentTime + t; o.type = 'triangle'; o.frequency.setValueAtTime(f, n); o.frequency.exponentialRampToValueAtTime(f * 0.45, n + 0.09); g.gain.setValueAtTime(0.32, n); g.gain.exponentialRampToValueAtTime(0.001, n + 0.16); o.connect(g).connect(ac.destination); o.start(n); o.stop(n + 0.2); };
-  geluidK?.addEventListener('click', () => { geluid = !geluid; geluidK.setAttribute('aria-pressed', geluid); geluidK.setAttribute('aria-label', geluid ? 'Geluid uitzetten' : 'Geluid aanzetten'); if (geluid) { ac = ac || new AudioContext(); ac.resume(); tok(); } });
+  // kat geeft een kopje
+  $('.s-kat', el)?.addEventListener('click', (e) => { const k = e.currentTarget; k.classList.remove('hup'); void k.offsetWidth; k.classList.add('hup'); });
 
-  if (rustig.matches) return;
-  const probe = document.createElement('canvas'), gl = probe.getContext('webgl2');
-  if (!gl) return; gl.getExtension('WEBGL_lose_context')?.loseContext();
-  const zuinig = navigator.connection?.saveData; if (zuinig) return;
-  try {
-    const { maakStraat } = await import('./straat.js');
-    const licht = innerWidth < 900 || (navigator.hardwareConcurrency || 8) < 6;
-    straat = await maakStraat(canvas, { kwaliteit: licht ? 0.6 : 1 });
-  } catch (e) { console.warn('3D niet beschikbaar', e); return; }
-  straat.opKlap = () => { tok(0, 150); tok(0.14, 210); tok(0.27, 260); };
-  toonNaam(true); straat.nachtstand(document.documentElement.hasAttribute('data-nacht'));
-  addEventListener('gbn:nacht', (e) => straat.nachtstand(e.detail));
-  straat.scroll(voortgang()); straat.S.tz = straat.S.t; straat.stap(0.016);
-  canvas.classList.add('klaar'); setTimeout(() => { poster.style.visibility = 'hidden'; }, 800);
-  if (voortgang() < 0.05) setTimeout(() => { straat.plof(); }, 350);
-  const io = new IntersectionObserver(([e]) => (e.isIntersecting && !document.hidden ? straat.start() : straat.stop())); io.observe($('.doek', el));
-  document.addEventListener('visibilitychange', () => { document.hidden ? straat.stop() : el.getBoundingClientRect().bottom > 0 && straat.start(); });
-  let hb = 0; new ResizeObserver(() => { const h = canvas.clientHeight; straat.maat(); if (Math.abs(h - hb) > 1) { hb = h; } op(); }).observe(canvas);
-  if (matchMedia('(hover:hover)').matches) addEventListener('pointermove', (e) => straat.muis((e.clientX / innerWidth) * 2 - 1, (e.clientY / innerHeight) * 2 - 1), { passive: true });
-  window.straat = straat;
+  // een beetje diepte met de muis; op een telefoon staat alles gewoon stil
+  if (!rustig.matches && matchMedia('(hover:hover) and (pointer:fine)').matches) {
+    const l = $$('[data-diep]', el); let x = 0, dx = 0, loopt = false;
+    const lus = () => { x += (dx - x) * 0.08; l.forEach((n) => { n.style.translate = `${(x * +n.dataset.diep).toFixed(2)}px 0`; }); if (Math.abs(dx - x) > 0.002) requestAnimationFrame(lus); else loopt = false; };
+    el.addEventListener('pointermove', (e) => { dx = klem(e.clientX / innerWidth, 0, 1) * 2 - 1; if (!loopt) { loopt = true; requestAnimationFrame(lus); } }, { passive: true });
+  }
 }

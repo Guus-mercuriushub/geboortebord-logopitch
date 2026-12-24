@@ -25,12 +25,13 @@ export const ico = {
   geluid: I('<path d="M5 12v8h5l7 6V6l-7 6zM22 11q4 5 0 10M25.500 7q7 9 0 18"/>'),
   insta: I('<path d="M9 5h14q4 0 4 4v14q0 4-4 4H9q-4 0-4-4V9q0-4 4-4z"/><circle cx="16" cy="16" r="5"/><path d="M22.500 9.500v0"/>'),
 };
-const lamp = `<button class="lamp" data-lamp type="button" aria-pressed="false" aria-label="Nachtvoeding-stand: zacht licht"><svg viewBox="0 0 46 52" aria-hidden="true"><path class="gloei" d="M8 25L0 52h46L38 25z" fill="#F9B51E" opacity=".35"/><path d="M23 0v7" stroke="currentColor" stroke-width="2.5"/><path d="M15 7h16l8 18H7z" fill="#EF7D2D" stroke="#3A2A23" stroke-width="2.200" stroke-linejoin="round"/><path d="M17 25a6 6 0 0 0 12 0z" fill="#FBF7F0" stroke="#3A2A23" stroke-width="2"/><g class="koord"><path d="M34 25v13" stroke="currentColor" stroke-width="2"/><path d="M29.500 38h9L34 47z" fill="#2E8550" stroke="#3A2A23" stroke-width="1.600" stroke-linejoin="round"/></g></svg></button>`;
+export const lamp = (t = 'Nachtstand') => `<button class="lampknop" data-lamp data-t="${t}" type="button" aria-pressed="false"><svg class="lamp" viewBox="0 0 46 52" aria-hidden="true"><path class="gloei" d="M8 25L0 52h46L38 25z" fill="#F9B51E" opacity=".35"/><path d="M23 0v7" stroke="currentColor" stroke-width="2.5"/><path d="M15 7h16l8 18H7z" fill="#EF7D2D" stroke="#3A2A23" stroke-width="2.200" stroke-linejoin="round"/><path d="M17 25a6 6 0 0 0 12 0z" fill="#FBF7F0" stroke="#3A2A23" stroke-width="2"/><g class="koord"><path d="M34 25v13" stroke="currentColor" stroke-width="2"/><path d="M29.500 38h9L34 47z" fill="#2E8550" stroke="#3A2A23" stroke-width="1.600" stroke-linejoin="round"/></g></svg><span>${t}</span></button>`;
 
 const NAV = [['/borden', 'Borden'], ['/zo-werkt-het', 'Zo werkt het'], ['/prijzen', 'Prijzen'], ['/samen-geven', 'Samen geven'], ['/over-ons', 'Over ons']];
 const pijlen = ['wit', 'lila', 'blauw', 'groen', 'plank'];
 export const pijl = (i, href, t, r) => `<a class="pijl" href="${href}" style="--r:${r}deg;--i:${i};background-image:url(/assets/beeld/pijl-${pijlen[i % 5]}.webp)">${t}</a>`;
 
+const BALK = ['/', '/borden', '/zo-werkt-het', '/prijzen', '/over-ons', '/vragen'];
 export function pagina({ pad, titel, oms, body, js = '', noindex, kop = true, bodyKlas = '', jsonld, themakleur = '#B9DEE8', preload = '' }) {
   const vol = pad === '/' ? titel : `${titel} | ${C.naam}`, url = C.url + (pad === '/' ? '/' : pad), c = C.contact;
   const cfg = { prijs: C.prijs, vrijhouden: C.vrijhouden, sb: C.supabase };
@@ -53,20 +54,19 @@ ${noindex ? '<meta name="robots" content="noindex">\n' : ''}<link rel="canonical
 </head>
 <body class="${bodyKlas}">
 <a class="spring" href="#inhoud">Naar de inhoud</a>
-<div class="voortgang" aria-hidden="true"></div>
 ${kop ? `<header class="kopbalk"><div class="in-kop">
 <a class="logo" href="/" aria-label="Geboortebord Nijmegen, naar de homepage">${logo()}</a>
 <nav class="nav" aria-label="Hoofdmenu">${NAV.map(([h, t]) => `<a href="${h}"${h === pad ? ' aria-current="page"' : ''}>${t}</a>`).join('')}</nav>
-<div class="kopacties">${lamp}<a class="knop kl" href="/reserveren">Reserveer een bord</a><button class="menuknop" type="button" aria-label="Menu openen" aria-expanded="false" aria-controls="menu">${ico.menu}</button></div>
+<div class="kopacties"><a class="knop kl" href="/reserveren">Reserveer een bord</a><button class="menuknop" type="button" aria-expanded="false" aria-controls="menu">Menu</button></div>
 </div></header>
-<div class="wegwijs" id="menu" role="dialog" aria-modal="true" aria-label="Menu"><a class="logo" href="/" aria-label="Homepage">${logo()}</a><button class="menuknop sluit" type="button" style="display:grid" aria-label="Menu sluiten">${ico.sluit}</button><nav class="wegpaal" aria-label="Menu">${[...NAV, ['/vragen', 'Vragen'], ['/reserveren', 'Reserveren']].map(([h, t], i) => pijl(i, h, t, [-2, 1.5, -1, 2, -1.8, 1.2, -1.4][i])).join('')}</nav><div class="gras">${gras()}</div></div>` : ''}
+<div class="wegwijs" id="menu" role="dialog" aria-modal="true" aria-label="Menu"><a class="logo" href="/" aria-label="Homepage">${logo()}</a><button class="menuknop sluit" type="button" style="display:grid" aria-label="Menu sluiten">${ico.sluit}</button><nav class="wegpaal" aria-label="Menu">${[...NAV, ['/vragen', 'Vragen'], ['/reserveren', 'Reserveren']].map(([h, t], i) => pijl(i, h, t, [-2, 1.5, -1, 2, -1.8, 1.2, -1.4][i])).join('')}</nav><div class="menuvoet">${lamp()}</div><div class="gras">${gras()}</div></div>` : ''}
 <main id="inhoud">${body}</main>
 <footer class="voet"><svg class="rand" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path class="b" d="${rand('gras').match(/d="([^"]+)"/)[1]}"/></svg>
 <button class="gluur" type="button" aria-label="Zeg hoi tegen de giraf"><img src="/assets/beeld/giraf-rand.webp" alt="" width="760" height="934" loading="lazy"></button>
 <div class="maat"><div class="kol"><div><div class="logo">${logo(true)}</div><p>Handgemaakte geboorteborden, te huur in Nijmegen en omgeving. Vier het nieuwe leven.</p>
 <p style="margin-top:16px"><a class="link" href="https://www.instagram.com/${c.instagram}/" rel="noopener">@${c.instagram}</a></p>${c.email ? `<p><a class="link" href="mailto:${c.email}">${c.email}</a></p>` : ''}${c.whatsapp ? `<p><a class="link" href="https://wa.me/${c.whatsapp}">Stuur een appje</a></p>` : ''}</div>
 ${links.map(([t, l]) => `<div><h2>${t}</h2><ul>${l.map(([h, x]) => `<li><a href="${h}">${x}</a></li>`).join('')}</ul></div>`).join('')}</div>
-<div class="onderaan"><span>Geboortebord Nijmegen, van Hester en Nikki</span>${c.kvk ? `<span>KvK ${c.kvk}</span>` : ''}<a href="/voorwaarden">Huurvoorwaarden</a><a href="/privacy">Privacy</a></div></div></footer>
+<div class="onderaan"><span>Geboortebord Nijmegen, van Hester en Nikki</span>${c.kvk ? `<span>KvK ${c.kvk}</span>` : ''}<a href="/voorwaarden">Huurvoorwaarden</a><a href="/privacy">Privacy</a>${lamp()}</div></div></footer>${BALK.includes(pad) ? `<div class="regelbalk"><span>Vanaf ${euro(C.prijs.afhalen)}</span><a class="knop kl" href="/reserveren">Reserveer een bord</a></div>` : ''}
 ${js}</body></html>`;
 }
 

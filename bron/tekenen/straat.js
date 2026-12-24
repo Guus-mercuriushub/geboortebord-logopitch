@@ -4,8 +4,8 @@ import {
   Mesh, MeshBasicMaterial, MeshLambertMaterial, PCFShadowMap, PerspectiveCamera, PlaneGeometry, PointLight,
   Scene, SRGBColorSpace, TubeGeometry, Vector3, WebGLRenderer,
 } from 'three';
-import { KLEUR as K, bak, gat, groep, lat, paal, rnd, rond, verf, vierkant, vorm, wiebel, zaag, zetZaad } from './hout.js';
-import { maakBord } from './bord.js';
+import { KLEUR as K, bak, gat, groep, lat, paal, rnd, rond, verf, vierkant, vorm, wiebel, zaag, zetZaad } from '../js/hout.js';
+import { maakBord } from '../js/bord.js';
 
 const klem = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const glad = (x) => { x = klem(x); return x * x * (3 - 2 * x); };
@@ -24,7 +24,7 @@ function raam(x, y, w, h, bogen) {
   return p;
 }
 
-function huis({ omtrek, kleur, ramen, deur, dak, lijst = K.kalk, accent }) {
+export function huis({ omtrek, kleur, ramen, deur, dak, lijst = K.kalk, accent }) {
   const g = new Group(), d = 0.12;
   const s = vorm(wiebel(omtrek, 0.014, 0.5));
   ramen.forEach((r) => s.holes.push(gat(raam(r[0], r[1], r[2], r[3], r[4]).reverse())));
@@ -59,13 +59,13 @@ function huis({ omtrek, kleur, ramen, deur, dak, lijst = K.kalk, accent }) {
   return g;
 }
 
-const trap = (w, h, top, n) => { // trapgevel
+export const trap = (w, h, top, n) => { // trapgevel
   const p = [[0, 0], [w, 0], [w, h]]; const sx = (w / 2 - 0.22) / n, sy = (top - h) / n;
   for (let i = 0; i < n; i++) { p.push([w - sx * i - sx, h + sy * i], [w - sx * i - sx, h + sy * (i + 1)]); }
   for (let i = n - 1; i >= 0; i--) { p.push([sx * (i + 1), h + sy * (i + 1)], [sx * (i + 1), h + sy * i]); }
   p.push([0, h]); return p;
 };
-const klok = (w, h, top) => {
+export const klok = (w, h, top) => {
   const p = [[0, 0], [w, 0], [w, h]];
   const pts = [[0.98, 0], [0.86, 0.18], [0.74, 0.3], [0.7, 0.55], [0.66, 0.78], [0.58, 0.95], [0.5, 1]];
   pts.forEach(([a, b]) => p.push([w * a, h + (top - h) * b]));
@@ -101,7 +101,7 @@ const HAAR = {
   knot: () => [[-0.54, 0], [-0.54, 0.34], [-0.3, 0.6], [-0.2, 0.66], [-0.26, 0.86], [0, 1.02], [0.26, 0.86], [0.2, 0.66], [0.3, 0.6], [0.54, 0.34], [0.54, 0], [0.4, 0.28], [0, 0.4], [-0.4, 0.28]],
   krul: () => { const p = []; for (let i = 0; i <= 14; i++) { const a = Math.PI * (1.12 - (1.24 * i) / 14), r = i % 2 ? 0.74 : 0.62; p.push([Math.cos(a) * r, Math.sin(a) * r + 0.02]); } return [...p.reverse().reverse(), [0.42, 0.16], [0, 0.34], [-0.42, 0.16]]; },
 };
-function buur({ huid, haar, kapsel, trui }) {
+export function buur({ huid, haar, kapsel, trui }) {
   const g = new Group();
   const lijf = zaag(vorm([[-0.62, -1.5], [0.62, -1.5], [0.62, -0.78], [0.42, -0.54], [0.16, -0.46], [-0.16, -0.46], [-0.42, -0.54], [-0.62, -0.78]]), trui, 0.08);
   const h = hoofd(huid); h.position.z = 0.05;
@@ -109,7 +109,7 @@ function buur({ huid, haar, kapsel, trui }) {
   g.add(lijf, h, hr);
   return g;
 }
-function mens({ huid, haar, kapsel, trui, broek, L = 1.5, arm = 0, muts }) {
+export function mens({ huid, haar, kapsel, trui, broek, L = 1.5, arm = 0, muts }) {
   const g = new Group(), s = L / 5.2;
   const benen = zaag(vorm([[-0.5, 0], [-0.08, 0], [-0.03, 1.5], [0.03, 1.5], [0.08, 0], [0.5, 0], [0.52, 1.9], [-0.52, 1.9]]), broek, 0.2);
   const lijf = zaag(vorm([[-0.62, 1.75], [0.62, 1.75], [0.72, 3.1], [0.4, 3.55], [-0.4, 3.55], [-0.72, 3.1]]), trui, 0.22); lijf.position.z = 0.04;
@@ -127,7 +127,7 @@ function mens({ huid, haar, kapsel, trui, broek, L = 1.5, arm = 0, muts }) {
 }
 
 /* ---------- Slinger ---------- */
-function slinger(a, b, doorhang, n, kleuren, maat = 0.26) {
+export function slinger(a, b, doorhang, n, kleuren, maat = 0.26) {
   const g = new Group(), mid = a.clone().lerp(b, 0.5); mid.y -= doorhang;
   const c = new CatmullRomCurve3([a, a.clone().lerp(mid, 0.5).setY(a.y - doorhang * 0.76 - (a.y - b.y) * 0.25), mid, b.clone().lerp(mid, 0.5).setY(b.y - doorhang * 0.76 + (a.y - b.y) * 0.25), b]);
   const touw = new Mesh(new TubeGeometry(c, 48, 0.014, 5), new MeshLambertMaterial({ color: K.walnoot })); touw.castShadow = true;
@@ -145,7 +145,7 @@ function slinger(a, b, doorhang, n, kleuren, maat = 0.26) {
 }
 
 /* ---------- Boom van twee in elkaar geschoven platen ---------- */
-function boom(h, r, kleur, amp = 0.07) {
+export function boom(h, r, kleur, amp = 0.07) {
   const g = new Group(), st = paal(h, 0.07); g.add(st);
   const pt = rond(0, 0, r, r * 1.12, 18, amp);
   const a = zaag(vorm(pt), kleur, 0.06), b = zaag(vorm(pt), kleur, 0.06);
@@ -154,7 +154,7 @@ function boom(h, r, kleur, amp = 0.07) {
   return g;
 }
 
-function gras(w, h, kleur, d = 0.05, dicht = 0.13) {
+export function gras(w, h, kleur, d = 0.05, dicht = 0.13) {
   const p = [[-w / 2, -0.6]], n = Math.round(w / dicht);
   p.push([w / 2, -0.6]);
   for (let i = n; i >= 0; i--) {
@@ -167,7 +167,7 @@ function gras(w, h, kleur, d = 0.05, dicht = 0.13) {
 /* ============================================================= */
 export async function maakStraat(canvas, { basis = '/assets/beeld/', bord = 'giraf', kwaliteit = 1, vast = false } = {}) {
   zetZaad(2027);
-  const renderer = new WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: vast });
+  const renderer = new WebGLRenderer({ canvas, antialias: true, powerPreference: 'high-performance', preserveDrawingBuffer: vast, alpha: vast });
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = PCFShadowMap;
   const scene = new Scene();
@@ -471,7 +471,8 @@ export async function maakStraat(canvas, { basis = '/assets/beeld/', bord = 'gir
     vlieg() { if (vlucht.t < 0) vlucht.t = 0; },
     zet(o) { Object.assign(S, o); }, S,
     async bord(soort, naam, onder) { if (soort === b.soort) return; const n = await maakBord(soort, basis); bordG.remove(b.groep); b.weg(); b = n; bordG.add(b.groep); if (naam) b.naam(naam, onder, true); api.plof(); },
-    opKlap: null, renderer,
+    opKlap: null, renderer, scene, cam, licht: { hemi, amb, zon },
+    delen: { wereld, grond, pad, rij, huizen: huizen.map((h) => h[1]), buren, achter, ver, heuvel, toren, brug, brugslinger, wolken, zonG, maanG, ooi, tuin, bomen: [b1, b2, b3, b4], lamp, bloemen, gr, kat, straatslinger, bezoek, bordG, bord: () => b },
   };
   return api;
 }
