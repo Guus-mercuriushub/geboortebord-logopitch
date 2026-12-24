@@ -1,0 +1,7 @@
+import { $, geheugen, iso, dagen, naam, rpc, schoonNaam } from './kern.js';
+export default function geboren(el) {
+  const f = $('form', el), ok = $('[data-ok]', el), m = $('[data-melding]', f), l = geheugen.lees('laatste', {}), q = new URLSearchParams(location.search);
+  f.nummer.value = q.get('nummer') || l.nummer || ''; f.email.value = l.email || ''; f.naam_kind.value = naam.get(); f.geboortedatum.max = iso(new Date()); f.geboortedatum.min = iso(dagen(new Date(), -200)); f.geboortedatum.value = iso(new Date());
+  f.nummer.addEventListener('input', () => { f.nummer.value = f.nummer.value.toUpperCase().replace(/[^A-Z0-9-]/g, ''); });
+  f.addEventListener('submit', async (e) => { e.preventDefault(); const k = $('[type=submit]', f), o = Object.fromEntries(new FormData(f)); m.hidden = true; if (!o.nummer || !o.email || !o.naam_kind.trim() || !o.geboortedatum) { m.hidden = false; m.textContent = 'Vul alle vier de vakjes in, dan kunnen we beginnen met schilderen.'; return; } if (/^\d|^[A-Z0-9]{5}$/.test(o.nummer) && !o.nummer.startsWith('GBN-')) o.nummer = 'GBN-' + o.nummer; k.disabled = true; try { await rpc('kindje_geboren', { p: o }); naam.zet(schoonNaam(o.naam_kind).trim()); f.hidden = true; ok.hidden = false; const h = $('h2', ok); h.tabIndex = -1; h.focus(); } catch (x) { m.hidden = false; m.textContent = x.bekend ? x.message : 'Dit kwam niet aan. Probeer het zo nog eens, je gegevens staan er nog.'; } k.disabled = false; });
+}

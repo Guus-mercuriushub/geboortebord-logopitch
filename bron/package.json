@@ -1,0 +1,10 @@
+{
+  "name": "geboortebord-nijmegen",
+  "private": true,
+  "type": "module",
+  "scripts": { "bouw": "node build.mjs" },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.188.0"
+  }
+}
